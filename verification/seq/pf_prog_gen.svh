@@ -1,4 +1,3 @@
-`default_nettype wire
 // ============================================================================
 // pf_prog_gen.svh - ISA encoders & constrained-random bounded program generator
 // ============================================================================

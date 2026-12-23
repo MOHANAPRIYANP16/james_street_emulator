@@ -1,9 +1,20 @@
-`default_nettype wire
 // ============================================================================
 // pf_base_vseq.svh - Base virtual sequence with host/reset/loader helpers
 // ============================================================================
 `ifndef PF_BASE_VSEQ_SVH
 `define PF_BASE_VSEQ_SVH
+
+class pf_item_seq #(type T = uvm_sequence_item) extends uvm_sequence#(T);
+  `uvm_object_param_utils(pf_item_seq#(T))
+  T item;
+  function new(string name = "pf_item_seq");
+    super.new(name);
+  endfunction
+  virtual task body();
+    start_item(item);
+    finish_item(item);
+  endtask
+endclass
 
 class pf_base_vseq extends uvm_sequence;
   `uvm_object_utils(pf_base_vseq)
@@ -18,10 +29,18 @@ class pf_base_vseq extends uvm_sequence;
 
   task automatic do_reset(int hold_clks = 5, pf_rst_kind_e kind = RST_N_PULSE);
     pf_rst_item tr = pf_rst_item::type_id::create("rst_tr");
+    pf_item_seq#(pf_rst_item) w = pf_item_seq#(pf_rst_item)::type_id::create("rst_w");
     tr.kind       = kind;
     tr.hold_clks  = hold_clks;
     tr.delay_clks = 0;
-    tr.start(p_sequencer.rst_seqr);
+    w.item = tr;
+    w.start(p_sequencer.rst_seqr);
+  endtask
+
+  task automatic send_host_item(pf_host_item tr);
+    pf_item_seq#(pf_host_item) w = pf_item_seq#(pf_host_item)::type_id::create("host_w");
+    w.item = tr;
+    w.start(p_sequencer.host_seqr);
   endtask
 
   task automatic send_host_raw(
@@ -41,7 +60,7 @@ class pf_base_vseq extends uvm_sequence;
     tr.cs_hold_ns  = 200;
     tr.cs_gap_ns   = 200;
     tr.wait_commit = wait_commit;
-    tr.start(p_sequencer.host_seqr);
+    send_host_item(tr);
     rx_bits = tr.rx_bits;
   endtask
 
@@ -144,7 +163,9 @@ class pf_base_vseq extends uvm_sequence;
   endtask
 
   task automatic run_gpio_item(pf_gpio_item gtr);
-    gtr.start(p_sequencer.gpio_seqr);
+    pf_item_seq#(pf_gpio_item) w = pf_item_seq#(pf_gpio_item)::type_id::create("gpio_w");
+    w.item = gtr;
+    w.start(p_sequencer.gpio_seqr);
   endtask
 endclass
 

@@ -1,4 +1,3 @@
-`default_nettype wire
 // ============================================================================
 // pf_ref_model.svh - Independent cycle-accurate SV reference model
 // Written from docs/info.md and docs/spec.md (does NOT call RTL internals).

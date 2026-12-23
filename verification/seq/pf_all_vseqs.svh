@@ -1,4 +1,3 @@
-`default_nettype wire
 // ============================================================================
 // pf_all_vseqs.svh - Complete set of directed, random, fault & protocol vseqs
 // ============================================================================
@@ -396,7 +395,7 @@ class pf_random_host_vseq extends pf_base_vseq;
         bit_len inside {0, [1:7], 8, 16, 24, 32, 47, 48, 49, 52};
         sck_half_ns == 500;
       }) `uvm_fatal("RAND", "host item randomize failed")
-      tr.start(p_sequencer.host_seqr);
+      send_host_item(tr);
       if (!p_sequencer.probe_vif.busy) begin
         clear_cmd();
         start_at(6'd0);

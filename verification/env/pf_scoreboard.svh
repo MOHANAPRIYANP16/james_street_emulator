@@ -1,4 +1,3 @@
-`default_nettype wire
 // ============================================================================
 // pf_scoreboard.svh - Cycle-accurate scoreboard comparing pins & probe state
 // Stops on first mismatch and dumps the last 20 executed instructions.
