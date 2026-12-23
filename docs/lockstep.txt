@@ -1,0 +1,20 @@
+programs/i2cread.asm 51
+programs/i2cwrite.asm 51
+programs/rx115200.asm 11
+programs/rx9600.asm 11
+programs/spi100000.asm 15
+programs/spi1000000.asm 15
+programs/tx115200.asm 12
+programs/tx9600.asm 12
+PASS host phase, malformed frames, reset, busy, abort, boundary and safety
+PASS seed 20261223, 16 programs, 978 compared cycles, 16 illegal encodings
+PASS UART 9600 5 TX + 5 RX + framing
+PASS UART 115200 5 TX + 5 RX + framing
+PASS SPI 1000000 Hz 8 transfers
+PASS SPI 100000 Hz 8 transfers
+PASS I2C 7 transfers + stuck SCL
+PASS reset and disable during TX
+PASS full 16777215-cycle WAIT
+PASS all checks at    18911464 cycles
+test/tb.sv:327: $finish called at 945573201000 (1ps)
+PASS baseline lockstep c97c2ab436599116cb096549bdf1bda8a6537cb053f4fddc69bfeeae018e4bf1

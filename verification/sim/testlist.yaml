@@ -1,0 +1,22 @@
+# ProtocolForge Regression Testlist
+regress:
+  - { name: smoke_test,            seeds: [1] }
+  - { name: reg_access_test,       seeds: [1] }
+  - { name: host_malformed_test,   seeds: [1] }
+  - { name: host_phase_test,       seeds: [1] }
+  - { name: load_invalidate_test,  seeds: [1] }
+  - { name: isa_directed_test,     seeds: [1] }
+  - { name: illegal_encoding_test, seeds: [1] }
+  - { name: pc63_test,             seeds: [1] }
+  - { name: fault_priority_test,   seeds: [1] }
+  - { name: gpio_od_test,          seeds: [1] }
+  - { name: reset_ena_storm_test,  seeds: [1, 2, 3] }
+  - { name: random_program_test,   seeds: [1001, 1002, 1003, 1004], extra: "+NUM_TRIALS=50" }
+  - { name: random_host_test,      seeds: [2001, 2002, 2003, 2004], extra: "+NUM_FRAMES=50" }
+  - { name: proto_uart_test,       seeds: [1] }
+  - { name: proto_spi_test,        seeds: [1] }
+  - { name: proto_i2c_test,        seeds: [1] }
+  - { name: reload_protocol_test,  seeds: [1] }
+
+nightly:
+  - { name: max_wait_test,         seeds: [1], watchdog_ns: 1000000000 }

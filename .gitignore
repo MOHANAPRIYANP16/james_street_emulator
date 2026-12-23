@@ -1,0 +1,20 @@
+# Compiled local build outputs & Python cache
+verification/verilator/obj_dir/
+__pycache__/
+*.py[cod]
+
+# Questa / VCS generated runtime artifacts (keep logs/ if desired)
+verification/sim/work/
+verification/sim/modelsim.ini
+verification/sim/transcript*
+verification/sim/simv*
+verification/sim/csrc*
+verification/sim/cov_questa/
+verification/sim/cov_vcs/
+*.ucdb
+*.vdb
+*.fsdb
+*.wlf
+*.vpd
+ucli.key
+verdi*
