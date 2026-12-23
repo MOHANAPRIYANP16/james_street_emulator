@@ -30,7 +30,7 @@ class pf_gpio_item extends uvm_sequence_item;
   rand bit            i2c_is_read; // I2C direction
   rand int            i2c_reject;  // 0=ACK, 9=addr NACK, 18=data NACK
   rand int            i2c_stretch; // SCL stretch ticks on bit 4
-  rand logic [6:0]    i2c_addr;    // Default 7'h50
+  rand logic [6:0]    i2c_addr = 7'h50; // Default 7'h50
 
   // Observed fields
   logic [7:0]         obs_uio_out;

@@ -35,7 +35,7 @@ SIM_LC    := $(shell echo $(SIM) | tr '[:upper:]' '[:lower:]')
 ifeq ($(COV),1)
   Q_COV_CMP := +cover=bcestf
   Q_COV_SIM := -coverage -cvgperinstance -sva
-  V_COV_CMP := -cm line+cond+fsm+tgl+branch+assert
+  V_COV_CMP := -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb
   V_COV_SIM := -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name $(TEST)_$(SEED)
 else
   Q_COV_CMP :=

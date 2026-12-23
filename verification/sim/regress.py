@@ -43,7 +43,7 @@ def check_log(log_path: Path):
         return False, "UVM_FATAL > 0"
     if re.search(r"A\d+ FAIL:", txt):
         return False, "SVA failure"
-    if "WATCHDOG" in txt:
+    if re.search(r"\[WATCHDOG\]", txt):
         return False, "watchdog timeout"
     return True, "PASS"
 

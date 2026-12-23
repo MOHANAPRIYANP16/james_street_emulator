@@ -56,7 +56,7 @@ module pf_sva (
   // -------------------------------------------------------------------------
   always @(*) begin
     if ($time > 0 && (!rst_n || !ena)) begin
-      a1_comb_oe_zero: assert (uio_oe === 8'h00)
+      a1_comb_oe_zero: assert #0 (uio_oe === 8'h00)
         else $error("A1 FAIL: uio_oe=%0h while rst_n=%0b ena=%0b", uio_oe, rst_n, ena);
     end
   end

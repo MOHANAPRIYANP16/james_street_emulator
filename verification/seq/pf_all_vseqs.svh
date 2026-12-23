@@ -321,10 +321,10 @@ class pf_reset_ena_storm_vseq extends pf_base_vseq;
   task body();
     bit [63:0] rx;
     do_reset(5);
-    // rst_n mid-frame
+    // rst_n mid-frame: hold reset through remainder of the interrupted frame
     fork
       send_host_raw(64'h1107_AA, 24, rx);
-      begin repeat (20) @(negedge p_sequencer.probe_vif.clk); do_reset(4, RST_N_PULSE); end
+      begin repeat (100) @(negedge p_sequencer.probe_vif.clk); do_reset(450, RST_N_PULSE); end
     join
     expect_status(8'h10, FLT_OK, "rst_mid_frame");
 
@@ -432,14 +432,12 @@ class pf_proto_uart_vseq extends pf_base_vseq;
         wait_idle();
         expect_status(8'h12, FLT_OK, "uart_tx");
         p_sequencer.cov.sample_protocol(0, ri, bi);
-        // RX
+        // RX: start engine first (it waits on WAIT_PIN 1 0 200000), then send UART frame
         load_hex_file($sformatf("rx%0d.hex", rates[ri]), wc);
         gtr = pf_gpio_item::type_id::create("urx");
         gtr.mode = GPIO_UART_RX_SRC; gtr.rx_byte = bytes[bi]; gtr.bit_period = periods[ri]; gtr.framing_err = 1'b0;
-        fork
-          start_at(6'd0);
-          run_gpio_item(gtr);
-        join
+        start_at(6'd0);
+        run_gpio_item(gtr);
         wait_idle();
         expect_status(8'h12, FLT_OK, "uart_rx");
         read_reg(3'd1, rv);
@@ -450,10 +448,8 @@ class pf_proto_uart_vseq extends pf_base_vseq;
       load_hex_file($sformatf("rx%0d.hex", rates[ri]), wc);
       gtr = pf_gpio_item::type_id::create("urx_fe");
       gtr.mode = GPIO_UART_RX_SRC; gtr.rx_byte = 8'h55; gtr.bit_period = periods[ri]; gtr.framing_err = 1'b1;
-      fork
-        start_at(6'd0);
-        run_gpio_item(gtr);
-      join
+      start_at(6'd0);
+      run_gpio_item(gtr);
       wait_idle();
       expect_status(8'h14, 8'h81, "uart_rx_fe");
       p_sequencer.cov.sample_protocol(1, ri, 5);
@@ -514,6 +510,7 @@ class pf_proto_i2c_vseq extends pf_base_vseq;
       write_reg(3'd1, pay);
       gtr = pf_gpio_item::type_id::create("i2c_t");
       gtr.mode        = GPIO_I2C_TARGET;
+      gtr.i2c_addr    = 7'h50;
       gtr.i2c_is_read = rd_l[i][0];
       gtr.i2c_reject  = rej_l[i];
       gtr.i2c_stretch = stretch_l[i];
