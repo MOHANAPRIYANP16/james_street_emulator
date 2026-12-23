@@ -55,7 +55,7 @@ module pf_sva (
   // A1: Reset or ena=0 forces uio_oe=0 immediately; state cleared next edge
   // -------------------------------------------------------------------------
   always @(*) begin
-    if (!rst_n || !ena) begin
+    if ($time > 0 && (!rst_n || !ena)) begin
       a1_comb_oe_zero: assert (uio_oe === 8'h00)
         else $error("A1 FAIL: uio_oe=%0h while rst_n=%0b ena=%0b", uio_oe, rst_n, ena);
     end

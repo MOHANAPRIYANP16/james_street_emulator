@@ -1,7 +1,9 @@
 `default_nettype wire
 // ============================================================================
 // pf_bind.sv - Binds read-only pf_probe_if and pf_sva into DUT top
+// Wrapped in module pf_bind so both Questa and VCS elaborate it cleanly.
 // ============================================================================
+module pf_bind;
 bind tt_um_mohanapriyan_protocolforge pf_probe_if u_probe (
   .clk           (clk),
   .reset         (reset),
@@ -98,3 +100,4 @@ bind tt_um_mohanapriyan_protocolforge pf_sva u_sva (
   .host_finish   (host.finish),
   .flags         (host.flags)
 );
+endmodule

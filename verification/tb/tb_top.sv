@@ -18,6 +18,9 @@ module tb_top;
 
   wire [7:0] ui_in_w = {host_if.ui_rsv, host_if.cs_n, host_if.mosi, host_if.sck};
 
+  // Bind module (ensures Questa & VCS both elaborate u_probe and u_sva)
+  pf_bind u_bind ();
+
   // DUT instantiation
   tt_um_mohanapriyan_protocolforge dut (
     .ui_in   (ui_in_w),
