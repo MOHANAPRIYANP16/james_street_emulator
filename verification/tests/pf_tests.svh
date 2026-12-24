@@ -62,5 +62,6 @@ endclass
 `PF_DEFINE_TEST(proto_i2c_test,        pf_proto_i2c_vseq)
 `PF_DEFINE_TEST(reload_protocol_test,  pf_reload_protocol_vseq)
 `PF_DEFINE_TEST(max_wait_test,         pf_max_wait_vseq)
+`PF_DEFINE_TEST(coverage_closure_test, pf_coverage_closure_vseq)
 
 `endif

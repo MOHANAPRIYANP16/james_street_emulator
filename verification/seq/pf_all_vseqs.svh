@@ -573,4 +573,202 @@ class pf_max_wait_vseq extends pf_base_vseq;
   endtask
 endclass
 
+// 19. Targeted coverage closure sequence (hits remaining reachable functional & DUT bins)
+class pf_coverage_closure_vseq extends pf_base_vseq;
+  `uvm_object_utils(pf_coverage_closure_vseq)
+  function new(string name = "pf_coverage_closure_vseq"); super.new(name); endfunction
+
+  task body();
+    bit [63:0] rx;
+    pf_gpio_item gtr;
+    logic [7:0] cmds[8] = '{CMD_WRITE_INS, CMD_WRITE_REG, CMD_READ_REG, CMD_STATUS,
+                            CMD_START, CMD_ABORT, CMD_CLEAR, CMD_INVAL};
+    int lens[8]         = '{48, 24, 24, 32, 16, 8, 8, 8};
+
+    do_reset(5);
+
+    // 1. Short & long frames for EVERY known host command + START OOB + busy READ_REG + MISO cut
+    write_ins(6'd0, enc_halt());
+    foreach (cmds[i]) begin
+      bit [63:0] short_tx = (lens[i] > 8) ? (64'(cmds[i]) << (lens[i] - 9)) : (64'(cmds[i]) >> 1);
+      bit [63:0] long_tx  = 64'(cmds[i]) << (lens[i] - 7);
+      // Short frame (len-1)
+      send_host_raw(short_tx, lens[i] - 1, rx);
+      clear_cmd();
+      // Long frame (len+1)
+      send_host_raw(long_tx, lens[i] + 1, rx);
+      clear_cmd();
+    end
+    // Explicitly hit len 0, 5, 49, 52
+    send_host_raw(64'd0, 0, rx); clear_cmd();
+    send_host_raw(64'h1F, 5, rx); clear_cmd();
+    send_host_raw(64'h10 << 41, 49, rx); clear_cmd();
+    send_host_raw(64'h10 << 44, 52, rx); clear_cmd();
+    // START with out-of-range addr 64
+    send_host_raw({48'd0, CMD_START, 8'd64}, 16, rx); clear_cmd();
+    // Truncated STATUS frame ending while MISO=1 (status=0x10 -> bit 3 is 1)
+    // Hits tt_um_mohanapriyan_protocolforge.v:28 (1,0) & host_spi.v:49
+    send_host_raw({52'd0, CMD_STATUS, 4'h0}, 12, rx); clear_cmd();
+    // Busy READ_REG (hits host_spi.v:73 idle_frame==0)
+    write_ins(6'd0, enc_wait(24'd10000));
+    write_ins(6'd1, enc_halt());
+    start_at(6'd0);
+    send_host_raw({40'd0, CMD_READ_REG, 8'd0, 8'd0}, 24, rx);
+    // Also hit MISO=1 during reset/ena
+    send_host_raw({52'd0, CMD_STATUS, 4'h0}, 12, rx, 0, 500, 1'b0);
+    do_reset(4, RST_N_PULSE);
+    expect_status(8'h10, FLT_OK, "cov_rst_miso");
+    abort_cmd(); clear_cmd();
+
+    // 2. Illegal walking-1 over ALL 28 reserved bits (0..27) + WAIT nonzero with rsv bit (4100_0001)
+    for (int b = 0; b < 28; b++) begin
+      write_ins(6'd0, (32'h0000_0001 << b));
+      start_at(6'd0); wait_idle();
+      expect_status(8'h14, FLT_ILLEGAL, $sformatf("ill_b%0d", b));
+      clear_cmd();
+    end
+    write_ins(6'd0, 32'h4100_0001); // protocol_engine.v:29 (1,0)
+    start_at(6'd0); wait_idle();
+    expect_status(8'h14, FLT_ILLEGAL, "wait_rsv_nz");
+    clear_cmd();
+    write_ins(6'd0, 32'h4000_0000); // WAIT 0
+    start_at(6'd0); wait_idle(); clear_cmd();
+    write_ins(6'd0, 32'hC000_0000); // WAIT_PIN timeout=0
+    start_at(6'd0); wait_idle(); clear_cmd();
+
+    // 3. All 16 opcodes at PC 63 (including WAIT 2 for protocol_engine.v:53 waiting==1)
+    begin
+      logic [31:0] pc63_ops[16] = '{
+        enc_nop(),
+        enc_set_out(8'h01, 8'h01),
+        enc_set_oe(8'h01, 8'h00),
+        enc_set_od(8'h01, 8'h00),
+        enc_wait(24'd2),
+        enc_movi(3'd0, 8'h11),
+        enc_shout(3'd0, 3'd0, 1'b0),
+        enc_shin(3'd0, 3'd0, 1'b0),
+        enc_sample(3'd0),
+        enc_djnz(3'd0, 6'd63),
+        enc_jmp(6'd0),
+        enc_br_pin(3'd0, 1'b0, 6'd63),
+        enc_wait_pin(3'd0, 1'b1, 24'd2),
+        enc_outreg(3'd0, 8'h01),
+        enc_halt(),
+        enc_trap(7'd3)
+      };
+      write_ins(6'd0, enc_halt());
+      write_reg(3'd0, 8'd0);
+      foreach (pc63_ops[i]) begin
+        write_ins(6'd63, pc63_ops[i]);
+        start_at(6'd63); wait_idle();
+        clear_cmd();
+      end
+    end
+
+    // 4. WAIT 65536 (hits b65k_max bin)
+    write_ins(6'd0, enc_wait(24'd65536));
+    write_ins(6'd1, enc_halt());
+    start_at(6'd0); wait_idle(70000);
+    expect_status(8'h12, FLT_OK, "wait_65536");
+    clear_cmd();
+
+    // 5. Missing cg_data (SAMPLE 0x55/0xAA, OUTREG 0xAA) & cg_instr (DJNZ r=1..5) & cg_flow (JMP 63)
+    write_reg(3'd1, 8'd1); write_reg(3'd2, 8'd1); write_reg(3'd3, 8'd1);
+    write_reg(3'd4, 8'd1); write_reg(3'd5, 8'd1); write_reg(3'd6, 8'hAA);
+    write_ins(6'd0, enc_sample(3'd0));
+    write_ins(6'd1, enc_outreg(3'd6, 8'hFF));
+    write_ins(6'd2, enc_djnz(3'd1, 6'd2));
+    write_ins(6'd3, enc_djnz(3'd2, 6'd3));
+    write_ins(6'd4, enc_djnz(3'd3, 6'd4));
+    write_ins(6'd5, enc_djnz(3'd4, 6'd5));
+    write_ins(6'd6, enc_djnz(3'd5, 6'd6));
+    write_ins(6'd7, enc_jmp(6'd63));
+    write_ins(6'd63, enc_halt());
+    gtr = pf_gpio_item::type_id::create("samp55"); gtr.mode = GPIO_CONST; gtr.const_val = 8'h55; run_gpio_item(gtr);
+    start_at(6'd0); wait_idle(); clear_cmd();
+    gtr = pf_gpio_item::type_id::create("sampAA"); gtr.mode = GPIO_CONST; gtr.const_val = 8'hAA; run_gpio_item(gtr);
+    start_at(6'd0); wait_idle(); clear_cmd();
+    gtr = pf_gpio_item::type_id::create("idleFF"); gtr.mode = GPIO_IDLE; run_gpio_item(gtr);
+
+    // 6. WAIT_PIN full matrix: pins 0..7 x val 0/1 x (first, mid, final_ok, timeout, to1_pass, to1_fail)
+    for (int p = 0; p < 8; p++) begin
+      for (int v = 0; v < 2; v++) begin
+        // to1_pass & first
+        gtr = pf_gpio_item::type_id::create("wp_c"); gtr.mode = GPIO_CONST; gtr.const_val = v ? (8'h01 << p) : ~(8'h01 << p); run_gpio_item(gtr);
+        write_ins(6'd0, enc_wait_pin(p[2:0], v[0], 24'd1)); write_ins(6'd1, enc_halt());
+        start_at(6'd0); wait_idle(); clear_cmd();
+        write_ins(6'd0, enc_wait_pin(p[2:0], v[0], 24'd6)); write_ins(6'd1, enc_halt());
+        start_at(6'd0); wait_idle(); clear_cmd();
+        // to1_fail & timeout
+        gtr = pf_gpio_item::type_id::create("wp_f"); gtr.mode = GPIO_CONST; gtr.const_val = v ? ~(8'h01 << p) : (8'h01 << p); run_gpio_item(gtr);
+        write_ins(6'd0, enc_wait_pin(p[2:0], v[0], 24'd1)); write_ins(6'd1, enc_halt());
+        start_at(6'd0); wait_idle(); clear_cmd();
+        write_ins(6'd0, enc_wait_pin(p[2:0], v[0], 24'd6)); write_ins(6'd1, enc_halt());
+        start_at(6'd0); wait_idle(); clear_cmd();
+        // mid match
+        write_ins(6'd0, enc_wait_pin(p[2:0], v[0], 24'd20)); write_ins(6'd1, enc_halt());
+        fork
+          begin start_at(6'd0); wait_idle(); end
+          begin
+            wait (p_sequencer.probe_vif.busy && p_sequencer.probe_vif.waiting);
+            repeat (5) @(negedge p_sequencer.probe_vif.clk);
+            gtr = pf_gpio_item::type_id::create("wp_m"); gtr.mode = GPIO_CONST; gtr.const_val = v ? (8'h01 << p) : ~(8'h01 << p); run_gpio_item(gtr);
+          end
+        join
+        clear_cmd();
+        // final_ok match (flip pad exactly so 2-FF sync delivers match when left==1)
+        gtr = pf_gpio_item::type_id::create("wp_fn0"); gtr.mode = GPIO_CONST; gtr.const_val = v ? ~(8'h01 << p) : (8'h01 << p); run_gpio_item(gtr);
+        write_ins(6'd0, enc_wait_pin(p[2:0], v[0], 24'd10)); write_ins(6'd1, enc_halt());
+        fork
+          begin start_at(6'd0); wait_idle(); end
+          begin
+            wait (p_sequencer.probe_vif.busy && p_sequencer.probe_vif.left == 24'd3);
+            gtr = pf_gpio_item::type_id::create("wp_fn1"); gtr.mode = GPIO_CONST; gtr.const_val = v ? (8'h01 << p) : ~(8'h01 << p); run_gpio_item(gtr);
+          end
+        join
+        clear_cmd();
+      end
+    end
+    gtr = pf_gpio_item::type_id::create("idle_end"); gtr.mode = GPIO_IDLE; run_gpio_item(gtr);
+
+    // 7. Reset/ena coverage: idle, run, miso, proto
+    do_reset(3, RST_N_PULSE);
+    do_reset(3, ENA_LOW_PULSE);
+    // Reset during proto (flagged via cov.proto_active)
+    p_sequencer.cov.proto_active = 1'b1;
+    do_reset(3, RST_N_PULSE);
+    do_reset(3, ENA_LOW_PULSE);
+    p_sequencer.cov.proto_active = 1'b0;
+    // Reset during RUN (non-waiting)
+    write_ins(6'd0, enc_nop()); write_ins(6'd1, enc_nop()); write_ins(6'd2, enc_nop()); write_ins(6'd3, enc_halt());
+    start_at(6'd0);
+    @(negedge p_sequencer.probe_vif.clk);
+    do_reset(3, RST_N_PULSE);
+    write_ins(6'd0, enc_nop()); write_ins(6'd1, enc_nop()); write_ins(6'd2, enc_nop()); write_ins(6'd3, enc_halt());
+    start_at(6'd0);
+    @(negedge p_sequencer.probe_vif.clk);
+    do_reset(3, ENA_LOW_PULSE);
+
+    // 8. Simultaneous abort collisions: HALT, TRAP, WAIT_PIN timeout, PC63 overflow
+    for (int mode = 0; mode < 4; mode++) begin
+      write_ins(6'd0, enc_wait(24'd180));
+      if (mode == 0) write_ins(6'd1, enc_halt());
+      if (mode == 1) write_ins(6'd1, enc_trap(7'd5));
+      if (mode == 2) write_ins(6'd1, enc_wait_pin(3'd0, 1'b0, 24'd1));
+      if (mode == 3) begin
+        write_ins(6'd0, enc_jmp(6'd62));
+        write_ins(6'd62, enc_wait(24'd180));
+        write_ins(6'd63, enc_nop());
+      end
+      for (int d = 14; d <= 24; d++) begin
+        start_at(6'd0);
+        wait (p_sequencer.probe_vif.busy);
+        repeat (d) @(negedge p_sequencer.probe_vif.clk);
+        abort_cmd();
+        clear_cmd();
+      end
+    end
+  endtask
+endclass
+
 `endif

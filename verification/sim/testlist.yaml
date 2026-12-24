@@ -17,6 +17,7 @@ regress:
   - { name: proto_spi_test,        seeds: [1] }
   - { name: proto_i2c_test,        seeds: [1] }
   - { name: reload_protocol_test,  seeds: [1] }
+  - { name: coverage_closure_test, seeds: [1] }
 
 nightly:
   - { name: max_wait_test,         seeds: [1], watchdog_ns: 1000000000 }

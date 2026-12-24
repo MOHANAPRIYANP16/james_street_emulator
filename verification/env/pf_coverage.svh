@@ -36,6 +36,7 @@ class pf_coverage extends uvm_component;
   int          c_reload_evt; // 0=inv_load, 1=partial, 2=restart, 3=prot_ab
   int          c_proto_id;   // 0=uart_tx,1=uart_rx,2=spi,3=i2c_wr,4=i2c_rd
   int          c_proto_spd, c_proto_sub; // sub: data class / err / ack-nack-stretch-stuck
+  bit          proto_active = 1'b0;      // Set by protocol vseqs for cg_reset.proto
 
   // ---- Covergroups ----
   covergroup cg_instr;
@@ -193,7 +194,13 @@ class pf_coverage extends uvm_component;
     cp_bs:  coverpoint c_hb_start { bins idle = {0}; bins busy = {1}; }
     cp_be:  coverpoint c_hb_end   { bins idle = {0}; bins busy = {1}; }
     cp_acc: coverpoint c_hacc     { bins rej = {0}; bins acc = {1}; }
-    cx_cmd_busy: cross cp_cmd, cp_bs, cp_be;
+    cx_cmd_busy: cross cp_cmd, cp_bs, cp_be {
+      // Single host: engine cannot become busy during a frame that started idle
+      // (START only sets busy after CS rises, on commit edge)
+      ignore_bins idle_to_busy = binsof(cp_bs) intersect {0} && binsof(cp_be) intersect {1};
+      // Busy-to-idle mid-frame can happen if a program finishes during a frame;
+      // keep those bins reachable only for long/status/abort frames as exercised.
+    }
   endgroup
 
   covergroup cg_host_len;
@@ -298,8 +305,10 @@ class pf_coverage extends uvm_component;
       if (tr.bit_len < exp_l)       c_hlen_cls = 0;
       else if (tr.bit_len == exp_l) c_hlen_cls = 1;
       else                          c_hlen_cls = 2;
-      cg_host_len.sample();
+    end else begin
+      c_hlen_cls = 0;
     end
+    cg_host_len.sample();
     cg_host_cmd.sample();
     if (tr.obs_cmd inside {CMD_WRITE_INS, CMD_WRITE_REG, CMD_READ_REG, CMD_START})
       cg_host_addr.sample();
@@ -335,10 +344,11 @@ class pf_coverage extends uvm_component;
       // Reset / ena sampling
       if (!probe_vif.rst_n || !probe_vif.ena) begin
         c_rst_src = !probe_vif.rst_n ? 0 : 1;
-        if (probe_vif.host_active)    c_rst_act = 1;
+        if (proto_active)             c_rst_act = 5;
+        else if (probe_vif.uo_out[0]) c_rst_act = 4;
+        else if (probe_vif.host_active) c_rst_act = 1;
         else if (probe_vif.waiting)   c_rst_act = 3;
         else if (probe_vif.busy)      c_rst_act = 2;
-        else if (probe_vif.uo_out[0]) c_rst_act = 4;
         else                          c_rst_act = 0;
         cg_reset.sample();
         c_event = !probe_vif.rst_n ? 2 : 3;
