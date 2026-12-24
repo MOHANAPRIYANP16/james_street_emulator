@@ -1,0 +1,1386 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Author" content="<username>"> <meta name="GENERATOR" content="urg/version [en] (platform name) [urg]">
+<title>Unified Coverage Report :: Module :: pf_sva</title>
+<link type="text/css" rel="stylesheet" href="css/.urg.css">
+<link type="text/css" rel="stylesheet" href="css/.layout.css">
+<link type="text/css" rel="stylesheet" href="css/.breadcrumb.css">
+<script type="text/javascript" src="js/.jquery.js"></script>
+<script type="text/javascript" src="js/.jquery-ui.js"></script>
+<script type="text/javascript" src="js/.sortable.js"></script>
+<script type="text/javascript" src="js/.layout.js"></script>
+<script type="text/javascript" src="js/.breadcrumb.js"></script>
+<script type="text/javascript">
+var layout, westLayout, centerLayout;
+$(document).ready(function () {
+  if ($("#north-bread-crumb")) {
+    $("#north-bread-crumb").jBreadCrumb({easing:'swing'})
+  }
+  layout = $("body").layout({ 
+    resizable: true,
+    spacing_open: 4,
+    spacing_closed: 4,
+    north: {
+      size: 76
+    },
+    south: {
+      size: 45,
+      initClosed: true
+    },
+    west: {
+      size: 500,
+      resizable: true,
+      initClosed: false
+    }
+  });
+  centerLayout = $('div.ui-layout-center').layout({
+    north__paneSelector: ".ui-layout-center-inner-north",
+    center__paneSelector: ".ui-layout-center-inner-center", 
+    north__size: 50,
+    spacing_open: 4,
+    spacing_closed: 4
+  });
+});
+</script>
+</head>
+<body onLoad="initPage();"><div class="ui-layout-north">
+<div class="logo"></div>
+<center class="pagetitle">Module Definition</center>
+<div align="center"><a href="dashboard.html" ><b>dashboard</b></a> | <a href="hierarchy.html" ><b>hierarchy</b></a> | <a href="modlist.html" ><b>modlist</b></a> | <a href="groups.html" ><b>groups</b></a> | <a href="tests.html" ><b>tests</b></a> | <a href="asserts.html" ><b>asserts</b></a></div>
+
+</div>
+<div class="ui-layout-west">
+<div name='tag_pf_sva'>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module : <a href="#"  onclick="showContent('tag_pf_sva')">pf_sva</a></span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="s9 cl rt"> 95.95</td>
+<td class="s10 cl rt"><a href="mod2.html#Line" >100.00</a></td>
+<td class="s9 cl rt"><a href="mod2.html#Cond" > 91.18</a></td>
+<td class="s8 cl rt"><a href="mod2.html#Toggle" > 88.57</a></td>
+<td class="wht cl rt"></td>
+<td class="s10 cl rt"><a href="mod2.html#Branch" >100.00</a></td>
+<td class="s10 cl rt"><a href="mod2.html#Assert" >100.00</a></td>
+</tr></table><br clear=all>
+<span class=repname>Source File(s) : </span>
+<br clear=all>
+<a href="javascript:void(0);"  onclick="openSrcFile('/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/../sva/pf_sva.sv')">/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/../sva/pf_sva.sv</a><br clear=all>
+<br clear=all>
+<span class=repname>Module self-instances :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod2.html#inst_tag_2"  onclick="showContent('inst_tag_2')">tb_top.dut.u_sva</a></td>
+<td class="s9 cl rt"> 95.95</td>
+<td class="s10 cl rt"><a href="mod2.html#Line" >100.00</a></td>
+<td class="s9 cl rt"><a href="mod2.html#Cond" > 91.18</a></td>
+<td class="s8 cl rt"><a href="mod2.html#Toggle" > 88.57</a></td>
+<td class="wht cl rt"></td>
+<td class="s10 cl rt"><a href="mod2.html#Branch" >100.00</a></td>
+<td class="s10 cl rt"><a href="mod2.html#Assert" >100.00</a></td>
+</tr></table></div>
+</div>
+<br clear=all>
+<div name='tag_pf_sva'>
+<hr>
+<a name="inst_tag_2"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy.html#tag_urg_inst_2" >tb_top.dut.u_sva</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="s9 cl rt"> 95.95</td>
+<td class="s10 cl rt"><a href="mod2.html#Line" >100.00</a></td>
+<td class="s9 cl rt"><a href="mod2.html#Cond" > 91.18</a></td>
+<td class="s8 cl rt"><a href="mod2.html#Toggle" > 88.57</a></td>
+<td class="wht cl rt"></td>
+<td class="s10 cl rt"><a href="mod2.html#Branch" >100.00</a></td>
+<td class="s10 cl rt"><a href="mod2.html#Assert" >100.00</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td class="s9 cl rt"> 95.95</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s9 cl rt"> 91.18</td>
+<td class="s8 cl rt"> 88.57</td>
+<td class="wht cl rt"></td>
+<td class="s10 cl rt">100.00</td>
+<td class="s10 cl rt">100.00</td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td><td class="alfsrt">NAME</td></tr><tr>
+<td class="s8 cl rt"> 88.80</td>
+<td class="wht cl rt"></td>
+<td class="s8 cl rt"> 83.33</td>
+<td class="s9 cl rt"> 94.26</td>
+<td class="wht cl rt"></td>
+<td class="wht cl rt"></td>
+<td class="wht cl rt"></td>
+<td><a href="mod13.html#inst_tag_13" >dut</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td>ASSERT</td></tr><tr>
+<td colspan=8>no children</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<hr>
+Since this is the module's only instance, the coverage report is the same as for the module.</div>
+<div class="ui-layout-center">
+<div class="ui-layout-center-inner-center">
+<div name='tag_pf_sva'>
+<a name="Line"></a>
+Line Coverage for Module : <a href="mod2.html" >pf_sva</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s10"><td class="lf">TOTAL</td><td></td><td>28</td><td>28</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">INITIAL</td><td>49</td><td>1</td><td>1</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>51</td><td>2</td><td>2</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>58</td><td>1</td><td>1</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>168</td><td>24</td><td>24</td><td>100.00</td></tr>
+</table>
+<pre class="code"><br clear=all>
+48                        logic rst_seen;
+49         1/1            initial rst_seen = 1'b0;
+50                        always @(posedge clk) begin
+51         2/2              if (!rst_n || !ena) rst_seen &lt;= 1'b1;
+                        MISSING_ELSE
+52                        end
+53                      
+54                        // -------------------------------------------------------------------------
+55                        // A1: Reset or ena=0 forces uio_oe=0 immediately; state cleared next edge
+56                        // -------------------------------------------------------------------------
+57                        always @(*) begin
+58         1/1              if ($time &gt; 0 &amp;&amp; (!rst_n || !ena)) begin
+59                            a1_comb_oe_zero: assert #0 (uio_oe === 8'h00)
+60                              else $error(&quot;A1 FAIL: uio_oe=%0h while rst_n=%0b ena=%0b&quot;, uio_oe, rst_n, ena);
+61                          end
+                        MISSING_ELSE
+62                        end
+63                      
+64                        property p_a1_rst_sync_clear;
+65                          @(posedge clk) (!rst_n || !ena) |=&gt; (
+66                            (busy === 1'b0) &amp;&amp; (done === 1'b0) &amp;&amp; (code === 8'h00) &amp;&amp; (pc === 6'd0) &amp;&amp;
+67                            (flags === 8'h10) &amp;&amp; (rf_flat === 64'd0) &amp;&amp; (valid_map === 64'd0) &amp;&amp;
+68                            (dout === 8'h00) &amp;&amp; (oe === 8'h00) &amp;&amp; (od === 8'h00) &amp;&amp; (uio_oe === 8'h00)
+69                          );
+70                        endproperty
+71                        a1_rst_sync_clear: assert property (p_a1_rst_sync_clear)
+72                          else $error(&quot;A1 FAIL: state not cleared on edge after reset/ena=0&quot;);
+73                        c1_rst_sync_clear: cover property (p_a1_rst_sync_clear);
+74                      
+75                        // -------------------------------------------------------------------------
+76                        // A2: Nonzero fault code implies uio_oe=0, BUSY=0, DONE=0
+77                        // -------------------------------------------------------------------------
+78                        property p_a2_fault_safe;
+79                          @(posedge clk) disable iff (reset)
+80                            (code != 8'h00) |-&gt; (uio_oe === 8'h00 &amp;&amp; busy === 1'b0 &amp;&amp; done === 1'b0);
+81                        endproperty
+82                        a2_fault_safe: assert property (p_a2_fault_safe)
+83                          else $error(&quot;A2 FAIL: code=%0h uio_oe=%0h busy=%0b done=%0b&quot;, code, uio_oe, busy, done);
+84                        c2_fault_safe: cover property (@(posedge clk) disable iff (reset) (code != 8'h00));
+85                      
+86                        // -------------------------------------------------------------------------
+87                        // A3: Never BUSY and DONE together; READY == !BUSY
+88                        // -------------------------------------------------------------------------
+89                        property p_a3_busy_done_ready;
+90                          @(posedge clk) disable iff (reset)
+91                            !(busy &amp;&amp; done) &amp;&amp; (uo_out[1] === !busy);
+92                        endproperty
+93                        a3_busy_done_ready: assert property (p_a3_busy_done_ready)
+94                          else $error(&quot;A3 FAIL: busy=%0b done=%0b ready=%0b&quot;, busy, done, uo_out[1]);
+95                        c3_busy_seen: cover property (@(posedge clk) disable iff (reset) busy);
+96                        c3_done_seen: cover property (@(posedge clk) disable iff (reset) done);
+97                      
+98                        // -------------------------------------------------------------------------
+99                        // A4: Open-drain pin with OE set is never driven high
+100                       // -------------------------------------------------------------------------
+101                       property p_a4_od_never_high;
+102                         @(posedge clk) disable iff (reset)
+103                           (((od &amp; uio_oe) &amp; uio_out) === 8'h00);
+104                       endproperty
+105                       a4_od_never_high: assert property (p_a4_od_never_high)
+106                         else $error(&quot;A4 FAIL: od=%0h uio_oe=%0h uio_out=%0h&quot;, od, uio_oe, uio_out);
+107                       c4_od_active: cover property (@(posedge clk) disable iff (reset) ((od &amp; oe) != 8'h00));
+108                     
+109                       // -------------------------------------------------------------------------
+110                       // A5: No RAM write, host reg write, invalidate, or clear while busy
+111                       // -------------------------------------------------------------------------
+112                       property p_a5_no_host_mut_busy;
+113                         @(posedge clk) disable iff (reset)
+114                           busy |-&gt; (!ram_we &amp;&amp; !host_we &amp;&amp; !invalidate &amp;&amp; !clear);
+115                       endproperty
+116                       a5_no_host_mut_busy: assert property (p_a5_no_host_mut_busy)
+117                         else $error(&quot;A5 FAIL: host mutated state while busy (ram_we=%0b host_we=%0b inv=%0b clr=%0b)&quot;,
+118                                     ram_we, host_we, invalidate, clear);
+119                       c5_host_fin_busy: cover property (@(posedge clk) disable iff (reset) (busy &amp;&amp; host_finish));
+120                     
+121                       // -------------------------------------------------------------------------
+122                       // A6: No engine register write or GPIO issue while idle
+123                       // -------------------------------------------------------------------------
+124                       property p_a6_no_core_idle;
+125                         @(posedge clk) disable iff (reset)
+126                           !busy |-&gt; (!core_we &amp;&amp; !issue);
+127                       endproperty
+128                       a6_no_core_idle: assert property (p_a6_no_core_idle)
+129                         else $error(&quot;A6 FAIL: core_we=%0b issue=%0b while idle&quot;, core_we, issue);
+130                       c6_core_active: cover property (@(posedge clk) disable iff (reset) (busy &amp;&amp; (core_we || issue)));
+131                     
+132                       // -------------------------------------------------------------------------
+133                       // A7: No instruction with side effects issues from an invalid address
+134                       // -------------------------------------------------------------------------
+135                       property p_a7_no_issue_invalid;
+136                         @(posedge clk) disable iff (reset)
+137                           (busy &amp;&amp; !loaded) |-&gt; (!issue &amp;&amp; !core_we);
+138                       endproperty
+139                       a7_no_issue_invalid: assert property (p_a7_no_issue_invalid)
+140                         else $error(&quot;A7 FAIL: issue=%0b core_we=%0b at unloaded pc=%0d&quot;, issue, core_we, pc);
+141                       c7_invalid_fetch: cover property (@(posedge clk) disable iff (reset) (busy &amp;&amp; !loaded));
+142                     
+143                       // -------------------------------------------------------------------------
+144                       // A8: During WAIT / WAIT_PIN, PC is stable and left decrements by 1
+145                       // -------------------------------------------------------------------------
+146                       property p_a8_wait_pc_left;
+147                         @(posedge clk) disable iff (reset)
+148                           (busy &amp;&amp; waiting &amp;&amp; !release_pins &amp;&amp; !start &amp;&amp; (left != 24'd0))
+149                           |=&gt; (pc == $past(pc)) &amp;&amp; (left == ($past(left) - 24'd1));
+150                       endproperty
+151                       a8_wait_pc_left: assert property (p_a8_wait_pc_left)
+152                         else $error(&quot;A8 FAIL: WAIT/WAIT_PIN pc=%0d left=%0d prev_left=%0d&quot;,
+153                                     pc, left, $past(left));
+154                       c8_wait_pc_left: cover property (p_a8_wait_pc_left);
+155                     
+156                       // -------------------------------------------------------------------------
+157                       // A9: WAIT n retires after exactly n clocks (auxiliary counter, handles up to 2^24-1)
+158                       // -------------------------------------------------------------------------
+159                       logic        w_active;
+160                       logic        w_check_retire;
+161                       logic [5:0]  w_pc;
+162                       logic [23:0] w_target;
+163                       logic [23:0] w_elapsed;
+164                       logic        w_retire_ok_pulse;
+165                       logic        w_retire_1_pulse;
+166                     
+167                       always @(posedge clk) begin
+168        1/1              w_retire_ok_pulse &lt;= 1'b0;
+169        1/1              w_retire_1_pulse  &lt;= 1'b0;
+170        1/1              if (reset || aborting || start) begin
+171        1/1                w_active       &lt;= 1'b0;
+172        1/1                w_check_retire &lt;= 1'b0;
+173        1/1                w_elapsed      &lt;= 24'd0;
+174                         end else begin
+175        1/1                if (w_check_retire) begin
+176        1/1                  w_check_retire &lt;= 1'b0;
+177                             a9_wait_retire_step: assert (
+178                               (left == 24'd0) &amp;&amp;
+179                               ((pc == (w_pc + 6'd1)) || ((w_pc == 6'd63) &amp;&amp; (code == 8'h05)))
+180                             ) else $error(&quot;A9 FAIL: WAIT n=%0d at pc=%0d retired wrong (pc=%0d left=%0d code=%0h)&quot;,
+181                                           w_target, w_pc, pc, left, code);
+182        1/1                  w_retire_ok_pulse &lt;= 1'b1;
+183                           end
+                        MISSING_ELSE
+184                     
+185        1/1                if (!w_active) begin
+186        1/1                  if (busy &amp;&amp; loaded &amp;&amp; !illegal &amp;&amp; !unsafe_mode &amp;&amp; (op == 4'h4) &amp;&amp; (left == 24'd0)) begin
+187        1/1                    if (ins[23:0] == 24'd1) begin
+188        1/1                      w_pc             &lt;= pc;
+189        1/1                      w_target         &lt;= 24'd1;
+190        1/1                      w_check_retire   &lt;= 1'b1;
+191        1/1                      w_retire_1_pulse &lt;= 1'b1;
+192                               end else begin
+193        1/1                      w_active  &lt;= 1'b1;
+194        1/1                      w_pc      &lt;= pc;
+195        1/1                      w_target  &lt;= ins[23:0];
+196        1/1                      w_elapsed &lt;= 24'd1;
+197                               end
+198                             end
+                        MISSING_ELSE
+199                           end else begin
+200                             a9_wait_hold: assert (busy &amp;&amp; (pc == w_pc) &amp;&amp; (left == (w_target - w_elapsed)))
+201                               else $error(&quot;A9 FAIL: WAIT n=%0d elapsed=%0d expected_left=%0d got left=%0d pc=%0d busy=%0b&quot;,
+202                                           w_target, w_elapsed, (w_target - w_elapsed), left, pc, busy);
+203        1/1                  if (w_elapsed == (w_target - 24'd1)) begin
+204        1/1                    w_active       &lt;= 1'b0;
+205        1/1                    w_check_retire &lt;= 1'b1;
+206                             end else begin
+207        1/1                    w_elapsed &lt;= w_elapsed + 24'd1;
+</pre>
+<hr>
+<a name="Cond"></a>
+Cond Coverage for Module : <a href="mod2.html" >pf_sva</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="3" width="82">
+<tr><th></th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s9"><td class="lf">Conditions</td><td>34</td><td>31</td><td>91.18</td></tr>
+<tr class="s9"><td class="lf">Logical</td><td>34</td><td>31</td><td>91.18</td></tr>
+<tr class="wht"><td class="lf">Non-Logical</td><td>0</td><td>0</td><td></td></tr>
+<tr class="wht"><td class="lf">Event</td><td>0</td><td>0</td><td></td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       51
+ EXPRESSION (((!rst_n)) || ((!ena)))
+             -----1----    ----2---
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       170
+ EXPRESSION (reset || aborting || start)
+             --1--    ----2---    --3--
+</pre>
+<table class="noborder">
+<col span="3" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       186
+ EXPRESSION (busy &amp;&amp; loaded &amp;&amp; ((!illegal)) &amp;&amp; ((!unsafe_mode)) &amp;&amp; (op == 4'h4) &amp;&amp; (left == 24'b0))
+             --1-    ---2--    ------3-----    --------4-------    ------5-----    -------6-------
+</pre>
+<table class="noborder">
+<col span="6" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>-4-</th><th>-5-</th><th>-6-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       186
+ SUB-EXPRESSION (op == 4'h4)
+                ------1-----
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       186
+ SUB-EXPRESSION (left == 24'b0)
+                -------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       187
+ EXPRESSION (ins[23:0] == 24'b1)
+            ----------1---------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       203
+ EXPRESSION (w_elapsed == (w_target - 24'b1))
+            ----------------1----------------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       252
+ EXPRESSION (ram_we | host_we | read_ok | status_ok | start | aborting | clear | invalidate)
+             ---1--   ---2---   ---3---   ----4----   --5--   ----6---   --7--   -----8----
+</pre>
+<table class="noborder">
+<col span="8" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>-4-</th><th>-5-</th><th>-6-</th><th>-7-</th><th>-8-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       253
+ EXPRESSION (host_finish &amp;&amp; ((!host_any_ok)))
+             -----1-----    --------2-------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<hr>
+<a name="Toggle"></a>
+Toggle Coverage for Module : <a href="mod2.html" >pf_sva</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s8">
+<td>Totals</td>
+<td class="rt">48</td>
+<td class="rt">40</td>
+<td class="rt">83.33 </td>
+</tr><tr class="s8">
+<td>Total Bits</td>
+<td class="rt">700</td>
+<td class="rt">620</td>
+<td class="rt">88.57 </td>
+</tr><tr class="s8">
+<td nowrap>Total Bits 0->1</td>
+<td class="rt">350</td>
+<td class="rt">309</td>
+<td class="rt">88.29 </td>
+</tr><tr class="s8">
+<td nowrap>Total Bits 1->0</td>
+<td class="rt">350</td>
+<td class="rt">311</td>
+<td class="rt">88.86 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s8">
+<td>Ports</td>
+<td class="rt">38</td>
+<td class="rt">33</td>
+<td class="rt">86.84 </td>
+</tr><tr class="s9">
+<td>Port Bits</td>
+<td class="rt">578</td>
+<td class="rt">542</td>
+<td class="rt">93.77 </td>
+</tr><tr class="s9">
+<td nowrap>Port Bits 0->1</td>
+<td class="rt">289</td>
+<td class="rt">271</td>
+<td class="rt">93.77 </td>
+</tr><tr class="s9">
+<td nowrap>Port Bits 1->0</td>
+<td class="rt">289</td>
+<td class="rt">271</td>
+<td class="rt">93.77 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s7">
+<td>Signals</td>
+<td class="rt">10</td>
+<td class="rt">7</td>
+<td class="rt">70.00 </td>
+</tr><tr class="s6">
+<td>Signal Bits</td>
+<td class="rt">122</td>
+<td class="rt">78</td>
+<td class="rt">63.93 </td>
+</tr><tr class="s6">
+<td nowrap>Signal Bits 0->1</td>
+<td class="rt">61</td>
+<td class="rt">38</td>
+<td class="rt">62.30 </td>
+</tr><tr class="s6">
+<td nowrap>Signal Bits 1->0</td>
+<td class="rt">61</td>
+<td class="rt">40</td>
+<td class="rt">65.57 </td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Port Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td><td class="alfsrt">Direction</td></tr><tr>
+<td>clk</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>reset</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>rst_n</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>ena</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>ui_in[2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>ui_in[7:3]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>uo_out[5:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>uo_out[7:6]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>uio_out[7:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>uio_oe[7:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc[5:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>busy</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>done</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>code[7:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>left[17:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>left[23:18]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>op[3:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>core_we</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>issue</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>release_pins</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>illegal</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>unsafe_mode</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>waiting</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>ins[17:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>ins[19:18]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>ins[31:20]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>dout[7:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>oe[7:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>od[7:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>valid_map[63:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>loaded</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>rf_flat[63:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>ram_we</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>host_we</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>read_ok</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>status_ok</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>invalidate</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>clear</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>start</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>aborting</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>host_err</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>host_finish</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>flags[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>flags[7:5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Signal Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td></tr><tr>
+<td>rst_seen</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>w_active</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>w_check_retire</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>w_pc[5:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>w_target[7:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>w_target[9:8]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>w_target[11:10]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>w_target[12]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>w_target[23:13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>w_elapsed[14:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>w_elapsed[23:15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>w_retire_ok_pulse</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>w_retire_1_pulse</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>host_any_ok</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>host_reject</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr></table><br clear=all>
+<hr>
+<a name="Branch"></a>
+Branch Coverage for Module : <a href="mod2.html" >pf_sva</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Line No.</th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s10">
+<td>Branches</td>
+<td></td>
+<td class="rt">12</td>
+<td class="rt">12</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">51</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">58</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">170</td>
+<td class="rt">8</td>
+<td class="rt">8</td>
+<td class="rt">100.00</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+51             if (!rst_n || !ena) rst_seen <= 1'b1;
+               <font color = "green">-1-</font>  
+           <font color = "green">    ==></font>
+               MISSING_ELSE
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+58             if ($time > 0 && (!rst_n || !ena)) begin
+               <font color = "green">-1-</font>  
+59               a1_comb_oe_zero: assert #0 (uio_oe === 8'h00)
+           <font color = "green">      ==></font>
+60                 else $error("A1 FAIL: uio_oe=%0h while rst_n=%0b ena=%0b", uio_oe, rst_n, ena);
+61             end
+               MISSING_ELSE
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+170            if (reset || aborting || start) begin
+               <font color = "green">-1-</font>  
+171              w_active       <= 1'b0;
+           <font color = "green">      ==></font>
+172              w_check_retire <= 1'b0;
+173              w_elapsed      <= 24'd0;
+174            end else begin
+175              if (w_check_retire) begin
+                 <font color = "green">-2-</font>  
+176                w_check_retire <= 1'b0;
+           <font color = "green">        ==></font>
+177                a9_wait_retire_step: assert (
+178                  (left == 24'd0) &&
+179                  ((pc == (w_pc + 6'd1)) || ((w_pc == 6'd63) && (code == 8'h05)))
+180                ) else $error("A9 FAIL: WAIT n=%0d at pc=%0d retired wrong (pc=%0d left=%0d code=%0h)",
+181                              w_target, w_pc, pc, left, code);
+182                w_retire_ok_pulse <= 1'b1;
+183              end
+                 MISSING_ELSE
+           <font color = "green">      ==></font>
+184        
+185              if (!w_active) begin
+                 <font color = "green">-3-</font>  
+186                if (busy && loaded && !illegal && !unsafe_mode && (op == 4'h4) && (left == 24'd0)) begin
+                   <font color = "green">-4-</font>  
+187                  if (ins[23:0] == 24'd1) begin
+                     <font color = "green">-5-</font>  
+188                    w_pc             <= pc;
+           <font color = "green">            ==></font>
+189                    w_target         <= 24'd1;
+190                    w_check_retire   <= 1'b1;
+191                    w_retire_1_pulse <= 1'b1;
+192                  end else begin
+193                    w_active  <= 1'b1;
+           <font color = "green">            ==></font>
+194                    w_pc      <= pc;
+195                    w_target  <= ins[23:0];
+196                    w_elapsed <= 24'd1;
+197                  end
+198                end
+                   MISSING_ELSE
+           <font color = "green">        ==></font>
+199              end else begin
+200                a9_wait_hold: assert (busy && (pc == w_pc) && (left == (w_target - w_elapsed)))
+201                  else $error("A9 FAIL: WAIT n=%0d elapsed=%0d expected_left=%0d got left=%0d pc=%0d busy=%0b",
+202                              w_target, w_elapsed, (w_target - w_elapsed), left, pc, busy);
+203                if (w_elapsed == (w_target - 24'd1)) begin
+                   <font color = "green">-6-</font>  
+204                  w_active       <= 1'b0;
+           <font color = "green">          ==></font>
+205                  w_check_retire <= 1'b1;
+206                end else begin
+207                  w_elapsed <= w_elapsed + 24'd1;
+           <font color = "green">          ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>-5-</th><th nowrap width=80>-6-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<hr>
+<a name="Assert"></a>
+Assert Coverage for Module : <a href="mod2.html" >pf_sva</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Attempted</th><th nowrap width=80>Percent</th><th nowrap width=80>Succeeded/Matched</th><th nowrap width=80>Percent</th></tr><tr>
+<td class="wht cl"><a href="#1050363674" >Assertions</a></td>
+<td class="wht cl rt">16</td>
+<td class="s10 cl rt">16</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s10 cl rt">16</td>
+<td class="s10 cl rt">100.00</td>
+</tr><tr>
+<td class="wht cl"><a href="#347513071" >Cover properties</a></td>
+<td class="wht cl rt">17</td>
+<td class="s10 cl rt">17</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s10 cl rt">17</td>
+<td class="s10 cl rt">100.00</td>
+</tr><tr>
+<td class="wht cl"><a href="#1823987988" >Cover sequences</a></td>
+<td class="wht cl rt">0</td>
+<td class="wht cl rt">0</td>
+<td class="wht cl"></td>
+<td class="wht cl rt">0</td>
+<td class="wht cl"></td>
+</tr><tr>
+<td class="wht cl"><b>Total</b></td>
+<td class="wht cl rt">33</td>
+<td class="s10 cl rt">33</td>
+<td class="s10 cl rt">100.00</td>
+<td class="s10 cl rt">33</td>
+<td class="s10 cl rt">100.00</td>
+</tr></table><br clear=all>
+<br clear=all>
+<hr>
+<br clear=all>
+<a name="1050363674"></a>
+<b>Assertion Details</b><br clear=all>
+<br clear=all>
+<table align=left class="sortable noborder">
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td>Attempts</td><td>Real Successes</td><td>Failures</td><td>Incomplete</td></tr><tr>
+<td class="wht cl"><a name="1861449915"></a>
+a10_halt_hold</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">111736</td>
+<td class="s9 cl rt">0</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="1293071598"></a>
+a11_miso_cs_and_rsv</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">7816498</td>
+<td class="s9 cl rt">0</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="185283158"></a>
+a12_no_xz</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">7818759</td>
+<td class="s9 cl rt">0</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="413649604"></a>
+a13_reject_busy</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">202</td>
+<td class="s9 cl rt">0</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="1751252003"></a>
+a13_reject_pure</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">12</td>
+<td class="s9 cl rt">0</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="1016671273"></a>
+a1_comb_oe_zero</td>
+<td class="s9 cl rt">207</td>
+<td class="s9 cl rt">207</td>
+<td class="s9 cl rt">0</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="2129089739"></a>
+a1_rst_sync_clear</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">2286</td>
+<td class="s9 cl rt">0</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="676021345"></a>
+a2_fault_safe</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">91804</td>
+<td class="s9 cl rt">0</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="614762536"></a>
+a3_busy_done_ready</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">7816498</td>
+<td class="s9 cl rt">0</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="318756300"></a>
+a4_od_never_high</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">7816498</td>
+<td class="s9 cl rt">0</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="649151113"></a>
+a5_no_host_mut_busy</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">675174</td>
+<td class="s9 cl rt">0</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="183433721"></a>
+a6_no_core_idle</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">7141324</td>
+<td class="s9 cl rt">0</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="1121261187"></a>
+a7_no_issue_invalid</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">1</td>
+<td class="s9 cl rt">0</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="961988680"></a>
+a8_wait_pc_left</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">664891</td>
+<td class="s9 cl rt">0</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="1162598149"></a>
+a9_wait_hold</td>
+<td class="s9 cl rt">661773</td>
+<td class="s9 cl rt">661773</td>
+<td class="s9 cl rt">0</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="298911948"></a>
+a9_wait_retire_step</td>
+<td class="s9 cl rt">1777</td>
+<td class="s9 cl rt">1777</td>
+<td class="s9 cl rt">0</td>
+<td class="wht cl rt">0</td>
+</tr></table><br clear=all>
+<hr>
+<br clear=all>
+<a name="347513071"></a>
+<b>Cover Directives for Properties: Details</b><br clear=all>
+<br clear=all>
+<table align=left class="sortable noborder">
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td>Attempts</td><td>Matches</td><td>Incomplete</td></tr><tr>
+<td class="wht cl"><a name="1052103289"></a>
+c10_halt_hold</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">111733</td>
+<td class="wht cl rt">4</td>
+</tr><tr>
+<td class="wht cl"><a name="941573772"></a>
+c11_miso_high</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">23700</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="2040961597"></a>
+c11_miso_masked</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">665787</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="624063468"></a>
+c12_no_xz</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">7818759</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="1222996230"></a>
+c13_reject_busy</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">202</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="442676223"></a>
+c13_reject_idle</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">12</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="1356530931"></a>
+c1_rst_sync_clear</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">2286</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="133325281"></a>
+c2_fault_safe</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">91804</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="1639570091"></a>
+c3_busy_seen</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">675174</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="259424002"></a>
+c3_done_seen</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">111819</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="1843295141"></a>
+c4_od_active</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">77837</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="132452048"></a>
+c5_host_fin_busy</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">209</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="1325408173"></a>
+c6_core_active</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">7921</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="687938912"></a>
+c7_invalid_fetch</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">1</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="152642054"></a>
+c8_wait_pc_left</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">664891</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="1177329313"></a>
+c9_wait_exact_multi</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">1758</td>
+<td class="wht cl rt">0</td>
+</tr><tr>
+<td class="wht cl"><a name="1077149996"></a>
+c9_wait_exact_one</td>
+<td class="s9 cl rt">7818784</td>
+<td class="s9 cl rt">23</td>
+<td class="wht cl rt">0</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<div class="ui-layout-center-inner-north">
+<div id="center-bread-crumb" class="breadCrumb module urg-margin-bottom">
+  <ul name="inst_tag_2">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+    <li>
+      <a href="#Assert">Assert</a>    </li>
+  </ul>
+  <ul name="tag_pf_sva">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+    <li>
+      <a href="#Assert">Assert</a>    </li>
+  </ul>
+</div>
+</div>
+</div>
+<div class="ui-layout-south">
+<table align=center><tr><td class="s0 cl">0%</td>
+<td class="s1 cl">10%</td>
+<td class="s2 cl">20%</td>
+<td class="s3 cl">30%</td>
+<td class="s4 cl">40%</td>
+<td class="s5 cl">50%</td>
+<td class="s6 cl">60%</td>
+<td class="s7 cl">70%</td>
+<td class="s8 cl">80%</td>
+<td class="s9 cl">90%</td>
+<td class="s10 cl">100%</td></tr></table></div>
+</body>
+</html>

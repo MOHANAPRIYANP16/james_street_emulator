@@ -1,0 +1,31 @@
+Design Hierarchy
+
+
+----------------
+SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT        
+ 95.49  95.53  94.39  93.37 --      94.17 100.00 tb_top 
+  
+  ----------------
+  SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT     
+   97.51 100.00  94.39  94.17 --      98.96 100.00 dut 
+    
+    ----------------
+    SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT           
+     98.24 100.00  98.45  94.51 --     100.00 --     engine    
+    100.00 100.00 100.00 100.00 --     100.00 --     gpio      
+     95.12 100.00  90.48  95.56 --      94.44 --     host      
+     99.66 100.00 100.00  98.63 --     100.00 --     memory    
+    100.00 100.00 --     100.00 --     100.00 --     registers 
+     97.39 --     100.00  94.78 --     --     --     u_probe   
+     95.95 100.00  91.18  88.57 --     100.00 100.00 u_sva     
+  
+  ----------------
+  SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT         
+   84.85 --     --      84.85 --     --     --     gpio_i  
+   69.57 --     --      69.57 --     --     --     host_if 
+  100.00 --     --     100.00 --     --     --     rst_i   
+
+----------------
+SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT         
+ 33.33 --     --     --     --     --      33.33 uvm_pkg 
+

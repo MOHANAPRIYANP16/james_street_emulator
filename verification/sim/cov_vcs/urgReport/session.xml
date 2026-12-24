@@ -1,0 +1,98 @@
+<session version="1.1" release="X-2025.06" timestp="2026-12-24 05:14:18 GMT">
+  <info>
+    <attr name="datetime" value="Thu Dec 24 10:44:19 2026
+"/>
+    <attr name="command" value="urg -full64 -dir cov_vcs/cov.vdb -format both -report cov_vcs/urgReport"/>
+    <attr name="top_instance" value="tb_top,uvm_pkg"/>
+  </info>
+  <hvp>
+    <datadef>
+      <metdef name="Line" type="ratio" aggregator="average" builtin="1" />
+      <metdef name="Cond" type="ratio" aggregator="average" builtin="1" />
+      <metdef name="Toggle" type="ratio" aggregator="average" builtin="1" />
+      <metdef name="FSM" type="ratio" aggregator="average" builtin="1" />
+      <metdef name="Branch" type="ratio" aggregator="average" builtin="1" />
+      <metdef name="Assert" type="ratio" aggregator="average" builtin="1" />
+      <metdef name="Group" type="percent" aggregator="average" builtin="1" />
+    </datadef>
+  </hvp>
+  <old_coverage>
+  <scope type="top" name="top">
+    <metric name="Line" value="171/179" />
+    <metric name="Cond" value="303/321" />
+    <metric name="Toggle" value="3012/3226" />
+    <metric name="Branch" value="97/103" />
+    <metric name="Assert" value="34/36" />
+    <metric name="Group" value="84.539%" />
+  </scope>
+  <scope type="instance" name="top">
+  </scope>
+  <scope type="group" name="top">
+    <scope type="group" name="pf_pkg::pf_coverage::cg_waitpin">
+      <metric name="Group" value="54.1667%" />
+    </scope>
+    <scope type="group" name="pf_pkg::pf_coverage::cg_reset">
+      <metric name="Group" value="63.8889%" />
+    </scope>
+    <scope type="group" name="pf_pkg::pf_coverage::cg_fault">
+      <metric name="Group" value="66.6667%" />
+    </scope>
+    <scope type="group" name="pf_pkg::pf_coverage::cg_illegal">
+      <metric name="Group" value="68.3333%" />
+    </scope>
+    <scope type="group" name="pf_pkg::pf_coverage::cg_pc63">
+      <metric name="Group" value="68.75%" />
+    </scope>
+    <scope type="group" name="pf_pkg::pf_coverage::cg_wait">
+      <metric name="Group" value="71.4286%" />
+    </scope>
+    <scope type="group" name="pf_pkg::pf_coverage::cg_host_len">
+      <metric name="Group" value="76.4583%" />
+    </scope>
+    <scope type="group" name="pf_pkg::pf_coverage::cg_state">
+      <metric name="Group" value="87.3016%" />
+    </scope>
+    <scope type="group" name="pf_pkg::pf_coverage::cg_host_cmd">
+      <metric name="Group" value="88.75%" />
+    </scope>
+    <scope type="group" name="pf_pkg::pf_coverage::cg_flow">
+      <metric name="Group" value="95.2381%" />
+    </scope>
+    <scope type="group" name="pf_pkg::pf_coverage::cg_data">
+      <metric name="Group" value="97.9167%" />
+    </scope>
+    <scope type="group" name="pf_pkg::pf_coverage::cg_instr">
+      <metric name="Group" value="98.2639%" />
+    </scope>
+    <scope type="group" name="pf_pkg::pf_coverage::cg_gpio">
+      <metric name="Group" value="100%" />
+    </scope>
+    <scope type="group" name="pf_pkg::pf_coverage::cg_host_addr">
+      <metric name="Group" value="100%" />
+    </scope>
+    <scope type="group" name="pf_pkg::pf_coverage::cg_protocol">
+      <metric name="Group" value="100%" />
+    </scope>
+    <scope type="group" name="pf_pkg::pf_coverage::cg_reload">
+      <metric name="Group" value="100%" />
+    </scope>
+    <scope type="group" name="pf_pkg::pf_coverage::cg_phase">
+      <metric name="Group" value="100%" />
+    </scope>
+  </scope>
+  <scope type="assert" name="Statistics">
+    <scorelist type="total" name="Design Hierarchy Assert">
+      <score name="Assert" value="34/36" />
+      <score name="Score" value="94.44" />
+    </scorelist>
+    <scorelist type="total" name="Module List Assert">
+      <score name="Assert" value="34/36" />
+      <score name="Score" value="94.44" />
+    </scorelist>
+    <scorelist type="total" name="Assertion">
+      <score name="Assert" value="34/36" />
+      <score name="Score" value="94.44" />
+    </scorelist>
+  </scope>
+  </old_coverage>
+</session>

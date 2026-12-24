@@ -1,0 +1,36 @@
+Tests
+
+Total Coverage Summary 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT GROUP  
+ 92.74  95.53  94.39  93.37 --      94.17  94.44  84.54 
+
+
+Total tests in report: 25
+-------------------------------------------------------------------------------
+Data from the following tests was used to generate this report
+cov_vcs/cov/smoke_test_1             
+cov_vcs/cov/reg_access_test_1        
+cov_vcs/cov/host_malformed_test_1    
+cov_vcs/cov/host_phase_test_1        
+cov_vcs/cov/load_invalidate_test_1   
+cov_vcs/cov/isa_directed_test_1      
+cov_vcs/cov/illegal_encoding_test_1  
+cov_vcs/cov/pc63_test_1              
+cov_vcs/cov/fault_priority_test_1    
+cov_vcs/cov/gpio_od_test_1           
+cov_vcs/cov/reset_ena_storm_test_1   
+cov_vcs/cov/reset_ena_storm_test_2   
+cov_vcs/cov/reset_ena_storm_test_3   
+cov_vcs/cov/random_program_test_1001 
+cov_vcs/cov/random_program_test_1002 
+cov_vcs/cov/random_program_test_1003 
+cov_vcs/cov/random_program_test_1004 
+cov_vcs/cov/random_host_test_2001    
+cov_vcs/cov/random_host_test_2002    
+cov_vcs/cov/random_host_test_2003    
+cov_vcs/cov/random_host_test_2004    
+cov_vcs/cov/proto_uart_test_1        
+cov_vcs/cov/proto_spi_test_1         
+cov_vcs/cov/proto_i2c_test_1         
+cov_vcs/cov/reload_protocol_test_1   
+

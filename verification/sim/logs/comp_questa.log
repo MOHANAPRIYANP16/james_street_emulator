@@ -1,0 +1,25 @@
+QuestaSim-64 vlog 2024.1_2 Compiler 2024.03 Mar 28 2024
+Start time: 10:45:38 on Dec 24,2026
+vlog -sv -timescale 1ns/1ps -work work "+cover=bcestf" -f filelist.f -l logs/comp_questa.log 
+-- Compiling module program_ram
+-- Compiling module register_file
+-- Compiling module gpio_bank
+-- Compiling module protocol_engine
+-- Compiling module host_spi
+-- Compiling module tt_um_mohanapriyan_protocolforge
+-- Compiling interface host_spi_if
+-- Compiling interface gpio_if
+-- Compiling interface rst_if
+-- Compiling interface pf_probe_if
+-- Compiling package pf_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) ../env/pf_pkg.sv(7): Using implicit +incdir+/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Compiling module pf_sva
+-- Compiling module pf_bind
+-- Compiling module tb_top
+-- Importing package pf_pkg
+
+Top level modules:
+	tb_top
+End time: 10:45:38 on Dec 24,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

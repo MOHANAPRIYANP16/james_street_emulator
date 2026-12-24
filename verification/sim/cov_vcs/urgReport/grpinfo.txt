@@ -1,0 +1,2343 @@
+Group : pf_pkg::pf_coverage::cg_waitpin
+
+===============================================================================
+Group : pf_pkg::pf_coverage::cg_waitpin
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+ 54.17 1      100    1        64           64            
+
+
+Source File(s) : 
+
+/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/../env/pf_coverage.svh
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   pf_pkg::pf_coverage::cg_waitpin
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 16       7         9       69.44   
+Crosses   96       88        8       8.33    
+
+
+Variables for Group  pf_pkg::pf_coverage::cg_waitpin
+
+
+VARIABLE EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+cp_pin   8        6         2       25.00   100  1      1        0                    
+cp_val   2        0         2       100.00  100  1      1        0                    
+cp_out   6        1         5       83.33   100  1      1        0                    
+
+
+Crosses for Group  pf_pkg::pf_coverage::cg_waitpin
+
+
+CROSS EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST PRINT MISSING COMMENT 
+cx_wp 96       88        8       8.33    100  1      1        0                     
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_pin
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 8        6         2       25.00   
+
+
+User Defined Bins for cp_pin
+
+
+Uncovered bins
+
+NAME COUNT AT LEAST NUMBER 
+p_2  0     1        1      
+p_3  0     1        1      
+p_4  0     1        1      
+p_5  0     1        1      
+p_6  0     1        1      
+p_7  0     1        1      
+
+
+Covered bins
+
+NAME COUNT AT LEAST 
+p_0  259   1        
+p_1  40    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_val
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for cp_val
+
+
+Bins
+
+NAME COUNT AT LEAST 
+v1   266   1        
+v0   33    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_out
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 6        1         5       83.33   
+
+
+User Defined Bins for cp_out
+
+
+Uncovered bins
+
+NAME     COUNT AT LEAST NUMBER 
+final_ok 0     1        1      
+
+
+Covered bins
+
+NAME     COUNT AT LEAST 
+to1_fail 1     1        
+to1_pass 1     1        
+timeout  10    1        
+mid      254   1        
+first    33    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross cx_wp
+
+
+Samples crossed: cp_pin cp_val cp_out
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+Automatically Generated Cross Bins 96       88        8       8.33    88      
+
+
+Automatically Generated Cross Bins for cx_wp
+
+
+Element holes
+
+cp_pin                              cp_val cp_out COUNT AT LEAST NUMBER 
+[p_2 , p_3 , p_4 , p_5 , p_6 , p_7] *      *      --    --       72     
+
+
+Uncovered bins
+
+cp_pin cp_val cp_out                                           COUNT AT LEAST NUMBER 
+[p_0]  [v1]   [to1_fail]                                       0     1        1      
+[p_0]  [v1]   [final_ok]                                       0     1        1      
+[p_0]  [v0]   [to1_pass]                                       0     1        1      
+[p_0]  [v0]   [final_ok , mid , first]                         --    --       3      
+[p_1]  [v1]   [to1_fail , to1_pass , timeout , final_ok , mid] --    --       5      
+[p_1]  [v0]   [to1_fail , to1_pass , timeout , final_ok]       --    --       4      
+[p_1]  [v0]   [first]                                          0     1        1      
+
+
+Covered bins
+
+cp_pin cp_val cp_out   COUNT AT LEAST 
+p_0    v1     to1_pass 1     1        
+p_0    v1     timeout  2     1        
+p_0    v1     mid      230   1        
+p_0    v1     first    17    1        
+p_0    v0     to1_fail 1     1        
+p_0    v0     timeout  8     1        
+p_1    v1     first    16    1        
+p_1    v0     mid      24    1        
+
+
+Group : pf_pkg::pf_coverage::cg_reset
+
+===============================================================================
+Group : pf_pkg::pf_coverage::cg_reset
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+ 63.89 1      100    1        64           64            
+
+
+Source File(s) : 
+
+/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/../env/pf_coverage.svh
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   pf_pkg::pf_coverage::cg_reset
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 8        3         5       75.00   
+Crosses   12       7         5       41.67   
+
+
+Variables for Group  pf_pkg::pf_coverage::cg_reset
+
+
+VARIABLE EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+cp_src   2        0         2       100.00  100  1      1        0                    
+cp_act   6        3         3       50.00   100  1      1        0                    
+
+
+Crosses for Group  pf_pkg::pf_coverage::cg_reset
+
+
+CROSS  EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST PRINT MISSING COMMENT 
+cx_rst 12       7         5       41.67   100  1      1        0                     
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_src
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for cp_src
+
+
+Bins
+
+NAME  COUNT AT LEAST 
+ena   12    1        
+rst_n 2274  1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_act
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 6        3         3       50.00   
+
+
+User Defined Bins for cp_act
+
+
+Uncovered bins
+
+NAME  COUNT AT LEAST NUMBER 
+proto 0     1        1      
+miso  0     1        1      
+run   0     1        1      
+
+
+Covered bins
+
+NAME   COUNT AT LEAST 
+wait_s 62    1        
+frame  3     1        
+idle   2221  1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross cx_rst
+
+
+Samples crossed: cp_src cp_act
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+Automatically Generated Cross Bins 12       7         5       41.67   7       
+
+
+Automatically Generated Cross Bins for cx_rst
+
+
+Uncovered bins
+
+cp_src  cp_act         COUNT AT LEAST NUMBER 
+[ena]   [proto , miso] --    --       2      
+[ena]   [run , frame]  --    --       2      
+[rst_n] [proto , miso] --    --       2      
+[rst_n] [run]          0     1        1      
+
+
+Covered bins
+
+cp_src cp_act COUNT AT LEAST 
+ena    wait_s 3     1        
+ena    idle   9     1        
+rst_n  wait_s 59    1        
+rst_n  frame  3     1        
+rst_n  idle   2212  1        
+
+
+Group : pf_pkg::pf_coverage::cg_fault
+
+===============================================================================
+Group : pf_pkg::pf_coverage::cg_fault
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+ 66.67 1      100    1        64           64            
+
+
+Source File(s) : 
+
+/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/../env/pf_coverage.svh
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   pf_pkg::pf_coverage::cg_fault
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 14       4         10      66.67   
+
+
+Variables for Group  pf_pkg::pf_coverage::cg_fault
+
+
+VARIABLE EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+cp_code  6        0         6       100.00  100  1      1        0                    
+cp_trap  4        0         4       100.00  100  1      1        0                    
+cp_coll  4        4         0       0.00    100  1      1        0                    
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_code
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 6        0         6       100.00  
+
+
+User Defined Bins for cp_code
+
+
+Bins
+
+NAME     COUNT AT LEAST 
+trap     16    1        
+overflow 11    1        
+abort_f  292   1        
+timeout  11    1        
+illegal  48    1        
+invalid  1     1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_trap
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 4        0         4       100.00  
+
+
+User Defined Bins for cp_trap
+
+
+Bins
+
+NAME   COUNT AT LEAST 
+tother 192   1        
+t127   4     1        
+t1     48    1        
+t0     135   1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_coll
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 4        4         0       0.00    
+
+
+User Defined Bins for cp_coll
+
+
+Uncovered bins
+
+NAME     COUNT AT LEAST NUMBER 
+overflow 0     1        1      
+timeout  0     1        1      
+trap     0     1        1      
+halt     0     1        1      
+
+
+Group : pf_pkg::pf_coverage::cg_illegal
+
+===============================================================================
+Group : pf_pkg::pf_coverage::cg_illegal
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+ 68.33 1      100    1        64           64            
+
+
+Source File(s) : 
+
+/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/../env/pf_coverage.svh
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   pf_pkg::pf_coverage::cg_illegal
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 46       19        27      68.33   
+
+
+Variables for Group  pf_pkg::pf_coverage::cg_illegal
+
+
+VARIABLE EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+cp_op    16       0         16      100.00  100  1      1        0                    
+cp_bit   30       19        11      36.67   100  1      1        0                    
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_op
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 16       0         16      100.00  
+
+
+User Defined Bins for cp_op
+
+
+Bins
+
+NAME      COUNT AT LEAST 
+all_ops_0 10    1        
+all_ops_1 2     1        
+all_ops_2 2     1        
+all_ops_3 2     1        
+all_ops_4 2     1        
+all_ops_5 2     1        
+all_ops_6 2     1        
+all_ops_7 2     1        
+all_ops_8 2     1        
+all_ops_9 2     1        
+all_ops_a 2     1        
+all_ops_b 2     1        
+all_ops_c 1     1        
+all_ops_d 2     1        
+all_ops_e 2     1        
+all_ops_f 2     1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_bit
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 30       19        11      36.67   
+
+
+User Defined Bins for cp_bit
+
+
+Uncovered bins
+
+NAME        COUNT AT LEAST NUMBER 
+rsv_bits_1  0     1        1      
+rsv_bits_2  0     1        1      
+rsv_bits_3  0     1        1      
+rsv_bits_4  0     1        1      
+rsv_bits_5  0     1        1      
+rsv_bits_9  0     1        1      
+rsv_bits_10 0     1        1      
+rsv_bits_11 0     1        1      
+rsv_bits_12 0     1        1      
+rsv_bits_13 0     1        1      
+rsv_bits_14 0     1        1      
+rsv_bits_15 0     1        1      
+rsv_bits_17 0     1        1      
+rsv_bits_18 0     1        1      
+rsv_bits_19 0     1        1      
+rsv_bits_21 0     1        1      
+rsv_bits_22 0     1        1      
+rsv_bits_25 0     1        1      
+rsv_bits_26 0     1        1      
+
+
+Covered bins
+
+NAME        COUNT AT LEAST 
+wp_to_zero  1     1        
+wait_zero   2     1        
+rsv_bits_0  13    1        
+rsv_bits_6  3     1        
+rsv_bits_7  1     1        
+rsv_bits_8  2     1        
+rsv_bits_16 3     1        
+rsv_bits_20 2     1        
+rsv_bits_23 1     1        
+rsv_bits_24 4     1        
+rsv_bits_27 7     1        
+
+
+Group : pf_pkg::pf_coverage::cg_pc63
+
+===============================================================================
+Group : pf_pkg::pf_coverage::cg_pc63
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+ 68.75 1      100    1        64           64            
+
+
+Source File(s) : 
+
+/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/../env/pf_coverage.svh
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   pf_pkg::pf_coverage::cg_pc63
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 22       10        12      68.75   
+
+
+Variables for Group  pf_pkg::pf_coverage::cg_pc63
+
+
+VARIABLE EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+cp_op    16       10        6       37.50   100  1      1        0                    
+cp_cls   6        0         6       100.00  100  1      1        0                    
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_op
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 16       10        6       37.50   
+
+
+User Defined Bins for cp_op
+
+
+Uncovered bins
+
+NAME      COUNT AT LEAST NUMBER 
+all_ops_0 0     1        1      
+all_ops_1 0     1        1      
+all_ops_2 0     1        1      
+all_ops_3 0     1        1      
+all_ops_4 0     1        1      
+all_ops_6 0     1        1      
+all_ops_7 0     1        1      
+all_ops_8 0     1        1      
+all_ops_c 0     1        1      
+all_ops_d 0     1        1      
+
+
+Covered bins
+
+NAME      COUNT AT LEAST 
+all_ops_5 9     1        
+all_ops_9 1     1        
+all_ops_a 1     1        
+all_ops_b 1     1        
+all_ops_e 1     1        
+all_ops_f 1     1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_cls
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 6        0         6       100.00  
+
+
+User Defined Bins for cp_cls
+
+
+Bins
+
+NAME       COUNT AT LEAST 
+br_nt      1     1        
+djnz_nt    1     1        
+fall_nonbr 9     1        
+taken      1     1        
+trap       1     1        
+halt       1     1        
+
+
+Group : pf_pkg::pf_coverage::cg_wait
+
+===============================================================================
+Group : pf_pkg::pf_coverage::cg_wait
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+ 71.43 1      100    1        64           64            
+
+
+Source File(s) : 
+
+/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/../env/pf_coverage.svh
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   pf_pkg::pf_coverage::cg_wait
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 7        2         5       71.43   
+
+
+Variables for Group  pf_pkg::pf_coverage::cg_wait
+
+
+VARIABLE EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+cp_n     7        2         5       71.43   100  1      1        0                    
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_n
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 7        2         5       71.43   
+
+
+User Defined Bins for cp_n
+
+
+Uncovered bins
+
+NAME     COUNT AT LEAST NUMBER 
+bmax     0     1        1      
+b65k_max 0     1        1      
+
+
+Covered bins
+
+NAME     COUNT AT LEAST 
+b256_65k 230   1        
+b16_255  943   1        
+b3_15    556   1        
+b2       25    1        
+b1       23    1        
+
+
+Group : pf_pkg::pf_coverage::cg_host_len
+
+===============================================================================
+Group : pf_pkg::pf_coverage::cg_host_len
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+ 76.46 1      100    1        64           64            
+
+
+Source File(s) : 
+
+/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/../env/pf_coverage.svh
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   pf_pkg::pf_coverage::cg_host_len
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 21       4         17      86.67   
+Crosses   24       13        11      45.83   
+
+
+Variables for Group  pf_pkg::pf_coverage::cg_host_len
+
+
+VARIABLE EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+cp_len   10       4         6       60.00   100  1      1        0                    
+cp_cmd   8        0         8       100.00  100  1      1        0                    
+cp_cls   3        0         3       100.00  100  1      1        0                    
+
+
+Crosses for Group  pf_pkg::pf_coverage::cg_host_len
+
+
+CROSS      EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST PRINT MISSING COMMENT 
+cx_cmd_len 24       13        11      45.83   100  1      1        0                     
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_len
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 10       4         6       60.00   
+
+
+User Defined Bins for cp_len
+
+
+Uncovered bins
+
+NAME COUNT AT LEAST NUMBER 
+l50p 0     1        1      
+l49  0     1        1      
+l1_7 0     1        1      
+l0   0     1        1      
+
+
+Excluded/Illegal bins
+
+NAME  COUNT STATUS   
+other 1     Excluded 
+
+
+Covered bins
+
+NAME COUNT AT LEAST 
+l48  6835  1        
+l47  1     1        
+l32  160   1        
+l24  342   1        
+l16  347   1        
+l8   919   1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_cmd
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 8        0         8       100.00  
+
+
+User Defined Bins for cp_cmd
+
+
+Bins
+
+NAME     COUNT AT LEAST 
+known_10 6836  1        
+known_11 178   1        
+known_12 164   1        
+known_13 160   1        
+known_20 347   1        
+known_21 292   1        
+known_22 340   1        
+known_23 288   1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_cls
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 3        0         3       100.00  
+
+
+User Defined Bins for cp_cls
+
+
+Bins
+
+NAME    COUNT AT LEAST 
+long_l  1     1        
+exact_l 8602  1        
+short_l 2     1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross cx_cmd_len
+
+
+Samples crossed: cp_cmd cp_cls
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+Automatically Generated Cross Bins 24       13        11      45.83   13      
+
+
+Automatically Generated Cross Bins for cx_cmd_len
+
+
+Uncovered bins
+
+cp_cmd                                                 cp_cls    COUNT AT LEAST NUMBER 
+[known_10 , known_11]                                  [long_l]  --    --       2      
+[known_12 , known_13 , known_20 , known_21 , known_22] [long_l]  --    --       5      
+[known_12 , known_13 , known_20 , known_21 , known_22] [short_l] --    --       5      
+[known_23]                                             [short_l] 0     1        1      
+
+
+Covered bins
+
+cp_cmd   cp_cls  COUNT AT LEAST 
+known_10 exact_l 6835  1        
+known_10 short_l 1     1        
+known_11 exact_l 177   1        
+known_11 short_l 1     1        
+known_12 exact_l 164   1        
+known_13 exact_l 160   1        
+known_20 exact_l 347   1        
+known_21 exact_l 292   1        
+known_22 exact_l 340   1        
+known_23 long_l  1     1        
+known_23 exact_l 287   1        
+
+
+Group : pf_pkg::pf_coverage::cg_state
+
+===============================================================================
+Group : pf_pkg::pf_coverage::cg_state
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+ 87.30 1      100    1        64           64            
+
+
+Source File(s) : 
+
+/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/../env/pf_coverage.svh
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   pf_pkg::pf_coverage::cg_state
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 10       0         10      100.00  
+Crosses   21       8         13      61.90   
+
+
+Variables for Group  pf_pkg::pf_coverage::cg_state
+
+
+VARIABLE EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+cp_st    6        0         6       100.00  100  1      1        0                    
+cp_ev    4        0         4       100.00  100  1      1        0                    
+
+
+Crosses for Group  pf_pkg::pf_coverage::cg_state
+
+
+CROSS    EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST PRINT MISSING COMMENT 
+cx_st_ev 21       8         13      61.90   100  1      1        0                     
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_st
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 6        0         6       100.00  
+
+
+User Defined Bins for cp_st
+
+
+Bins
+
+NAME     COUNT   AT LEAST 
+fault    91841   1        
+done     111824  1        
+wait_pin 5186    1        
+wait_cyc 661810  1        
+run      8951    1        
+idle     6939172 1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_ev
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 4        0         4       100.00  
+
+
+User Defined Bins for cp_ev
+
+
+Bins
+
+NAME    COUNT AT LEAST 
+start_e 344   1        
+ena0_e  12    1        
+rst_e   2274  1        
+abort_e 292   1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross cx_st_ev
+
+
+Samples crossed: cp_st cp_ev
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+TOTAL                              21       8         13      61.90   8       
+Automatically Generated Cross Bins 21       8         13      61.90   8       
+User Defined Cross Bins            0        0         0                       
+
+
+Automatically Generated Cross Bins for cx_st_ev
+
+
+Uncovered bins
+
+cp_st      cp_ev              COUNT AT LEAST NUMBER 
+[fault]    [start_e , ena0_e] --    --       2      
+[done]     [ena0_e]           0     1        1      
+[wait_pin] [ena0_e]           0     1        1      
+[wait_pin] [abort_e]          0     1        1      
+[run]      [ena0_e]           0     1        1      
+[run]      [abort_e]          0     1        1      
+[idle]     [ena0_e]           0     1        1      
+
+
+Covered bins
+
+cp_st    cp_ev   COUNT AT LEAST 
+fault    rst_e   37    1        
+fault    abort_e 2     1        
+done     start_e 2     1        
+done     rst_e   5     1        
+done     abort_e 76    1        
+wait_pin rst_e   32    1        
+wait_cyc ena0_e  12    1        
+wait_cyc rst_e   9     1        
+wait_cyc abort_e 5     1        
+run      rst_e   720   1        
+idle     start_e 342   1        
+idle     rst_e   1471  1        
+idle     abort_e 209   1        
+
+
+User Defined Cross Bins for cx_st_ev
+
+
+Excluded/Illegal bins
+
+NAME             COUNT STATUS   
+start_while_busy 0     Excluded 
+
+
+Group : pf_pkg::pf_coverage::cg_host_cmd
+
+===============================================================================
+Group : pf_pkg::pf_coverage::cg_host_cmd
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+ 88.75 1      100    1        64           64            
+
+
+Source File(s) : 
+
+/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/../env/pf_coverage.svh
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   pf_pkg::pf_coverage::cg_host_cmd
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 14       0         14      100.00  
+Crosses   32       18        14      43.75   
+
+
+Variables for Group  pf_pkg::pf_coverage::cg_host_cmd
+
+
+VARIABLE EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+cp_cmd   8        0         8       100.00  100  1      1        0                    
+cp_bs    2        0         2       100.00  100  1      1        0                    
+cp_be    2        0         2       100.00  100  1      1        0                    
+cp_acc   2        0         2       100.00  100  1      1        0                    
+
+
+Crosses for Group  pf_pkg::pf_coverage::cg_host_cmd
+
+
+CROSS       EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST PRINT MISSING COMMENT 
+cx_cmd_busy 32       18        14      43.75   100  1      1        0                     
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_cmd
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 8        0         8       100.00  
+
+
+User Defined Bins for cp_cmd
+
+
+Excluded/Illegal bins
+
+NAME    COUNT STATUS   
+unknown 203   Excluded 
+
+
+Covered bins
+
+NAME    COUNT AT LEAST 
+inval_c 288   1        
+clear_c 340   1        
+abort_c 292   1        
+start_c 347   1        
+status  160   1        
+rd_reg  164   1        
+wr_reg  178   1        
+wr_ins  6836  1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_bs
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for cp_bs
+
+
+Bins
+
+NAME COUNT AT LEAST 
+busy 209   1        
+idle 8599  1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_be
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for cp_be
+
+
+Bins
+
+NAME COUNT AT LEAST 
+busy 209   1        
+idle 8599  1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_acc
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for cp_acc
+
+
+Bins
+
+NAME COUNT AT LEAST 
+acc  8599  1        
+rej  209   1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross cx_cmd_busy
+
+
+Samples crossed: cp_cmd cp_bs cp_be
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+Automatically Generated Cross Bins 32       18        14      43.75   18      
+
+
+Automatically Generated Cross Bins for cx_cmd_busy
+
+
+Element holes
+
+cp_cmd    cp_bs  cp_be COUNT AT LEAST NUMBER 
+[clear_c] [busy] *     --    --       2      
+[rd_reg]  [busy] *     --    --       2      
+
+
+Uncovered bins
+
+cp_cmd                       cp_bs  cp_be  COUNT AT LEAST NUMBER 
+[inval_c]                    [busy] [idle] 0     1        1      
+[inval_c]                    [idle] [busy] 0     1        1      
+[clear_c]                    [idle] [busy] 0     1        1      
+[abort_c , start_c , status] [busy] [idle] --    --       3      
+[abort_c , start_c , status] [idle] [busy] --    --       3      
+[rd_reg]                     [idle] [busy] 0     1        1      
+[wr_reg , wr_ins]            [busy] [idle] --    --       2      
+[wr_reg , wr_ins]            [idle] [busy] --    --       2      
+
+
+Covered bins
+
+cp_cmd  cp_bs cp_be COUNT AT LEAST 
+inval_c busy  busy  1     1        
+inval_c idle  idle  287   1        
+clear_c idle  idle  340   1        
+abort_c busy  busy  5     1        
+abort_c idle  idle  287   1        
+start_c busy  busy  1     1        
+start_c idle  idle  346   1        
+status  busy  busy  2     1        
+status  idle  idle  158   1        
+rd_reg  idle  idle  164   1        
+wr_reg  busy  busy  1     1        
+wr_reg  idle  idle  177   1        
+wr_ins  busy  busy  1     1        
+wr_ins  idle  idle  6835  1        
+
+
+Group : pf_pkg::pf_coverage::cg_flow
+
+===============================================================================
+Group : pf_pkg::pf_coverage::cg_flow
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+ 95.24 1      100    1        64           64            
+
+
+Source File(s) : 
+
+/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/../env/pf_coverage.svh
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   pf_pkg::pf_coverage::cg_flow
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 17       1         16      94.44   
+Crosses   5        0         5       100.00  
+
+
+Variables for Group  pf_pkg::pf_coverage::cg_flow
+
+
+VARIABLE   EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+cp_op      3        0         3       100.00  100  1      1        0                    
+cp_dj      3        0         3       100.00  100  1      1        0                    
+cp_tk      2        0         2       100.00  100  1      1        0                    
+cp_pc      3        0         3       100.00  100  1      1        0                    
+cp_tg      3        1         2       66.67   100  1      1        0                    
+cp_jmp_dir 3        0         3       100.00  100  1      1        0                    
+
+
+Crosses for Group  pf_pkg::pf_coverage::cg_flow
+
+
+CROSS     EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST PRINT MISSING COMMENT 
+cx_br_out 5        0         5       100.00  100  1      1        0                     
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_op
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 3        0         3       100.00  
+
+
+User Defined Bins for cp_op
+
+
+Bins
+
+NAME COUNT AT LEAST 
+br_9 740   1        
+br_a 224   1        
+br_b 263   1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_dj
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 3        0         3       100.00  
+
+
+User Defined Bins for cp_dj
+
+
+Bins
+
+NAME COUNT AT LEAST 
+rgt1 768   1        
+r1   101   1        
+r0   358   1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_tk
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for cp_tk
+
+
+Bins
+
+NAME COUNT AT LEAST 
+tk   981   1        
+nt   246   1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_pc
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 3        0         3       100.00  
+
+
+User Defined Bins for cp_pc
+
+
+Bins
+
+NAME COUNT AT LEAST 
+p63  3     1        
+pmid 1181  1        
+p0   43    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_tg
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 3        1         2       66.67   
+
+
+User Defined Bins for cp_tg
+
+
+Uncovered bins
+
+NAME COUNT AT LEAST NUMBER 
+t63  0     1        1      
+
+
+Covered bins
+
+NAME COUNT AT LEAST 
+tmid 1224  1        
+t0   3     1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_jmp_dir
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 3        0         3       100.00  
+
+
+User Defined Bins for cp_jmp_dir
+
+
+Bins
+
+NAME COUNT AT LEAST 
+self 2     1        
+bwd  740   1        
+fwd  485   1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross cx_br_out
+
+
+Samples crossed: cp_op cp_tk
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+TOTAL                              5        0         5       100.00          
+Automatically Generated Cross Bins 5        0         5       100.00          
+User Defined Cross Bins            0        0         0                       
+
+
+Automatically Generated Cross Bins for cx_br_out
+
+
+Bins
+
+cp_op cp_tk COUNT AT LEAST 
+br_9  tk    645   1        
+br_9  nt    95    1        
+br_a  tk    224   1        
+br_b  tk    112   1        
+br_b  nt    151   1        
+
+
+User Defined Cross Bins for cx_br_out
+
+
+Excluded/Illegal bins
+
+NAME   COUNT STATUS   
+jmp_nt 0     Excluded 
+
+
+Group : pf_pkg::pf_coverage::cg_data
+
+===============================================================================
+Group : pf_pkg::pf_coverage::cg_data
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+ 97.92 1      100    1        64           64            
+
+
+Source File(s) : 
+
+/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/../env/pf_coverage.svh
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   pf_pkg::pf_coverage::cg_data
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 14       0         14      100.00  
+Crosses   48       3         45      93.75   
+
+
+Variables for Group  pf_pkg::pf_coverage::cg_data
+
+
+VARIABLE EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+cp_op    8        0         8       100.00  100  1      1        0                    
+cp_cls   6        0         6       100.00  100  1      1        0                    
+
+
+Crosses for Group  pf_pkg::pf_coverage::cg_data
+
+
+CROSS      EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST PRINT MISSING COMMENT 
+cx_op_data 48       3         45      93.75   100  1      1        0                     
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_op
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 8        0         8       100.00  
+
+
+User Defined Bins for cp_op
+
+
+Bins
+
+NAME       COUNT AT LEAST 
+data_ops_1 2608  1        
+data_ops_2 526   1        
+data_ops_3 482   1        
+data_ops_5 354   1        
+data_ops_6 705   1        
+data_ops_7 638   1        
+data_ops_8 205   1        
+data_ops_d 216   1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_cls
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 6        0         6       100.00  
+
+
+User Defined Bins for cp_cls
+
+
+Bins
+
+NAME   COUNT AT LEAST 
+other  2266  1        
+onehot 2014  1        
+pataa  21    1        
+pat55  26    1        
+allone 76    1        
+zero   1331  1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross cx_op_data
+
+
+Samples crossed: cp_op cp_cls
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+Automatically Generated Cross Bins 48       3         45      93.75   3       
+
+
+Automatically Generated Cross Bins for cx_op_data
+
+
+Uncovered bins
+
+cp_op        cp_cls          COUNT AT LEAST NUMBER 
+[data_ops_8] [pataa , pat55] --    --       2      
+[data_ops_d] [pataa]         0     1        1      
+
+
+Covered bins
+
+cp_op      cp_cls COUNT AT LEAST 
+data_ops_1 other  446   1        
+data_ops_1 onehot 1651  1        
+data_ops_1 pataa  1     1        
+data_ops_1 pat55  1     1        
+data_ops_1 allone 8     1        
+data_ops_1 zero   501   1        
+data_ops_2 other  257   1        
+data_ops_2 onehot 70    1        
+data_ops_2 pataa  1     1        
+data_ops_2 pat55  2     1        
+data_ops_2 allone 8     1        
+data_ops_2 zero   188   1        
+data_ops_3 other  467   1        
+data_ops_3 onehot 5     1        
+data_ops_3 pataa  2     1        
+data_ops_3 pat55  1     1        
+data_ops_3 allone 4     1        
+data_ops_3 zero   3     1        
+data_ops_5 other  229   1        
+data_ops_5 onehot 107   1        
+data_ops_5 pataa  2     1        
+data_ops_5 pat55  1     1        
+data_ops_5 allone 3     1        
+data_ops_5 zero   12    1        
+data_ops_6 other  275   1        
+data_ops_6 onehot 136   1        
+data_ops_6 pataa  6     1        
+data_ops_6 pat55  9     1        
+data_ops_6 allone 14    1        
+data_ops_6 zero   265   1        
+data_ops_7 other  370   1        
+data_ops_7 onehot 26    1        
+data_ops_7 pataa  9     1        
+data_ops_7 pat55  8     1        
+data_ops_7 allone 22    1        
+data_ops_7 zero   203   1        
+data_ops_8 other  21    1        
+data_ops_8 onehot 11    1        
+data_ops_8 allone 15    1        
+data_ops_8 zero   158   1        
+data_ops_d other  201   1        
+data_ops_d onehot 8     1        
+data_ops_d pat55  4     1        
+data_ops_d allone 2     1        
+data_ops_d zero   1     1        
+
+
+Group : pf_pkg::pf_coverage::cg_instr
+
+===============================================================================
+Group : pf_pkg::pf_coverage::cg_instr
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+ 98.26 1      100    1        64           64            
+
+
+Source File(s) : 
+
+/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/../env/pf_coverage.svh
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   pf_pkg::pf_coverage::cg_instr
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 34       0         34      100.00  
+Crosses   80       5         75      94.79   
+
+
+Variables for Group  pf_pkg::pf_coverage::cg_instr
+
+
+VARIABLE EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+cp_op    16       0         16      100.00  100  1      1        0                    
+cp_r     8        0         8       100.00  100  1      1        0                    
+cp_pin   8        0         8       100.00  100  1      1        0                    
+cp_dir   2        0         2       100.00  100  1      1        0                    
+
+
+Crosses for Group  pf_pkg::pf_coverage::cg_instr
+
+
+CROSS         EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST PRINT MISSING COMMENT 
+cx_op_r       48       5         43      89.58   100  1      1        0                     
+cx_sh_pin_dir 32       0         32      100.00  100  1      1        0                     
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_op
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 16       0         16      100.00  
+
+
+User Defined Bins for cp_op
+
+
+Bins
+
+NAME      COUNT AT LEAST 
+all_ops_0 703   1        
+all_ops_1 1304  1        
+all_ops_2 263   1        
+all_ops_3 241   1        
+all_ops_4 1777  1        
+all_ops_5 354   1        
+all_ops_6 705   1        
+all_ops_7 638   1        
+all_ops_8 205   1        
+all_ops_9 740   1        
+all_ops_a 224   1        
+all_ops_b 263   1        
+all_ops_c 288   1        
+all_ops_d 216   1        
+all_ops_e 246   1        
+all_ops_f 16    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_r
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 8        0         8       100.00  
+
+
+User Defined Bins for cp_r
+
+
+Bins
+
+NAME COUNT AT LEAST 
+r_0  5651  1        
+r_1  714   1        
+r_2  168   1        
+r_3  182   1        
+r_4  159   1        
+r_5  159   1        
+r_6  159   1        
+r_7  991   1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_pin
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 8        0         8       100.00  
+
+
+User Defined Bins for cp_pin
+
+
+Bins
+
+NAME COUNT AT LEAST 
+p_0  5346  1        
+p_1  841   1        
+p_2  355   1        
+p_3  178   1        
+p_4  161   1        
+p_5  150   1        
+p_6  159   1        
+p_7  993   1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_dir
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for cp_dir
+
+
+Bins
+
+NAME COUNT AT LEAST 
+msb  777   1        
+lsb  7406  1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross cx_op_r
+
+
+Samples crossed: cp_op cp_r
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+TOTAL                              48       5         43      89.58   5       
+Automatically Generated Cross Bins 48       5         43      89.58   5       
+User Defined Cross Bins            0        0         0                       
+
+
+Automatically Generated Cross Bins for cx_op_r
+
+
+Uncovered bins
+
+cp_op       cp_r                          COUNT AT LEAST NUMBER 
+[all_ops_9] [r_1 , r_2 , r_3 , r_4 , r_5] --    --       5      
+
+
+Covered bins
+
+cp_op     cp_r COUNT AT LEAST 
+all_ops_5 r_0  30    1        
+all_ops_5 r_1  29    1        
+all_ops_5 r_2  54    1        
+all_ops_5 r_3  41    1        
+all_ops_5 r_4  21    1        
+all_ops_5 r_5  28    1        
+all_ops_5 r_6  28    1        
+all_ops_5 r_7  123   1        
+all_ops_6 r_0  497   1        
+all_ops_6 r_1  64    1        
+all_ops_6 r_2  25    1        
+all_ops_6 r_3  30    1        
+all_ops_6 r_4  14    1        
+all_ops_6 r_5  28    1        
+all_ops_6 r_6  26    1        
+all_ops_6 r_7  21    1        
+all_ops_7 r_0  24    1        
+all_ops_7 r_1  437   1        
+all_ops_7 r_2  22    1        
+all_ops_7 r_3  24    1        
+all_ops_7 r_4  41    1        
+all_ops_7 r_5  33    1        
+all_ops_7 r_6  30    1        
+all_ops_7 r_7  27    1        
+all_ops_8 r_0  22    1        
+all_ops_8 r_1  28    1        
+all_ops_8 r_2  24    1        
+all_ops_8 r_3  32    1        
+all_ops_8 r_4  30    1        
+all_ops_8 r_5  20    1        
+all_ops_8 r_6  25    1        
+all_ops_8 r_7  24    1        
+all_ops_9 r_0  1     1        
+all_ops_9 r_6  3     1        
+all_ops_9 r_7  736   1        
+all_ops_d r_0  28    1        
+all_ops_d r_1  27    1        
+all_ops_d r_2  21    1        
+all_ops_d r_3  28    1        
+all_ops_d r_4  25    1        
+all_ops_d r_5  29    1        
+all_ops_d r_6  26    1        
+all_ops_d r_7  32    1        
+
+
+User Defined Cross Bins for cx_op_r
+
+
+Excluded/Illegal bins
+
+NAME COUNT STATUS   
+no_r 0     Excluded 
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross cx_sh_pin_dir
+
+
+Samples crossed: cp_op cp_pin cp_dir
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+TOTAL                              32       0         32      100.00          
+Automatically Generated Cross Bins 32       0         32      100.00          
+User Defined Cross Bins            0        0         0                       
+
+
+Automatically Generated Cross Bins for cx_sh_pin_dir
+
+
+Bins
+
+cp_op     cp_pin cp_dir COUNT AT LEAST 
+all_ops_6 p_0    msb    13    1        
+all_ops_6 p_0    lsb    178   1        
+all_ops_6 p_1    msb    365   1        
+all_ops_6 p_1    lsb    10    1        
+all_ops_6 p_2    msb    8     1        
+all_ops_6 p_2    lsb    8     1        
+all_ops_6 p_3    msb    15    1        
+all_ops_6 p_3    lsb    14    1        
+all_ops_6 p_4    msb    8     1        
+all_ops_6 p_4    lsb    19    1        
+all_ops_6 p_5    msb    10    1        
+all_ops_6 p_5    lsb    17    1        
+all_ops_6 p_6    msb    10    1        
+all_ops_6 p_6    lsb    11    1        
+all_ops_6 p_7    msb    10    1        
+all_ops_6 p_7    lsb    9     1        
+all_ops_7 p_0    msb    12    1        
+all_ops_7 p_0    lsb    13    1        
+all_ops_7 p_1    msb    46    1        
+all_ops_7 p_1    lsb    207   1        
+all_ops_7 p_2    msb    202   1        
+all_ops_7 p_2    lsb    16    1        
+all_ops_7 p_3    msb    11    1        
+all_ops_7 p_3    lsb    10    1        
+all_ops_7 p_4    msb    17    1        
+all_ops_7 p_4    lsb    13    1        
+all_ops_7 p_5    msb    14    1        
+all_ops_7 p_5    lsb    11    1        
+all_ops_7 p_6    msb    20    1        
+all_ops_7 p_6    lsb    15    1        
+all_ops_7 p_7    msb    16    1        
+all_ops_7 p_7    lsb    15    1        
+
+
+User Defined Cross Bins for cx_sh_pin_dir
+
+
+Excluded/Illegal bins
+
+NAME      COUNT STATUS   
+non_shift 0     Excluded 
+
+
+Group : pf_pkg::pf_coverage::cg_gpio
+
+===============================================================================
+Group : pf_pkg::pf_coverage::cg_gpio
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+100.00 1      100    1        64           64            
+
+
+Source File(s) : 
+
+/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/../env/pf_coverage.svh
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   pf_pkg::pf_coverage::cg_gpio
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 17       0         17      100.00  
+Crosses   40       0         40      100.00  
+
+
+Variables for Group  pf_pkg::pf_coverage::cg_gpio
+
+
+VARIABLE  EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+cp_pin    8        0         8       100.00  100  1      1        0                    
+cp_mode   5        0         5       100.00  100  1      1        0                    
+cp_safe   1        0         1       100.00  100  1      1        0                    
+cp_unsafe 1        0         1       100.00  100  1      1        0                    
+cp_mempty 1        0         1       100.00  100  1      1        0                    
+cp_mfull  1        0         1       100.00  100  1      1        0                    
+
+
+Crosses for Group  pf_pkg::pf_coverage::cg_gpio
+
+
+CROSS       EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST PRINT MISSING COMMENT 
+cx_pin_mode 40       0         40      100.00  100  1      1        0                     
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_pin
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 8        0         8       100.00  
+
+
+User Defined Bins for cp_pin
+
+
+Bins
+
+NAME COUNT   AT LEAST 
+p_0  7816498 1        
+p_1  7816498 1        
+p_2  7816498 1        
+p_3  7816498 1        
+p_4  7816498 1        
+p_5  7816498 1        
+p_6  7816498 1        
+p_7  7816750 1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_mode
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 5        0         5       100.00  
+
+
+User Defined Bins for cp_mode
+
+
+Bins
+
+NAME   COUNT    AT LEAST 
+od_rel 109704   1        
+od_low 49852    1        
+pp1    224953   1        
+pp0    199258   1        
+in_hi  61948469 1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_safe
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 1        0         1       100.00  
+
+
+User Defined Bins for cp_safe
+
+
+Bins
+
+NAME COUNT    AT LEAST 
+yes  41545683 1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_unsafe
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 1        0         1       100.00  
+
+
+User Defined Bins for cp_unsafe
+
+
+Bins
+
+NAME COUNT   AT LEAST 
+yes  4054105 1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_mempty
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 1        0         1       100.00  
+
+
+User Defined Bins for cp_mempty
+
+
+Bins
+
+NAME COUNT  AT LEAST 
+yes  409747 1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_mfull
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 1        0         1       100.00  
+
+
+User Defined Bins for cp_mfull
+
+
+Bins
+
+NAME COUNT AT LEAST 
+yes  11491 1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross cx_pin_mode
+
+
+Samples crossed: cp_pin cp_mode
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+Automatically Generated Cross Bins 40       0         40      100.00          
+
+
+Automatically Generated Cross Bins for cx_pin_mode
+
+
+Bins
+
+cp_pin cp_mode COUNT   AT LEAST 
+p_0    od_rel  53932   1        
+p_0    od_low  23905   1        
+p_0    pp1     166695  1        
+p_0    pp0     151058  1        
+p_0    in_hi   7420908 1        
+p_1    od_rel  51896   1        
+p_1    od_low  25941   1        
+p_1    pp1     27495   1        
+p_1    pp0     25727   1        
+p_1    in_hi   7685439 1        
+p_2    od_rel  646     1        
+p_2    od_low  1       1        
+p_2    pp1     1       1        
+p_2    pp0     2       1        
+p_2    in_hi   7815848 1        
+p_3    od_rel  646     1        
+p_3    od_low  1       1        
+p_3    pp1     30757   1        
+p_3    pp0     22465   1        
+p_3    in_hi   7762629 1        
+p_4    od_rel  646     1        
+p_4    od_low  1       1        
+p_4    pp1     1       1        
+p_4    pp0     2       1        
+p_4    in_hi   7815848 1        
+p_5    od_rel  646     1        
+p_5    od_low  1       1        
+p_5    pp1     1       1        
+p_5    pp0     1       1        
+p_5    in_hi   7815849 1        
+p_6    od_rel  646     1        
+p_6    od_low  1       1        
+p_6    pp1     1       1        
+p_6    pp0     2       1        
+p_6    in_hi   7815848 1        
+p_7    od_rel  646     1        
+p_7    od_low  1       1        
+p_7    pp1     2       1        
+p_7    pp0     1       1        
+p_7    in_hi   7816100 1        
+
+
+Group : pf_pkg::pf_coverage::cg_host_addr
+
+===============================================================================
+Group : pf_pkg::pf_coverage::cg_host_addr
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+100.00 1      100    1        64           64            
+
+
+Source File(s) : 
+
+/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/../env/pf_coverage.svh
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   pf_pkg::pf_coverage::cg_host_addr
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 15       0         15      100.00  
+
+
+Variables for Group  pf_pkg::pf_coverage::cg_host_addr
+
+
+VARIABLE   EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+cp_ins_a   4        0         4       100.00  100  1      1        0                    
+cp_reg_a   9        0         9       100.00  100  1      1        0                    
+cp_start_v 2        0         2       100.00  100  1      1        0                    
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_ins_a
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 4        0         4       100.00  
+
+
+User Defined Bins for cp_ins_a
+
+
+Bins
+
+NAME COUNT AT LEAST 
+aoob 2     1        
+a63  20    1        
+amid 6748  1        
+a0   755   1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_reg_a
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 9        0         9       100.00  
+
+
+User Defined Bins for cp_reg_a
+
+
+Bins
+
+NAME    COUNT AT LEAST 
+r_oob   4522  1        
+r_ok_00 755   1        
+r_ok_01 376   1        
+r_ok_02 320   1        
+r_ok_03 290   1        
+r_ok_04 290   1        
+r_ok_05 290   1        
+r_ok_06 290   1        
+r_ok_07 392   1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_start_v
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for cp_start_v
+
+
+Bins
+
+NAME    COUNT AT LEAST 
+valid   7520  1        
+invalid 5     1        
+
+
+Group : pf_pkg::pf_coverage::cg_protocol
+
+===============================================================================
+Group : pf_pkg::pf_coverage::cg_protocol
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+100.00 1      100    1        64           64            
+
+
+Source File(s) : 
+
+/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/../env/pf_coverage.svh
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   pf_pkg::pf_coverage::cg_protocol
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 13       0         13      100.00  
+
+
+Variables for Group  pf_pkg::pf_coverage::cg_protocol
+
+
+VARIABLE EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+cp_id    5        0         5       100.00  100  1      1        0                    
+cp_spd   2        0         2       100.00  100  1      1        0                    
+cp_sub   6        0         6       100.00  100  1      1        0                    
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_id
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 5        0         5       100.00  
+
+
+User Defined Bins for cp_id
+
+
+Bins
+
+NAME    COUNT AT LEAST 
+i2c_rd  6     1        
+i2c_wr  10    1        
+spi     24    1        
+uart_rx 24    1        
+uart_tx 20    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_spd
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for cp_spd
+
+
+Bins
+
+NAME COUNT AT LEAST 
+fast 34    1        
+slow 50    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_sub
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 6        0         6       100.00  
+
+
+User Defined Bins for cp_sub
+
+
+Bins
+
+NAME COUNT AT LEAST 
+s_0  16    1        
+s_1  14    1        
+s_2  14    1        
+s_3  14    1        
+s_4  14    1        
+s_5  12    1        
+
+
+Group : pf_pkg::pf_coverage::cg_reload
+
+===============================================================================
+Group : pf_pkg::pf_coverage::cg_reload
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+100.00 1      100    1        64           64            
+
+
+Source File(s) : 
+
+/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/../env/pf_coverage.svh
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   pf_pkg::pf_coverage::cg_reload
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 4        0         4       100.00  
+
+
+Variables for Group  pf_pkg::pf_coverage::cg_reload
+
+
+VARIABLE EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+cp_evt   4        0         4       100.00  100  1      1        0                    
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_evt
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 4        0         4       100.00  
+
+
+User Defined Bins for cp_evt
+
+
+Bins
+
+NAME     COUNT AT LEAST 
+prot_ab  3     1        
+restart  1     1        
+partial  1     1        
+inv_load 286   1        
+
+
+Group : pf_pkg::pf_coverage::cg_phase
+
+===============================================================================
+Group : pf_pkg::pf_coverage::cg_phase
+===============================================================================
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+100.00 1      100    1        64           64            
+
+
+Source File(s) : 
+
+/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/../env/pf_coverage.svh
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   pf_pkg::pf_coverage::cg_phase
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 16       0         16      100.00  
+
+
+Variables for Group  pf_pkg::pf_coverage::cg_phase
+
+
+VARIABLE EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+cp_cs    8        0         8       100.00  100  1      1        0                    
+cp_sck   8        0         8       100.00  100  1      1        0                    
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_cs
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 8        0         8       100.00  
+
+
+User Defined Bins for cp_cs
+
+
+Bins
+
+NAME     COUNT AT LEAST 
+b[0:5]   28    1        
+b[6:11]  39    1        
+b[12:17] 32    1        
+b[18:23] 40    1        
+b[24:29] 8543  1        
+b[30:35] 43    1        
+b[36:41] 39    1        
+b[42:49] 44    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cp_sck
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 8        0         8       100.00  
+
+
+User Defined Bins for cp_sck
+
+
+Bins
+
+NAME     COUNT AT LEAST 
+b[0:5]   28    1        
+b[6:11]  39    1        
+b[12:17] 32    1        
+b[18:23] 40    1        
+b[24:29] 8543  1        
+b[30:35] 43    1        
+b[36:41] 39    1        
+b[42:49] 44    1        
+
+

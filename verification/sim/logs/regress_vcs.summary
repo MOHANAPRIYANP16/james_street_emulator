@@ -1,0 +1,2587 @@
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+vcs -full64 -sverilog -ntb_opts uvm-1.2 -timescale=1ns/1ps \
+  -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -debug_access+line \
+  -f filelist.f -top tb_top -o simv \
+  -l logs/comp_vcs.log
+
+Error-[VERDI_VCS_MM] Possible VERDI_HOME and VCS_HOME mismatch
+  The Verdi tab and pli.a cannot be added to the 'vcs' compile command because
+  the file '/pli.a' could not be found.
+  Please check to make sure VERDI_HOME and VCS_HOME point to installations 
+  that are either both 32-bits or both 64-bits.
+
+                         Chronologic VCS (TM)
+         Version X-2025.06_Full64 -- Thu Dec 24 10:43:02 2026
+
+                    Copyright (c) 1991 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/uvm_pkg.sv'
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/macros/uvm_version_defines.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/macros/uvm_global_defines.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/macros/snps_macros.svp'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/macros/uvm_message_defines.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/macros/uvm_phase_defines.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/macros/uvm_object_defines.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/macros/uvm_printer_defines.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/macros/uvm_tlm_defines.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm1/uvm_tlm_imps.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/macros/uvm_tlm_defines.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/macros/uvm_sequence_defines.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/macros/uvm_callback_defines.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/macros/uvm_reg_defines.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/macros/uvm_deprecated_defines.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/uvm_macros.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/dpi/uvm_dpi.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/dpi/uvm_hdl.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/dpi/uvm_dpi.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/dpi/uvm_svcmd_dpi.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/dpi/uvm_dpi.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/dpi/uvm_regex.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/dpi/uvm_dpi.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_coreservice.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_version.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_object_globals.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_misc.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_object.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_pool.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_queue.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_factory.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_registry.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_spell_chkr.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_resource.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_resource_specializations.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_resource_db.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_config_db.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_printer.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_comparer.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_packer.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_links.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_tr_database.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_tr_stream.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_recorder.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_event_callback.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_event.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_barrier.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_callback.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/uvm_macros.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_callback.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_message.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_catcher.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_handler.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_object.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_transaction.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_phase.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_domain.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_bottomup_phase.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_topdown_phase.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_task_phase.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_common_phases.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_runtime_phases.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_component.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_component.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_heartbeat.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_globals.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_cmdline_processor.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_traversal.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_base.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/dap/uvm_dap.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/dap/uvm_set_get_dap_base.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/dap/uvm_dap.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/dap/uvm_simple_lock_dap.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/dap/uvm_dap.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/dap/uvm_get_to_lock_dap.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/dap/uvm_dap.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/dap/uvm_set_before_get_dap.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/dap/uvm_dap.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm1/uvm_tlm_ifs.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm1/uvm_sqr_ifs.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_port_base.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm1/uvm_tlm_imps.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm1/uvm_imps.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm1/uvm_ports.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm1/uvm_exports.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm1/uvm_analysis_port.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm1/uvm_tlm_fifo_base.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm1/uvm_tlm_fifos.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm1/uvm_tlm_req_rsp.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm1/uvm_sqr_connections.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/comps/uvm_pair.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/comps/uvm_policies.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/comps/uvm_in_order_comparator.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/comps/uvm_algorithmic_comparator.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/comps/uvm_random_stimulus.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/comps/uvm_subscriber.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/comps/uvm_monitor.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/comps/uvm_driver.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/comps/uvm_push_driver.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/comps/uvm_scoreboard.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/comps/uvm_agent.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/comps/uvm_env.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/comps/uvm_test.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/comps/uvm_comps.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/seq/uvm_sequence_item.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/seq/uvm_sequencer_base.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/seq/uvm_sequencer_analysis_fifo.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/seq/uvm_sequencer_param_base.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/seq/uvm_sequencer.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/seq/uvm_push_sequencer.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/seq/uvm_sequence_base.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/seq/uvm_sequence.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/seq/uvm_sequence_library.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/seq/uvm_sequence_builtin.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/seq/uvm_seq.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm2/uvm_tlm2_defines.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm2/uvm_tlm2_time.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm2/uvm_tlm2_generic_payload.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm2/uvm_tlm2_ifs.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm2/uvm_tlm2_imps.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm2/uvm_tlm2_ports.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm2/uvm_tlm2_exports.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm2/uvm_tlm2_sockets_base.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm2/uvm_tlm2_sockets.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_item.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_adapter.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_predictor.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_sequence.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_cbs.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_backdoor.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_field.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_vreg_field.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_indirect.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_fifo.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_file.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_mem_mam.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_vreg.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_mem.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_map.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_block.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/sequences/uvm_reg_hw_reset_seq.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/sequences/uvm_reg_bit_bash_seq.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/sequences/uvm_mem_walk_seq.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/sequences/uvm_mem_access_seq.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/sequences/uvm_reg_access_seq.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/sequences/uvm_reg_mem_shared_access_seq.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/sequences/uvm_reg_mem_built_in_seq.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/sequences/uvm_reg_mem_hdl_paths_seq.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/snps_uvm_reg_bank.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/vcs/vcs_uvm_alt.sv'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing design file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/vcs/uvm_custom_install_vcs_recorder.sv'
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/vcs/msglog.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/vcs/uvm_custom_install_vcs_recorder.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/vcs/uvm_msglog_report_server.sv'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/vcs/uvm_custom_install_vcs_recorder.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/vcs/uvm_vcs_recorder.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/vcs/uvm_vcs_tr_database.svh'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/vcs/uvm_vcs_tr_stream.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/vcs/uvm_vcs_tr_database.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/vcs/uvm_vcs_recorder.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/vcs/uvm_custom_install_vcs_recorder.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/vcs/uvm_vcs_record_interface.sv'.
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/macros/uvm_global_defines.svh'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/vcs/uvm_vcs_record_interface.sv'.
+Back to file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/vcs/uvm_custom_install_vcs_recorder.sv'.
+Parsing design file '../../src/program_ram.v'
+Parsing design file '../../src/register_file.v'
+Parsing design file '../../src/gpio_bank.v'
+Parsing included file '../../src/isa_defs.vh'.
+Back to file '../../src/gpio_bank.v'.
+Parsing design file '../../src/protocol_engine.v'
+Parsing included file '../../src/isa_defs.vh'.
+Back to file '../../src/protocol_engine.v'.
+Parsing design file '../../src/host_spi.v'
+Parsing included file '../../src/isa_defs.vh'.
+Back to file '../../src/host_spi.v'.
+Parsing design file '../../src/tt_um_mohanapriyan_protocolforge.v'
+Parsing included file '../../src/isa_defs.vh'.
+Back to file '../../src/tt_um_mohanapriyan_protocolforge.v'.
+Parsing design file '../tb/host_spi_if.sv'
+Parsing design file '../tb/gpio_if.sv'
+Parsing design file '../tb/rst_if.sv'
+Parsing design file '../tb/pf_probe_if.sv'
+Parsing design file '../env/pf_pkg.sv'
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/uvm_macros.svh'.
+Back to file '../env/pf_pkg.sv'.
+Parsing included file '../env/pf_types.svh'.
+Back to file '../env/pf_pkg.sv'.
+Parsing included file '../agents/host/pf_host_item.svh'.
+Back to file '../env/pf_pkg.sv'.
+Parsing included file '../agents/host/pf_host_agent.svh'.
+Back to file '../env/pf_pkg.sv'.
+Parsing included file '../agents/gpio/pf_gpio_item.svh'.
+Back to file '../env/pf_pkg.sv'.
+Parsing included file '../agents/gpio/pf_gpio_agent.svh'.
+Back to file '../env/pf_pkg.sv'.
+Parsing included file '../agents/rst/pf_rst_item.svh'.
+Back to file '../env/pf_pkg.sv'.
+Parsing included file '../agents/rst/pf_rst_agent.svh'.
+Back to file '../env/pf_pkg.sv'.
+Parsing included file '../env/pf_ref_model.svh'.
+Back to file '../env/pf_pkg.sv'.
+Parsing included file '../env/pf_scoreboard.svh'.
+Back to file '../env/pf_pkg.sv'.
+Parsing included file '../env/pf_coverage.svh'.
+Back to file '../env/pf_pkg.sv'.
+Parsing included file '../env/pf_virtual_sequencer.svh'.
+Back to file '../env/pf_pkg.sv'.
+Parsing included file '../env/pf_env.svh'.
+Back to file '../env/pf_pkg.sv'.
+Parsing included file '../seq/pf_prog_gen.svh'.
+Back to file '../env/pf_pkg.sv'.
+Parsing included file '../seq/pf_base_vseq.svh'.
+Back to file '../env/pf_pkg.sv'.
+Parsing included file '../seq/pf_all_vseqs.svh'.
+Back to file '../env/pf_pkg.sv'.
+Parsing included file '../tests/pf_tests.svh'.
+Back to file '../env/pf_pkg.sv'.
+Parsing design file '../sva/pf_sva.sv'
+Parsing design file '../sva/pf_bind.sv'
+Parsing design file '../tb/tb_top.sv'
+Parsing included file '/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/uvm_macros.svh'.
+Back to file '../tb/tb_top.sv'.
+Top Level Modules:
+       tb_top
+TimeScale is 1 ns / 1 ps
+VCS Coverage Metrics Release X-2025.06_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+
+Warning-[INTFDV] VCD dumping of interface/program/package
+../tb/tb_top.sv, 53
+  Selective VCD dumping of interface 'host_spi_if' is not supported.  
+  Selective VCD dumping for interfaces, packages and programs is not 
+  supported.
+  Use full VCD dumping '$dumpvars(0)', or use VPD or FSDB dumping, recompile 
+  with '-debug_access'.
+
+Starting vcs inline pass...
+15 modules and 0 UDP read.
+recompiling package vcs_paramclassrepository
+recompiling package uvm_pkg
+recompiling module tt_um_mohanapriyan_protocolforge
+recompiling module host_spi_if
+recompiling module gpio_if
+recompiling module rst_if
+recompiling module pf_probe_if
+recompiling package pf_pkg
+recompiling module pf_sva
+recompiling module tb_top
+10 of 15 modules done
+	However, due to incremental compilation, only 10 modules need to be compiled. 
+make[2]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/csrc'
+make[2]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/csrc'
+make[2]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/csrc'
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../simv ]; then chmod a-x ../simv; fi
+g++  -o ../simv      -rdynamic  -Wl,-rpath='$ORIGIN'/simv.daidir -Wl,-rpath=./simv.daidir -Wl,-rpath=/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/linux64/lib -L/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1 uvm_dpi.o   objs/amcQw_d.o  _3530478_archive_1.so _prev_archive_1.so  SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs      -lvcsnew -lsimprofile -lreader_common /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/linux64/lib/libBA.a -luclinative /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive      ./../simv.daidir/vc_hdrs.o    /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/linux64/lib/vcs_save_restore_new.o -ldl  -lc -lm -lpthread -ldl 
+../simv up to date
+make[2]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/csrc'
+CPU time: 7.451 seconds to compile + .238 seconds to elab + .335 seconds to link
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[VCS] Running TEST=smoke_test SEED=1 COV=1 WAVES=0
+./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name smoke_test_1  \
+  +ntb_random_seed=1 \
+  +UVM_TESTNAME=smoke_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -l logs/smoke_test_1_vcs.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+
+ VCS Coverage Metrics Release X-2025.06_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+UVM_INFO @ 0: reporter [RNTST] Running test smoke_test...
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 250351000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../env/pf_scoreboard.svh(141) @ 250351000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 5007 cycles, mismatches=0
+UVM_INFO ../tests/pf_tests.svh(24) @ 250351000: uvm_test_top [PF_TEST_DONE] PASS smoke_test
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 250351000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    5
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PF_TEST_DONE]     1
+[RNTST]     1
+[SB_SUM]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time            250351000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 5007 attempts, 5 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 5007 attempts, 0 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 5007 attempts, 2 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 5007 attempts, 1131 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 5007 attempts, 0 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 5007 attempts, 0 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 5007 attempts, 1 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 5007 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 5007 attempts, 0 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 5007 attempts, 0 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 5007 attempts, 0 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 5007 attempts, 58 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 5007 attempts, 240 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 5007 attempts, 5006 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 5007 attempts, 0 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 5007 attempts, 0 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 5007 attempts, 1130 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+
+ Coverage status: End of All Coverages ...
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 250351000 ps
+CPU Time:      0.290 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 10:43:11 2026
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[VCS] Running TEST=reg_access_test SEED=1 COV=1 WAVES=0
+./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name reg_access_test_1  \
+  +ntb_random_seed=1 \
+  +UVM_TESTNAME=reg_access_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -l logs/reg_access_test_1_vcs.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+
+ VCS Coverage Metrics Release X-2025.06_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+UVM_INFO @ 0: reporter [RNTST] Running test reg_access_test...
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 2328351000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../env/pf_scoreboard.svh(141) @ 2328351000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 46567 cycles, mismatches=0
+UVM_INFO ../tests/pf_tests.svh(24) @ 2328351000: uvm_test_top [PF_TEST_DONE] PASS reg_access_test
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 2328351000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    5
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PF_TEST_DONE]     1
+[RNTST]     1
+[SB_SUM]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time           2328351000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 46567 attempts, 5 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 46567 attempts, 0 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 46567 attempts, 0 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 46567 attempts, 0 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 46567 attempts, 0 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 46567 attempts, 0 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 46567 attempts, 0 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 46567 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 46567 attempts, 0 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 46567 attempts, 0 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 46567 attempts, 0 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 46567 attempts, 674 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 46567 attempts, 3360 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 46567 attempts, 46566 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 46567 attempts, 0 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 46567 attempts, 0 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 46567 attempts, 0 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+
+ Coverage status: End of All Coverages ...
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 2328351000 ps
+CPU Time:      0.580 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 10:43:12 2026
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[VCS] Running TEST=host_malformed_test SEED=1 COV=1 WAVES=0
+./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name host_malformed_test_1  \
+  +ntb_random_seed=1 \
+  +UVM_TESTNAME=host_malformed_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -l logs/host_malformed_test_1_vcs.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+
+ VCS Coverage Metrics Release X-2025.06_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+UVM_INFO @ 0: reporter [RNTST] Running test host_malformed_test...
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 1156151000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../env/pf_scoreboard.svh(141) @ 1156151000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 23123 cycles, mismatches=0
+UVM_INFO ../tests/pf_tests.svh(24) @ 1156151000: uvm_test_top [PF_TEST_DONE] PASS host_malformed_test
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 1156151000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    5
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PF_TEST_DONE]     1
+[RNTST]     1
+[SB_SUM]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time           1156151000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 23123 attempts, 5 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 23123 attempts, 1133 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 23123 attempts, 2905 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 23123 attempts, 0 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 23123 attempts, 0 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 23123 attempts, 5 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 23123 attempts, 0 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 23123 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 23123 attempts, 0 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 23123 attempts, 0 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 23123 attempts, 2903 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 23123 attempts, 324 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 23123 attempts, 760 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 23123 attempts, 23122 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 23123 attempts, 11 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 23123 attempts, 2 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 23123 attempts, 0 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+
+ Coverage status: End of All Coverages ...
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 1156151000 ps
+CPU Time:      0.430 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 10:43:12 2026
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[VCS] Running TEST=host_phase_test SEED=1 COV=1 WAVES=0
+./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name host_phase_test_1  \
+  +ntb_random_seed=1 \
+  +UVM_TESTNAME=host_phase_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -l logs/host_phase_test_1_vcs.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+
+ VCS Coverage Metrics Release X-2025.06_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+UVM_INFO @ 0: reporter [RNTST] Running test host_phase_test...
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 2284451000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../env/pf_scoreboard.svh(141) @ 2284451000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 45689 cycles, mismatches=0
+UVM_INFO ../tests/pf_tests.svh(24) @ 2284451000: uvm_test_top [PF_TEST_DONE] PASS host_phase_test
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 2284451000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    5
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PF_TEST_DONE]     1
+[RNTST]     1
+[SB_SUM]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time           2284451000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 45689 attempts, 5 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 45689 attempts, 0 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 45689 attempts, 0 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 45689 attempts, 0 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 45689 attempts, 0 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 45689 attempts, 0 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 45689 attempts, 0 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 45689 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 45689 attempts, 0 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 45689 attempts, 0 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 45689 attempts, 0 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 45689 attempts, 752 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 45689 attempts, 2500 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 45689 attempts, 45688 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 45689 attempts, 0 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 45689 attempts, 0 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 45689 attempts, 0 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+
+ Coverage status: End of All Coverages ...
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 2284451000 ps
+CPU Time:      0.580 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 10:43:13 2026
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[VCS] Running TEST=load_invalidate_test SEED=1 COV=1 WAVES=0
+./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name load_invalidate_test_1  \
+  +ntb_random_seed=1 \
+  +UVM_TESTNAME=load_invalidate_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -l logs/load_invalidate_test_1_vcs.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+
+ VCS Coverage Metrics Release X-2025.06_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+UVM_INFO @ 0: reporter [RNTST] Running test load_invalidate_test...
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 404101000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../env/pf_scoreboard.svh(141) @ 404101000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 8082 cycles, mismatches=0
+UVM_INFO ../tests/pf_tests.svh(24) @ 404101000: uvm_test_top [PF_TEST_DONE] PASS load_invalidate_test
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 404101000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    5
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PF_TEST_DONE]     1
+[RNTST]     1
+[SB_SUM]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time            404101000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 8082 attempts, 5 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 8082 attempts, 646 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 8082 attempts, 8 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 8082 attempts, 3879 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 8082 attempts, 0 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 8082 attempts, 0 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 8082 attempts, 4 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 8082 attempts, 1 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 8082 attempts, 0 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 8082 attempts, 0 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 8082 attempts, 0 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 8082 attempts, 107 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 8082 attempts, 300 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 8082 attempts, 8081 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 8082 attempts, 1 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 8082 attempts, 0 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 8082 attempts, 3876 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+
+ Coverage status: End of All Coverages ...
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 404101000 ps
+CPU Time:      0.320 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 10:43:13 2026
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[VCS] Running TEST=isa_directed_test SEED=1 COV=1 WAVES=0
+./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name isa_directed_test_1  \
+  +ntb_random_seed=1 \
+  +UVM_TESTNAME=isa_directed_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -l logs/isa_directed_test_1_vcs.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+
+ VCS Coverage Metrics Release X-2025.06_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+UVM_INFO @ 0: reporter [RNTST] Running test isa_directed_test...
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 1576151000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../env/pf_scoreboard.svh(141) @ 1576151000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 31523 cycles, mismatches=0
+UVM_INFO ../tests/pf_tests.svh(24) @ 1576151000: uvm_test_top [PF_TEST_DONE] PASS isa_directed_test
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 1576151000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    5
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PF_TEST_DONE]     1
+[RNTST]     1
+[SB_SUM]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time           1576151000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 31523 attempts, 5 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 31523 attempts, 165 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 31523 attempts, 139 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 31523 attempts, 645 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 31523 attempts, 0 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 31523 attempts, 0 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 31523 attempts, 29 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 31523 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 31523 attempts, 4 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 31523 attempts, 1 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 31523 attempts, 106 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 31523 attempts, 390 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 31523 attempts, 120 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 31523 attempts, 31522 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 31523 attempts, 0 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 31523 attempts, 0 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 31523 attempts, 644 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+
+ Coverage status: End of All Coverages ...
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 1576151000 ps
+CPU Time:      0.470 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 10:43:14 2026
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[VCS] Running TEST=illegal_encoding_test SEED=1 COV=1 WAVES=0
+./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name illegal_encoding_test_1  \
+  +ntb_random_seed=1 \
+  +UVM_TESTNAME=illegal_encoding_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -l logs/illegal_encoding_test_1_vcs.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+
+ VCS Coverage Metrics Release X-2025.06_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+UVM_INFO @ 0: reporter [RNTST] Running test illegal_encoding_test...
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 3255351000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../env/pf_scoreboard.svh(141) @ 3255351000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 65107 cycles, mismatches=0
+UVM_INFO ../tests/pf_tests.svh(24) @ 3255351000: uvm_test_top [PF_TEST_DONE] PASS illegal_encoding_test
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 3255351000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    5
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PF_TEST_DONE]     1
+[RNTST]     1
+[SB_SUM]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time           3255351000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 65107 attempts, 5 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 65107 attempts, 25079 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 65107 attempts, 31 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 65107 attempts, 0 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 65107 attempts, 0 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 65107 attempts, 0 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 65107 attempts, 0 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 65107 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 65107 attempts, 0 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 65107 attempts, 0 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 65107 attempts, 0 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 65107 attempts, 870 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 65107 attempts, 1860 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 65107 attempts, 65106 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 65107 attempts, 0 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 65107 attempts, 0 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 65107 attempts, 0 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+
+ Coverage status: End of All Coverages ...
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 3255351000 ps
+CPU Time:      0.720 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 10:43:14 2026
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[VCS] Running TEST=pc63_test SEED=1 COV=1 WAVES=0
+./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name pc63_test_1  \
+  +ntb_random_seed=1 \
+  +UVM_TESTNAME=pc63_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -l logs/pc63_test_1_vcs.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+
+ VCS Coverage Metrics Release X-2025.06_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+UVM_INFO @ 0: reporter [RNTST] Running test pc63_test...
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 694601000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../env/pf_scoreboard.svh(141) @ 694601000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 13892 cycles, mismatches=0
+UVM_INFO ../tests/pf_tests.svh(24) @ 694601000: uvm_test_top [PF_TEST_DONE] PASS pc63_test
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 694601000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    5
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PF_TEST_DONE]     1
+[RNTST]     1
+[SB_SUM]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time            694601000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 13892 attempts, 5 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 13892 attempts, 3074 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 13892 attempts, 7 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 13892 attempts, 1617 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 13892 attempts, 0 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 13892 attempts, 0 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 13892 attempts, 4 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 13892 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 13892 attempts, 0 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 13892 attempts, 0 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 13892 attempts, 0 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 13892 attempts, 177 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 13892 attempts, 1120 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 13892 attempts, 13891 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 13892 attempts, 0 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 13892 attempts, 0 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 13892 attempts, 1615 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+
+ Coverage status: End of All Coverages ...
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 694601000 ps
+CPU Time:      0.390 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 10:43:15 2026
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[VCS] Running TEST=fault_priority_test SEED=1 COV=1 WAVES=0
+./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name fault_priority_test_1  \
+  +ntb_random_seed=1 \
+  +UVM_TESTNAME=fault_priority_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -l logs/fault_priority_test_1_vcs.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+
+ VCS Coverage Metrics Release X-2025.06_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+UVM_INFO @ 0: reporter [RNTST] Running test fault_priority_test...
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 622351000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../env/pf_scoreboard.svh(141) @ 622351000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 12447 cycles, mismatches=0
+UVM_INFO ../tests/pf_tests.svh(24) @ 622351000: uvm_test_top [PF_TEST_DONE] PASS fault_priority_test
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 622351000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    5
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PF_TEST_DONE]     1
+[RNTST]     1
+[SB_SUM]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time            622351000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 12447 attempts, 5 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 12447 attempts, 4854 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 12447 attempts, 6 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 12447 attempts, 0 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 12447 attempts, 0 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 12447 attempts, 0 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 12447 attempts, 1 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 12447 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 12447 attempts, 0 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 12447 attempts, 0 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 12447 attempts, 0 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 12447 attempts, 170 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 12447 attempts, 560 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 12447 attempts, 12446 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 12447 attempts, 0 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 12447 attempts, 0 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 12447 attempts, 0 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+
+ Coverage status: End of All Coverages ...
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 622351000 ps
+CPU Time:      0.390 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 10:43:15 2026
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[VCS] Running TEST=gpio_od_test SEED=1 COV=1 WAVES=0
+./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name gpio_od_test_1  \
+  +ntb_random_seed=1 \
+  +UVM_TESTNAME=gpio_od_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -l logs/gpio_od_test_1_vcs.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+
+ VCS Coverage Metrics Release X-2025.06_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+UVM_INFO @ 0: reporter [RNTST] Running test gpio_od_test...
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 556451000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../env/pf_scoreboard.svh(141) @ 556451000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 11129 cycles, mismatches=0
+UVM_INFO ../tests/pf_tests.svh(24) @ 556451000: uvm_test_top [PF_TEST_DONE] PASS gpio_od_test
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 556451000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    5
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PF_TEST_DONE]     1
+[RNTST]     1
+[SB_SUM]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time            556451000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 11129 attempts, 5 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 11129 attempts, 165 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 11129 attempts, 10 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 11129 attempts, 645 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 11129 attempts, 647 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 11129 attempts, 0 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 11129 attempts, 9 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 11129 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 11129 attempts, 0 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 11129 attempts, 0 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 11129 attempts, 0 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 11129 attempts, 114 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 11129 attempts, 80 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 11129 attempts, 11128 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 11129 attempts, 0 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 11129 attempts, 0 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 11129 attempts, 644 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+
+ Coverage status: End of All Coverages ...
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 556451000 ps
+CPU Time:      0.320 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 10:43:16 2026
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[VCS] Running TEST=reset_ena_storm_test SEED=1 COV=1 WAVES=0
+./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name reset_ena_storm_test_1  \
+  +ntb_random_seed=1 \
+  +UVM_TESTNAME=reset_ena_storm_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -l logs/reset_ena_storm_test_1_vcs.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+
+ VCS Coverage Metrics Release X-2025.06_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+UVM_INFO @ 0: reporter [RNTST] Running test reset_ena_storm_test...
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 448101000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../env/pf_scoreboard.svh(141) @ 448101000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 8962 cycles, mismatches=0
+UVM_INFO ../tests/pf_tests.svh(24) @ 448101000: uvm_test_top [PF_TEST_DONE] PASS reset_ena_storm_test
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 448101000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    5
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PF_TEST_DONE]     1
+[RNTST]     1
+[SB_SUM]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time            448101000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 8962 attempts, 462 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 8962 attempts, 0 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 8962 attempts, 23 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 8962 attempts, 0 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 8962 attempts, 0 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 8962 attempts, 0 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 8962 attempts, 2 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 8962 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 8962 attempts, 0 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 8962 attempts, 0 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 8962 attempts, 17 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 8962 attempts, 103 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 8962 attempts, 60 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 8962 attempts, 8961 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 8962 attempts, 0 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 8962 attempts, 0 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 8962 attempts, 0 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+
+ Coverage status: End of All Coverages ...
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 448101000 ps
+CPU Time:      0.310 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 10:43:16 2026
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[VCS] Running TEST=reset_ena_storm_test SEED=2 COV=1 WAVES=0
+./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name reset_ena_storm_test_2  \
+  +ntb_random_seed=2 \
+  +UVM_TESTNAME=reset_ena_storm_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -l logs/reset_ena_storm_test_2_vcs.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+
+ VCS Coverage Metrics Release X-2025.06_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+UVM_INFO @ 0: reporter [RNTST] Running test reset_ena_storm_test...
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 448101000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../env/pf_scoreboard.svh(141) @ 448101000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 8962 cycles, mismatches=0
+UVM_INFO ../tests/pf_tests.svh(24) @ 448101000: uvm_test_top [PF_TEST_DONE] PASS reset_ena_storm_test
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 448101000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    5
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PF_TEST_DONE]     1
+[RNTST]     1
+[SB_SUM]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time            448101000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 8962 attempts, 462 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 8962 attempts, 0 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 8962 attempts, 23 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 8962 attempts, 0 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 8962 attempts, 0 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 8962 attempts, 0 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 8962 attempts, 2 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 8962 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 8962 attempts, 0 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 8962 attempts, 0 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 8962 attempts, 17 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 8962 attempts, 103 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 8962 attempts, 60 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 8962 attempts, 8961 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 8962 attempts, 0 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 8962 attempts, 0 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 8962 attempts, 0 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+
+ Coverage status: End of All Coverages ...
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 448101000 ps
+CPU Time:      0.310 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 10:43:17 2026
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[VCS] Running TEST=reset_ena_storm_test SEED=3 COV=1 WAVES=0
+./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name reset_ena_storm_test_3  \
+  +ntb_random_seed=3 \
+  +UVM_TESTNAME=reset_ena_storm_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -l logs/reset_ena_storm_test_3_vcs.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+
+ VCS Coverage Metrics Release X-2025.06_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+UVM_INFO @ 0: reporter [RNTST] Running test reset_ena_storm_test...
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 448101000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../env/pf_scoreboard.svh(141) @ 448101000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 8962 cycles, mismatches=0
+UVM_INFO ../tests/pf_tests.svh(24) @ 448101000: uvm_test_top [PF_TEST_DONE] PASS reset_ena_storm_test
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 448101000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    5
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PF_TEST_DONE]     1
+[RNTST]     1
+[SB_SUM]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time            448101000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 8962 attempts, 462 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 8962 attempts, 0 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 8962 attempts, 23 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 8962 attempts, 0 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 8962 attempts, 0 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 8962 attempts, 0 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 8962 attempts, 2 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 8962 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 8962 attempts, 0 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 8962 attempts, 0 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 8962 attempts, 17 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 8962 attempts, 103 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 8962 attempts, 60 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 8962 attempts, 8961 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 8962 attempts, 0 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 8962 attempts, 0 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 8962 attempts, 0 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+
+ Coverage status: End of All Coverages ...
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 448101000 ps
+CPU Time:      0.310 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 10:43:17 2026
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[VCS] Running TEST=random_program_test SEED=1001 COV=1 WAVES=0
+./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name random_program_test_1001  \
+  +ntb_random_seed=1001 \
+  +UVM_TESTNAME=random_program_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000 +NUM_TRIALS=50 \
+  -l logs/random_program_test_1001_vcs.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+
+ VCS Coverage Metrics Release X-2025.06_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+UVM_INFO @ 0: reporter [RNTST] Running test random_program_test...
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 64251800000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../env/pf_scoreboard.svh(141) @ 64251800000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 1285036 cycles, mismatches=0
+UVM_INFO ../tests/pf_tests.svh(24) @ 64251800000: uvm_test_top [PF_TEST_DONE] PASS random_program_test
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 64251800000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    5
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PF_TEST_DONE]     1
+[RNTST]     1
+[SB_SUM]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time          64251800000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 1285036 attempts, 200 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 1285036 attempts, 8252 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 1285036 attempts, 964 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 1285036 attempts, 0 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 1285036 attempts, 0 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 1285036 attempts, 0 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 1285036 attempts, 721 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 1285036 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 1285036 attempts, 51 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 1285036 attempts, 8 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 1285036 attempts, 146 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 1285036 attempts, 11332 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 1285036 attempts, 0 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 1285036 attempts, 1285035 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 1285036 attempts, 0 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 1285036 attempts, 0 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 1285036 attempts, 0 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+
+ Coverage status: End of All Coverages ...
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 64251800000 ps
+CPU Time:      9.500 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 10:43:26 2026
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[VCS] Running TEST=random_program_test SEED=1002 COV=1 WAVES=0
+./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name random_program_test_1002  \
+  +ntb_random_seed=1002 \
+  +UVM_TESTNAME=random_program_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000 +NUM_TRIALS=50 \
+  -l logs/random_program_test_1002_vcs.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+
+ VCS Coverage Metrics Release X-2025.06_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+UVM_INFO @ 0: reporter [RNTST] Running test random_program_test...
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 65747450000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../env/pf_scoreboard.svh(141) @ 65747450000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 1314949 cycles, mismatches=0
+UVM_INFO ../tests/pf_tests.svh(24) @ 65747450000: uvm_test_top [PF_TEST_DONE] PASS random_program_test
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 65747450000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    5
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PF_TEST_DONE]     1
+[RNTST]     1
+[SB_SUM]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time          65747450000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 1314949 attempts, 200 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 1314949 attempts, 8252 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 1314949 attempts, 962 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 1314949 attempts, 0 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 1314949 attempts, 0 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 1314949 attempts, 0 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 1314949 attempts, 744 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 1314949 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 1314949 attempts, 41 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 1314949 attempts, 3 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 1314949 attempts, 126 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 1314949 attempts, 11547 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 1314949 attempts, 0 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 1314949 attempts, 1314948 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 1314949 attempts, 0 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 1314949 attempts, 0 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 1314949 attempts, 0 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+
+ Coverage status: End of All Coverages ...
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 65747450000 ps
+CPU Time:      9.750 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 10:43:37 2026
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[VCS] Running TEST=random_program_test SEED=1003 COV=1 WAVES=0
+./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name random_program_test_1003  \
+  +ntb_random_seed=1003 \
+  +UVM_TESTNAME=random_program_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000 +NUM_TRIALS=50 \
+  -l logs/random_program_test_1003_vcs.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+
+ VCS Coverage Metrics Release X-2025.06_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+UVM_INFO @ 0: reporter [RNTST] Running test random_program_test...
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 56144100000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../env/pf_scoreboard.svh(141) @ 56144100000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 1122882 cycles, mismatches=0
+UVM_INFO ../tests/pf_tests.svh(24) @ 56144100000: uvm_test_top [PF_TEST_DONE] PASS random_program_test
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 56144100000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    5
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PF_TEST_DONE]     1
+[RNTST]     1
+[SB_SUM]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time          56144100000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 1122882 attempts, 200 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 1122882 attempts, 8252 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 1122882 attempts, 930 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 1122882 attempts, 0 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 1122882 attempts, 0 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 1122882 attempts, 0 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 1122882 attempts, 709 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 1122882 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 1122882 attempts, 43 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 1122882 attempts, 5 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 1122882 attempts, 127 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 1122882 attempts, 10122 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 1122882 attempts, 0 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 1122882 attempts, 1122881 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 1122882 attempts, 0 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 1122882 attempts, 0 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 1122882 attempts, 0 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+
+ Coverage status: End of All Coverages ...
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 56144100000 ps
+CPU Time:      8.390 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 10:43:45 2026
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[VCS] Running TEST=random_program_test SEED=1004 COV=1 WAVES=0
+./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name random_program_test_1004  \
+  +ntb_random_seed=1004 \
+  +UVM_TESTNAME=random_program_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000 +NUM_TRIALS=50 \
+  -l logs/random_program_test_1004_vcs.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+
+ VCS Coverage Metrics Release X-2025.06_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+UVM_INFO @ 0: reporter [RNTST] Running test random_program_test...
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 65125000000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../env/pf_scoreboard.svh(141) @ 65125000000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 1302500 cycles, mismatches=0
+UVM_INFO ../tests/pf_tests.svh(24) @ 65125000000: uvm_test_top [PF_TEST_DONE] PASS random_program_test
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 65125000000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    5
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PF_TEST_DONE]     1
+[RNTST]     1
+[SB_SUM]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time          65125000000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 1302500 attempts, 200 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 1302500 attempts, 8252 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 1302500 attempts, 1058 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 1302500 attempts, 0 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 1302500 attempts, 0 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 1302500 attempts, 0 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 1302500 attempts, 817 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 1302500 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 1302500 attempts, 51 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 1302500 attempts, 6 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 1302500 attempts, 141 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 1302500 attempts, 11552 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 1302500 attempts, 0 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 1302500 attempts, 1302499 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 1302500 attempts, 0 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 1302500 attempts, 0 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 1302500 attempts, 0 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+
+ Coverage status: End of All Coverages ...
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 65125000000 ps
+CPU Time:      9.650 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 10:43:55 2026
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[VCS] Running TEST=random_host_test SEED=2001 COV=1 WAVES=0
+./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name random_host_test_2001  \
+  +ntb_random_seed=2001 \
+  +UVM_TESTNAME=random_host_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000 +NUM_FRAMES=50 \
+  -l logs/random_host_test_2001_vcs.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+
+ VCS Coverage Metrics Release X-2025.06_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+UVM_INFO @ 0: reporter [RNTST] Running test random_host_test...
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 1037451000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../env/pf_scoreboard.svh(141) @ 1037451000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 20749 cycles, mismatches=0
+UVM_INFO ../tests/pf_tests.svh(24) @ 1037451000: uvm_test_top [PF_TEST_DONE] PASS random_host_test
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 1037451000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    5
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PF_TEST_DONE]     1
+[RNTST]     1
+[SB_SUM]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time           1037451000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 20749 attempts, 5 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 20749 attempts, 648 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 20749 attempts, 17842 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 20749 attempts, 0 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 20749 attempts, 0 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 20749 attempts, 51 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 20749 attempts, 0 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 20749 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 20749 attempts, 0 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 20749 attempts, 0 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 20749 attempts, 17840 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 20749 attempts, 436 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 20749 attempts, 80 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 20749 attempts, 20748 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 20749 attempts, 0 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 20749 attempts, 50 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 20749 attempts, 0 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+
+ Coverage status: End of All Coverages ...
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 1037451000 ps
+CPU Time:      0.520 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 10:43:55 2026
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[VCS] Running TEST=random_host_test SEED=2002 COV=1 WAVES=0
+./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name random_host_test_2002  \
+  +ntb_random_seed=2002 \
+  +UVM_TESTNAME=random_host_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000 +NUM_FRAMES=50 \
+  -l logs/random_host_test_2002_vcs.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+
+ VCS Coverage Metrics Release X-2025.06_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+UVM_INFO @ 0: reporter [RNTST] Running test random_host_test...
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 1255101000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../env/pf_scoreboard.svh(141) @ 1255101000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 25102 cycles, mismatches=0
+UVM_INFO ../tests/pf_tests.svh(24) @ 1255101000: uvm_test_top [PF_TEST_DONE] PASS random_host_test
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 1255101000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    5
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PF_TEST_DONE]     1
+[RNTST]     1
+[SB_SUM]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time           1255101000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 25102 attempts, 5 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 25102 attempts, 648 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 25102 attempts, 22195 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 25102 attempts, 0 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 25102 attempts, 0 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 25102 attempts, 51 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 25102 attempts, 0 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 25102 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 25102 attempts, 0 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 25102 attempts, 0 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 25102 attempts, 22193 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 25102 attempts, 435 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 25102 attempts, 80 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 25102 attempts, 25101 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 25102 attempts, 0 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 25102 attempts, 50 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 25102 attempts, 0 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+
+ Coverage status: End of All Coverages ...
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 1255101000 ps
+CPU Time:      0.510 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 10:43:56 2026
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[VCS] Running TEST=random_host_test SEED=2003 COV=1 WAVES=0
+./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name random_host_test_2003  \
+  +ntb_random_seed=2003 \
+  +UVM_TESTNAME=random_host_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000 +NUM_FRAMES=50 \
+  -l logs/random_host_test_2003_vcs.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+
+ VCS Coverage Metrics Release X-2025.06_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+UVM_INFO @ 0: reporter [RNTST] Running test random_host_test...
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 1251401000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../env/pf_scoreboard.svh(141) @ 1251401000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 25028 cycles, mismatches=0
+UVM_INFO ../tests/pf_tests.svh(24) @ 1251401000: uvm_test_top [PF_TEST_DONE] PASS random_host_test
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 1251401000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    5
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PF_TEST_DONE]     1
+[RNTST]     1
+[SB_SUM]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time           1251401000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 25028 attempts, 5 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 25028 attempts, 648 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 25028 attempts, 22121 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 25028 attempts, 0 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 25028 attempts, 0 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 25028 attempts, 51 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 25028 attempts, 0 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 25028 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 25028 attempts, 0 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 25028 attempts, 0 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 25028 attempts, 22119 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 25028 attempts, 437 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 25028 attempts, 80 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 25028 attempts, 25027 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 25028 attempts, 0 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 25028 attempts, 50 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 25028 attempts, 0 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+
+ Coverage status: End of All Coverages ...
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 1251401000 ps
+CPU Time:      0.510 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 10:43:57 2026
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[VCS] Running TEST=random_host_test SEED=2004 COV=1 WAVES=0
+./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name random_host_test_2004  \
+  +ntb_random_seed=2004 \
+  +UVM_TESTNAME=random_host_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000 +NUM_FRAMES=50 \
+  -l logs/random_host_test_2004_vcs.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+
+ VCS Coverage Metrics Release X-2025.06_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+UVM_INFO @ 0: reporter [RNTST] Running test random_host_test...
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 1147201000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../env/pf_scoreboard.svh(141) @ 1147201000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 22944 cycles, mismatches=0
+UVM_INFO ../tests/pf_tests.svh(24) @ 1147201000: uvm_test_top [PF_TEST_DONE] PASS random_host_test
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 1147201000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    5
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PF_TEST_DONE]     1
+[RNTST]     1
+[SB_SUM]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time           1147201000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 22944 attempts, 5 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 22944 attempts, 648 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 22944 attempts, 20037 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 22944 attempts, 0 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 22944 attempts, 0 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 22944 attempts, 51 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 22944 attempts, 0 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 22944 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 22944 attempts, 0 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 22944 attempts, 0 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 22944 attempts, 20035 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 22944 attempts, 437 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 22944 attempts, 80 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 22944 attempts, 22943 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 22944 attempts, 0 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 22944 attempts, 50 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 22944 attempts, 0 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+
+ Coverage status: End of All Coverages ...
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 1147201000 ps
+CPU Time:      0.490 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 10:43:57 2026
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[VCS] Running TEST=proto_uart_test SEED=1 COV=1 WAVES=0
+./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name proto_uart_test_1  \
+  +ntb_random_seed=1 \
+  +UVM_TESTNAME=proto_uart_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -l logs/proto_uart_test_1_vcs.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+
+ VCS Coverage Metrics Release X-2025.06_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+UVM_INFO @ 0: reporter [RNTST] Running test proto_uart_test...
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 27241201000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../env/pf_scoreboard.svh(141) @ 27241201000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 544824 cycles, mismatches=0
+UVM_INFO ../tests/pf_tests.svh(24) @ 27241201000: uvm_test_top [PF_TEST_DONE] PASS proto_uart_test
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 27241201000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    5
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PF_TEST_DONE]     1
+[RNTST]     1
+[SB_SUM]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time          27241201000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 544824 attempts, 5 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 544824 attempts, 6203 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 544824 attempts, 253047 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 544824 attempts, 26595 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 544824 attempts, 0 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 544824 attempts, 0 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 544824 attempts, 680 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 544824 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 544824 attempts, 230 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 544824 attempts, 0 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 544824 attempts, 252103 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 544824 attempts, 262383 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 544824 attempts, 2880 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 544824 attempts, 544823 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 544824 attempts, 0 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 544824 attempts, 0 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 544824 attempts, 26575 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+
+ Coverage status: End of All Coverages ...
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 27241201000 ps
+CPU Time:      5.190 seconds;       Data structure size:   0.7Mb
+Thu Dec 24 10:44:02 2026
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[VCS] Running TEST=proto_spi_test SEED=1 COV=1 WAVES=0
+./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name proto_spi_test_1  \
+  +ntb_random_seed=1 \
+  +UVM_TESTNAME=proto_spi_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -l logs/proto_spi_test_1_vcs.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:44 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+
+ VCS Coverage Metrics Release X-2025.06_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+UVM_INFO @ 0: reporter [RNTST] Running test proto_spi_test...
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 10709151000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../env/pf_scoreboard.svh(141) @ 10709151000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 214183 cycles, mismatches=0
+UVM_INFO ../tests/pf_tests.svh(24) @ 10709151000: uvm_test_top [PF_TEST_DONE] PASS proto_spi_test
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 10709151000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    5
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PF_TEST_DONE]     1
+[RNTST]     1
+[SB_SUM]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time          10709151000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 214183 attempts, 5 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 214183 attempts, 1980 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 214183 attempts, 11292 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 214183 attempts, 15342 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 214183 attempts, 0 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 214183 attempts, 0 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 214183 attempts, 840 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 214183 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 214183 attempts, 300 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 214183 attempts, 0 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 214183 attempts, 10140 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 214183 attempts, 13106 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 214183 attempts, 2220 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 214183 attempts, 214182 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 214183 attempts, 0 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 214183 attempts, 0 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 214183 attempts, 15330 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+
+ Coverage status: End of All Coverages ...
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 10709151000 ps
+CPU Time:      1.840 seconds;       Data structure size:   0.7Mb
+Thu Dec 24 10:44:04 2026
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[VCS] Running TEST=proto_i2c_test SEED=1 COV=1 WAVES=0
+./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name proto_i2c_test_1  \
+  +ntb_random_seed=1 \
+  +UVM_TESTNAME=proto_i2c_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -l logs/proto_i2c_test_1_vcs.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:44 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+
+ VCS Coverage Metrics Release X-2025.06_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+UVM_INFO @ 0: reporter [RNTST] Running test proto_i2c_test...
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 22303201000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../env/pf_scoreboard.svh(141) @ 22303201000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 446064 cycles, mismatches=0
+UVM_INFO ../tests/pf_tests.svh(24) @ 22303201000: uvm_test_top [PF_TEST_DONE] PASS proto_i2c_test
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 22303201000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    5
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PF_TEST_DONE]     1
+[RNTST]     1
+[SB_SUM]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time          22303201000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 446064 attempts, 5 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 446064 attempts, 2361 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 446064 attempts, 28605 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 446064 attempts, 10014 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 446064 attempts, 38595 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 446064 attempts, 0 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 446064 attempts, 918 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 446064 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 446064 attempts, 254 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 446064 attempts, 0 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 446064 attempts, 27309 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 446064 attempts, 32283 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 446064 attempts, 1060 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 446064 attempts, 446063 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 446064 attempts, 0 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 446064 attempts, 0 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 446064 attempts, 10007 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+
+ Coverage status: End of All Coverages ...
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 22303201000 ps
+CPU Time:      3.610 seconds;       Data structure size:   0.7Mb
+Thu Dec 24 10:44:08 2026
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[VCS] Running TEST=reload_protocol_test SEED=1 COV=1 WAVES=0
+./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name reload_protocol_test_1  \
+  +ntb_random_seed=1 \
+  +UVM_TESTNAME=reload_protocol_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -l logs/reload_protocol_test_1_vcs.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:44 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+
+ VCS Coverage Metrics Release X-2025.06_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+UVM_INFO @ 0: reporter [RNTST] Running test reload_protocol_test...
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 60253551000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../env/pf_scoreboard.svh(141) @ 60253551000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 1205071 cycles, mismatches=0
+UVM_INFO ../tests/pf_tests.svh(24) @ 60253551000: uvm_test_top [PF_TEST_DONE] PASS reload_protocol_test
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 60253551000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    5
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PF_TEST_DONE]     1
+[RNTST]     1
+[SB_SUM]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time          60253551000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 1205071 attempts, 15 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 1205071 attempts, 10544 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 1205071 attempts, 292944 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 1205071 attempts, 51951 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 1205071 attempts, 38595 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 1205071 attempts, 0 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 1205071 attempts, 2438 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 1205071 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 1205071 attempts, 784 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 1205071 attempts, 0 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 1205071 attempts, 289552 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 1205071 attempts, 307772 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 1205071 attempts, 6140 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 1205071 attempts, 1205070 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 1205071 attempts, 0 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 1205071 attempts, 0 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 1205071 attempts, 51912 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+
+ Coverage status: End of All Coverages ...
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 60253551000 ps
+CPU Time:     10.080 seconds;       Data structure size:   0.7Mb
+Thu Dec 24 10:44:18 2026
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+=== Compiling (vcs) ===
+[PASS] smoke_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/smoke_test_1_vcs.log)
+[PASS] reg_access_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/reg_access_test_1_vcs.log)
+[PASS] host_malformed_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/host_malformed_test_1_vcs.log)
+[PASS] host_phase_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/host_phase_test_1_vcs.log)
+[PASS] load_invalidate_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/load_invalidate_test_1_vcs.log)
+[PASS] isa_directed_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/isa_directed_test_1_vcs.log)
+[PASS] illegal_encoding_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/illegal_encoding_test_1_vcs.log)
+[PASS] pc63_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/pc63_test_1_vcs.log)
+[PASS] fault_priority_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/fault_priority_test_1_vcs.log)
+[PASS] gpio_od_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/gpio_od_test_1_vcs.log)
+[PASS] reset_ena_storm_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/reset_ena_storm_test_1_vcs.log)
+[PASS] reset_ena_storm_test seed=2 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/reset_ena_storm_test_2_vcs.log)
+[PASS] reset_ena_storm_test seed=3 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/reset_ena_storm_test_3_vcs.log)
+[PASS] random_program_test seed=1001 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/random_program_test_1001_vcs.log)
+[PASS] random_program_test seed=1002 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/random_program_test_1002_vcs.log)
+[PASS] random_program_test seed=1003 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/random_program_test_1003_vcs.log)
+[PASS] random_program_test seed=1004 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/random_program_test_1004_vcs.log)
+[PASS] random_host_test seed=2001 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/random_host_test_2001_vcs.log)
+[PASS] random_host_test seed=2002 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/random_host_test_2002_vcs.log)
+[PASS] random_host_test seed=2003 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/random_host_test_2003_vcs.log)
+[PASS] random_host_test seed=2004 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/random_host_test_2004_vcs.log)
+[PASS] proto_uart_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/proto_uart_test_1_vcs.log)
+[PASS] proto_spi_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/proto_spi_test_1_vcs.log)
+[PASS] proto_i2c_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/proto_i2c_test_1_vcs.log)
+[PASS] reload_protocol_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/reload_protocol_test_1_vcs.log)
+
+=== Summary (vcs / regress): 25 PASS, 0 FAIL ===

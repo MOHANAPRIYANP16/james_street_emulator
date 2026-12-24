@@ -1,0 +1,82 @@
+# vsim -c -coverage -cvgperinstance -sva -sv_seed 2 -l logs/reset_ena_storm_test_2_questa.log "+UVM_TESTNAME=reset_ena_storm_test" "+UVM_VERBOSITY=UVM_LOW" "+PROG_DIR=../../programs" "+WATCHDOG_NS=100000000" -do " coverage save -onexit cov_questa/reset_ena_storm_test_2.ucdb; run -all; quit -f" work.tb_top_opt 
+# Start time: 10:45:58 on Dec 24,2026
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.host_spi_if(fast)
+# Loading work.gpio_if(fast)
+# Loading work.rst_if(fast)
+# Loading work.pf_probe_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pf_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.host_spi_if(fast__2)
+# Loading work.gpio_if(fast__2)
+# Loading work.rst_if(fast__2)
+# Loading work.pf_bind(fast)
+# Loading work.tt_um_mohanapriyan_protocolforge(fast)
+# Loading work.host_spi(fast)
+# Loading work.protocol_engine(fast)
+# Loading work.program_ram(fast)
+# Loading work.register_file(fast)
+# Loading work.gpio_bank(fast)
+# Loading work.pf_sva(fast)
+# Loading work.pf_probe_if(fast__2)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+#  coverage save -onexit cov_questa/reset_ena_storm_test_2.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test reset_ena_storm_test...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 448101000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../env/pf_scoreboard.svh(141) @ 448101000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 8962 cycles, mismatches=0
+# UVM_INFO ../tests/pf_tests.svh(24) @ 448101000: uvm_test_top [PF_TEST_DONE] PASS reset_ena_storm_test
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    4
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PF_TEST_DONE]     1
+# [RNTST]     1
+# [SB_SUM]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 448101 ns  Iteration: 65  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 10:45:59 on Dec 24,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

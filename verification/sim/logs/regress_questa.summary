@@ -1,0 +1,2499 @@
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+vlib work
+** Warning: (vlib-34) Library already exists at "work".
+Errors: 0, Warnings: 1
+vmap work work
+QuestaSim-64 vmap 2024.1_2 Lib Mapping Utility 2024.03 Mar 28 2024
+vmap work work 
+Modifying modelsim.ini
+vlog -sv -timescale 1ns/1ps -work work +cover=bcestf -f filelist.f -l logs/comp_questa.log
+QuestaSim-64 vlog 2024.1_2 Compiler 2024.03 Mar 28 2024
+Start time: 10:45:38 on Dec 24,2026
+vlog -sv -timescale 1ns/1ps -work work "+cover=bcestf" -f filelist.f -l logs/comp_questa.log 
+-- Compiling module program_ram
+-- Compiling module register_file
+-- Compiling module gpio_bank
+-- Compiling module protocol_engine
+-- Compiling module host_spi
+-- Compiling module tt_um_mohanapriyan_protocolforge
+-- Compiling interface host_spi_if
+-- Compiling interface gpio_if
+-- Compiling interface rst_if
+-- Compiling interface pf_probe_if
+-- Compiling package pf_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) ../env/pf_pkg.sv(7): Using implicit +incdir+/home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Compiling module pf_sva
+-- Compiling module pf_bind
+-- Compiling module tb_top
+-- Importing package pf_pkg
+
+Top level modules:
+	tb_top
+End time: 10:45:38 on Dec 24,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+vopt +acc work.tb_top -o tb_top_opt -l logs/vopt_questa.log
+QuestaSim-64 vopt 2024.1_2 Compiler 2024.03 Mar 28 2024
+** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+Start time: 10:45:38 on Dec 24,2026
+vopt "+acc" work.tb_top -o tb_top_opt -l logs/vopt_questa.log 
+
+Top level modules:
+	tb_top
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+
+Analyzing design...
+-- Loading module tb_top
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Importing package pf_pkg
+-- Loading package mtiUvm.questa_uvm_pkg
+-- Loading interface host_spi_if
+-- Loading interface gpio_if
+-- Loading interface rst_if
+-- Loading interface pf_probe_if
+-- Loading module pf_bind
+-- Loading module tt_um_mohanapriyan_protocolforge
+-- Loading module host_spi
+-- Loading module protocol_engine
+-- Loading module program_ram
+-- Loading module register_file
+-- Loading module gpio_bank
+-- Loading module pf_sva
+Incremental compilation check found 17 design-units (out of 20) may be reused.
+Optimizing 3 design-units (inlining 0/13 module instances):
+-- Optimizing package pf_pkg(fast)
+-- Optimizing module pf_sva(fast)
+-- Optimizing module tb_top(fast)
+Optimized design name is tb_top_opt
+End time: 10:45:40 on Dec 24,2026, Elapsed time: 0:00:02
+Errors: 0, Warnings: 1
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[QUESTA] Running TEST=smoke_test SEED=1 COV=1 WAVES=0
+vsim -c -coverage -cvgperinstance -sva  -sv_seed 1 \
+  -l logs/smoke_test_1_questa.log \
+  +UVM_TESTNAME=smoke_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -do " coverage save -onexit cov_questa/smoke_test_1.ucdb; run -all; quit -f" \
+  work.tb_top_opt
+Reading pref.tcl
+
+# 2024.1_2
+
+# vsim -c -coverage -cvgperinstance -sva -sv_seed 1 -l logs/smoke_test_1_questa.log "+UVM_TESTNAME=smoke_test" "+UVM_VERBOSITY=UVM_LOW" "+PROG_DIR=../../programs" "+WATCHDOG_NS=100000000" -do " coverage save -onexit cov_questa/smoke_test_1.ucdb; run -all; quit -f" work.tb_top_opt 
+# Start time: 10:45:40 on Dec 24,2026
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.host_spi_if(fast)
+# Loading work.gpio_if(fast)
+# Loading work.rst_if(fast)
+# Loading work.pf_probe_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pf_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.host_spi_if(fast__2)
+# Loading work.gpio_if(fast__2)
+# Loading work.rst_if(fast__2)
+# Loading work.pf_bind(fast)
+# Loading work.tt_um_mohanapriyan_protocolforge(fast)
+# Loading work.host_spi(fast)
+# Loading work.protocol_engine(fast)
+# Loading work.program_ram(fast)
+# Loading work.register_file(fast)
+# Loading work.gpio_bank(fast)
+# Loading work.pf_sva(fast)
+# Loading work.pf_probe_if(fast__2)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+#  coverage save -onexit cov_questa/smoke_test_1.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test smoke_test...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 250351000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../env/pf_scoreboard.svh(141) @ 250351000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 5007 cycles, mismatches=0
+# UVM_INFO ../tests/pf_tests.svh(24) @ 250351000: uvm_test_top [PF_TEST_DONE] PASS smoke_test
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    4
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PF_TEST_DONE]     1
+# [RNTST]     1
+# [SB_SUM]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 250351 ns  Iteration: 65  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 10:45:41 on Dec 24,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[QUESTA] Running TEST=reg_access_test SEED=1 COV=1 WAVES=0
+vsim -c -coverage -cvgperinstance -sva  -sv_seed 1 \
+  -l logs/reg_access_test_1_questa.log \
+  +UVM_TESTNAME=reg_access_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -do " coverage save -onexit cov_questa/reg_access_test_1.ucdb; run -all; quit -f" \
+  work.tb_top_opt
+Reading pref.tcl
+
+# 2024.1_2
+
+# vsim -c -coverage -cvgperinstance -sva -sv_seed 1 -l logs/reg_access_test_1_questa.log "+UVM_TESTNAME=reg_access_test" "+UVM_VERBOSITY=UVM_LOW" "+PROG_DIR=../../programs" "+WATCHDOG_NS=100000000" -do " coverage save -onexit cov_questa/reg_access_test_1.ucdb; run -all; quit -f" work.tb_top_opt 
+# Start time: 10:45:42 on Dec 24,2026
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.host_spi_if(fast)
+# Loading work.gpio_if(fast)
+# Loading work.rst_if(fast)
+# Loading work.pf_probe_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pf_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.host_spi_if(fast__2)
+# Loading work.gpio_if(fast__2)
+# Loading work.rst_if(fast__2)
+# Loading work.pf_bind(fast)
+# Loading work.tt_um_mohanapriyan_protocolforge(fast)
+# Loading work.host_spi(fast)
+# Loading work.protocol_engine(fast)
+# Loading work.program_ram(fast)
+# Loading work.register_file(fast)
+# Loading work.gpio_bank(fast)
+# Loading work.pf_sva(fast)
+# Loading work.pf_probe_if(fast__2)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+#  coverage save -onexit cov_questa/reg_access_test_1.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test reg_access_test...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 2328351000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../env/pf_scoreboard.svh(141) @ 2328351000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 46567 cycles, mismatches=0
+# UVM_INFO ../tests/pf_tests.svh(24) @ 2328351000: uvm_test_top [PF_TEST_DONE] PASS reg_access_test
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    4
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PF_TEST_DONE]     1
+# [RNTST]     1
+# [SB_SUM]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 2328351 ns  Iteration: 65  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 10:45:43 on Dec 24,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[QUESTA] Running TEST=host_malformed_test SEED=1 COV=1 WAVES=0
+vsim -c -coverage -cvgperinstance -sva  -sv_seed 1 \
+  -l logs/host_malformed_test_1_questa.log \
+  +UVM_TESTNAME=host_malformed_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -do " coverage save -onexit cov_questa/host_malformed_test_1.ucdb; run -all; quit -f" \
+  work.tb_top_opt
+Reading pref.tcl
+
+# 2024.1_2
+
+# vsim -c -coverage -cvgperinstance -sva -sv_seed 1 -l logs/host_malformed_test_1_questa.log "+UVM_TESTNAME=host_malformed_test" "+UVM_VERBOSITY=UVM_LOW" "+PROG_DIR=../../programs" "+WATCHDOG_NS=100000000" -do " coverage save -onexit cov_questa/host_malformed_test_1.ucdb; run -all; quit -f" work.tb_top_opt 
+# Start time: 10:45:43 on Dec 24,2026
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.host_spi_if(fast)
+# Loading work.gpio_if(fast)
+# Loading work.rst_if(fast)
+# Loading work.pf_probe_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pf_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.host_spi_if(fast__2)
+# Loading work.gpio_if(fast__2)
+# Loading work.rst_if(fast__2)
+# Loading work.pf_bind(fast)
+# Loading work.tt_um_mohanapriyan_protocolforge(fast)
+# Loading work.host_spi(fast)
+# Loading work.protocol_engine(fast)
+# Loading work.program_ram(fast)
+# Loading work.register_file(fast)
+# Loading work.gpio_bank(fast)
+# Loading work.pf_sva(fast)
+# Loading work.pf_probe_if(fast__2)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+#  coverage save -onexit cov_questa/host_malformed_test_1.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test host_malformed_test...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 1156151000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../env/pf_scoreboard.svh(141) @ 1156151000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 23123 cycles, mismatches=0
+# UVM_INFO ../tests/pf_tests.svh(24) @ 1156151000: uvm_test_top [PF_TEST_DONE] PASS host_malformed_test
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    4
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PF_TEST_DONE]     1
+# [RNTST]     1
+# [SB_SUM]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 1156151 ns  Iteration: 65  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 10:45:45 on Dec 24,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[QUESTA] Running TEST=host_phase_test SEED=1 COV=1 WAVES=0
+vsim -c -coverage -cvgperinstance -sva  -sv_seed 1 \
+  -l logs/host_phase_test_1_questa.log \
+  +UVM_TESTNAME=host_phase_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -do " coverage save -onexit cov_questa/host_phase_test_1.ucdb; run -all; quit -f" \
+  work.tb_top_opt
+Reading pref.tcl
+
+# 2024.1_2
+
+# vsim -c -coverage -cvgperinstance -sva -sv_seed 1 -l logs/host_phase_test_1_questa.log "+UVM_TESTNAME=host_phase_test" "+UVM_VERBOSITY=UVM_LOW" "+PROG_DIR=../../programs" "+WATCHDOG_NS=100000000" -do " coverage save -onexit cov_questa/host_phase_test_1.ucdb; run -all; quit -f" work.tb_top_opt 
+# Start time: 10:45:45 on Dec 24,2026
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.host_spi_if(fast)
+# Loading work.gpio_if(fast)
+# Loading work.rst_if(fast)
+# Loading work.pf_probe_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pf_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.host_spi_if(fast__2)
+# Loading work.gpio_if(fast__2)
+# Loading work.rst_if(fast__2)
+# Loading work.pf_bind(fast)
+# Loading work.tt_um_mohanapriyan_protocolforge(fast)
+# Loading work.host_spi(fast)
+# Loading work.protocol_engine(fast)
+# Loading work.program_ram(fast)
+# Loading work.register_file(fast)
+# Loading work.gpio_bank(fast)
+# Loading work.pf_sva(fast)
+# Loading work.pf_probe_if(fast__2)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+#  coverage save -onexit cov_questa/host_phase_test_1.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test host_phase_test...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 2284451000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../env/pf_scoreboard.svh(141) @ 2284451000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 45689 cycles, mismatches=0
+# UVM_INFO ../tests/pf_tests.svh(24) @ 2284451000: uvm_test_top [PF_TEST_DONE] PASS host_phase_test
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    4
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PF_TEST_DONE]     1
+# [RNTST]     1
+# [SB_SUM]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 2284451 ns  Iteration: 65  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 10:45:47 on Dec 24,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[QUESTA] Running TEST=load_invalidate_test SEED=1 COV=1 WAVES=0
+vsim -c -coverage -cvgperinstance -sva  -sv_seed 1 \
+  -l logs/load_invalidate_test_1_questa.log \
+  +UVM_TESTNAME=load_invalidate_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -do " coverage save -onexit cov_questa/load_invalidate_test_1.ucdb; run -all; quit -f" \
+  work.tb_top_opt
+Reading pref.tcl
+
+# 2024.1_2
+
+# vsim -c -coverage -cvgperinstance -sva -sv_seed 1 -l logs/load_invalidate_test_1_questa.log "+UVM_TESTNAME=load_invalidate_test" "+UVM_VERBOSITY=UVM_LOW" "+PROG_DIR=../../programs" "+WATCHDOG_NS=100000000" -do " coverage save -onexit cov_questa/load_invalidate_test_1.ucdb; run -all; quit -f" work.tb_top_opt 
+# Start time: 10:45:47 on Dec 24,2026
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.host_spi_if(fast)
+# Loading work.gpio_if(fast)
+# Loading work.rst_if(fast)
+# Loading work.pf_probe_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pf_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.host_spi_if(fast__2)
+# Loading work.gpio_if(fast__2)
+# Loading work.rst_if(fast__2)
+# Loading work.pf_bind(fast)
+# Loading work.tt_um_mohanapriyan_protocolforge(fast)
+# Loading work.host_spi(fast)
+# Loading work.protocol_engine(fast)
+# Loading work.program_ram(fast)
+# Loading work.register_file(fast)
+# Loading work.gpio_bank(fast)
+# Loading work.pf_sva(fast)
+# Loading work.pf_probe_if(fast__2)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+#  coverage save -onexit cov_questa/load_invalidate_test_1.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test load_invalidate_test...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 404101000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../env/pf_scoreboard.svh(141) @ 404101000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 8082 cycles, mismatches=0
+# UVM_INFO ../tests/pf_tests.svh(24) @ 404101000: uvm_test_top [PF_TEST_DONE] PASS load_invalidate_test
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    4
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PF_TEST_DONE]     1
+# [RNTST]     1
+# [SB_SUM]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 404101 ns  Iteration: 65  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 10:45:48 on Dec 24,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[QUESTA] Running TEST=isa_directed_test SEED=1 COV=1 WAVES=0
+vsim -c -coverage -cvgperinstance -sva  -sv_seed 1 \
+  -l logs/isa_directed_test_1_questa.log \
+  +UVM_TESTNAME=isa_directed_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -do " coverage save -onexit cov_questa/isa_directed_test_1.ucdb; run -all; quit -f" \
+  work.tb_top_opt
+Reading pref.tcl
+
+# 2024.1_2
+
+# vsim -c -coverage -cvgperinstance -sva -sv_seed 1 -l logs/isa_directed_test_1_questa.log "+UVM_TESTNAME=isa_directed_test" "+UVM_VERBOSITY=UVM_LOW" "+PROG_DIR=../../programs" "+WATCHDOG_NS=100000000" -do " coverage save -onexit cov_questa/isa_directed_test_1.ucdb; run -all; quit -f" work.tb_top_opt 
+# Start time: 10:45:49 on Dec 24,2026
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.host_spi_if(fast)
+# Loading work.gpio_if(fast)
+# Loading work.rst_if(fast)
+# Loading work.pf_probe_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pf_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.host_spi_if(fast__2)
+# Loading work.gpio_if(fast__2)
+# Loading work.rst_if(fast__2)
+# Loading work.pf_bind(fast)
+# Loading work.tt_um_mohanapriyan_protocolforge(fast)
+# Loading work.host_spi(fast)
+# Loading work.protocol_engine(fast)
+# Loading work.program_ram(fast)
+# Loading work.register_file(fast)
+# Loading work.gpio_bank(fast)
+# Loading work.pf_sva(fast)
+# Loading work.pf_probe_if(fast__2)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+#  coverage save -onexit cov_questa/isa_directed_test_1.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test isa_directed_test...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 1576151000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../env/pf_scoreboard.svh(141) @ 1576151000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 31523 cycles, mismatches=0
+# UVM_INFO ../tests/pf_tests.svh(24) @ 1576151000: uvm_test_top [PF_TEST_DONE] PASS isa_directed_test
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    4
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PF_TEST_DONE]     1
+# [RNTST]     1
+# [SB_SUM]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 1576151 ns  Iteration: 65  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 10:45:50 on Dec 24,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[QUESTA] Running TEST=illegal_encoding_test SEED=1 COV=1 WAVES=0
+vsim -c -coverage -cvgperinstance -sva  -sv_seed 1 \
+  -l logs/illegal_encoding_test_1_questa.log \
+  +UVM_TESTNAME=illegal_encoding_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -do " coverage save -onexit cov_questa/illegal_encoding_test_1.ucdb; run -all; quit -f" \
+  work.tb_top_opt
+Reading pref.tcl
+
+# 2024.1_2
+
+# vsim -c -coverage -cvgperinstance -sva -sv_seed 1 -l logs/illegal_encoding_test_1_questa.log "+UVM_TESTNAME=illegal_encoding_test" "+UVM_VERBOSITY=UVM_LOW" "+PROG_DIR=../../programs" "+WATCHDOG_NS=100000000" -do " coverage save -onexit cov_questa/illegal_encoding_test_1.ucdb; run -all; quit -f" work.tb_top_opt 
+# Start time: 10:45:50 on Dec 24,2026
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.host_spi_if(fast)
+# Loading work.gpio_if(fast)
+# Loading work.rst_if(fast)
+# Loading work.pf_probe_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pf_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.host_spi_if(fast__2)
+# Loading work.gpio_if(fast__2)
+# Loading work.rst_if(fast__2)
+# Loading work.pf_bind(fast)
+# Loading work.tt_um_mohanapriyan_protocolforge(fast)
+# Loading work.host_spi(fast)
+# Loading work.protocol_engine(fast)
+# Loading work.program_ram(fast)
+# Loading work.register_file(fast)
+# Loading work.gpio_bank(fast)
+# Loading work.pf_sva(fast)
+# Loading work.pf_probe_if(fast__2)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+#  coverage save -onexit cov_questa/illegal_encoding_test_1.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test illegal_encoding_test...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 3255351000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../env/pf_scoreboard.svh(141) @ 3255351000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 65107 cycles, mismatches=0
+# UVM_INFO ../tests/pf_tests.svh(24) @ 3255351000: uvm_test_top [PF_TEST_DONE] PASS illegal_encoding_test
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    4
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PF_TEST_DONE]     1
+# [RNTST]     1
+# [SB_SUM]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 3255351 ns  Iteration: 65  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 10:45:52 on Dec 24,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[QUESTA] Running TEST=pc63_test SEED=1 COV=1 WAVES=0
+vsim -c -coverage -cvgperinstance -sva  -sv_seed 1 \
+  -l logs/pc63_test_1_questa.log \
+  +UVM_TESTNAME=pc63_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -do " coverage save -onexit cov_questa/pc63_test_1.ucdb; run -all; quit -f" \
+  work.tb_top_opt
+Reading pref.tcl
+
+# 2024.1_2
+
+# vsim -c -coverage -cvgperinstance -sva -sv_seed 1 -l logs/pc63_test_1_questa.log "+UVM_TESTNAME=pc63_test" "+UVM_VERBOSITY=UVM_LOW" "+PROG_DIR=../../programs" "+WATCHDOG_NS=100000000" -do " coverage save -onexit cov_questa/pc63_test_1.ucdb; run -all; quit -f" work.tb_top_opt 
+# Start time: 10:45:52 on Dec 24,2026
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.host_spi_if(fast)
+# Loading work.gpio_if(fast)
+# Loading work.rst_if(fast)
+# Loading work.pf_probe_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pf_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.host_spi_if(fast__2)
+# Loading work.gpio_if(fast__2)
+# Loading work.rst_if(fast__2)
+# Loading work.pf_bind(fast)
+# Loading work.tt_um_mohanapriyan_protocolforge(fast)
+# Loading work.host_spi(fast)
+# Loading work.protocol_engine(fast)
+# Loading work.program_ram(fast)
+# Loading work.register_file(fast)
+# Loading work.gpio_bank(fast)
+# Loading work.pf_sva(fast)
+# Loading work.pf_probe_if(fast__2)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+#  coverage save -onexit cov_questa/pc63_test_1.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test pc63_test...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 694601000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../env/pf_scoreboard.svh(141) @ 694601000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 13892 cycles, mismatches=0
+# UVM_INFO ../tests/pf_tests.svh(24) @ 694601000: uvm_test_top [PF_TEST_DONE] PASS pc63_test
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    4
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PF_TEST_DONE]     1
+# [RNTST]     1
+# [SB_SUM]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 694601 ns  Iteration: 65  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 10:45:53 on Dec 24,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[QUESTA] Running TEST=fault_priority_test SEED=1 COV=1 WAVES=0
+vsim -c -coverage -cvgperinstance -sva  -sv_seed 1 \
+  -l logs/fault_priority_test_1_questa.log \
+  +UVM_TESTNAME=fault_priority_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -do " coverage save -onexit cov_questa/fault_priority_test_1.ucdb; run -all; quit -f" \
+  work.tb_top_opt
+Reading pref.tcl
+
+# 2024.1_2
+
+# vsim -c -coverage -cvgperinstance -sva -sv_seed 1 -l logs/fault_priority_test_1_questa.log "+UVM_TESTNAME=fault_priority_test" "+UVM_VERBOSITY=UVM_LOW" "+PROG_DIR=../../programs" "+WATCHDOG_NS=100000000" -do " coverage save -onexit cov_questa/fault_priority_test_1.ucdb; run -all; quit -f" work.tb_top_opt 
+# Start time: 10:45:54 on Dec 24,2026
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.host_spi_if(fast)
+# Loading work.gpio_if(fast)
+# Loading work.rst_if(fast)
+# Loading work.pf_probe_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pf_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.host_spi_if(fast__2)
+# Loading work.gpio_if(fast__2)
+# Loading work.rst_if(fast__2)
+# Loading work.pf_bind(fast)
+# Loading work.tt_um_mohanapriyan_protocolforge(fast)
+# Loading work.host_spi(fast)
+# Loading work.protocol_engine(fast)
+# Loading work.program_ram(fast)
+# Loading work.register_file(fast)
+# Loading work.gpio_bank(fast)
+# Loading work.pf_sva(fast)
+# Loading work.pf_probe_if(fast__2)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+#  coverage save -onexit cov_questa/fault_priority_test_1.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test fault_priority_test...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 622351000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../env/pf_scoreboard.svh(141) @ 622351000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 12447 cycles, mismatches=0
+# UVM_INFO ../tests/pf_tests.svh(24) @ 622351000: uvm_test_top [PF_TEST_DONE] PASS fault_priority_test
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    4
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PF_TEST_DONE]     1
+# [RNTST]     1
+# [SB_SUM]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 622351 ns  Iteration: 65  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 10:45:55 on Dec 24,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[QUESTA] Running TEST=gpio_od_test SEED=1 COV=1 WAVES=0
+vsim -c -coverage -cvgperinstance -sva  -sv_seed 1 \
+  -l logs/gpio_od_test_1_questa.log \
+  +UVM_TESTNAME=gpio_od_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -do " coverage save -onexit cov_questa/gpio_od_test_1.ucdb; run -all; quit -f" \
+  work.tb_top_opt
+Reading pref.tcl
+
+# 2024.1_2
+
+# vsim -c -coverage -cvgperinstance -sva -sv_seed 1 -l logs/gpio_od_test_1_questa.log "+UVM_TESTNAME=gpio_od_test" "+UVM_VERBOSITY=UVM_LOW" "+PROG_DIR=../../programs" "+WATCHDOG_NS=100000000" -do " coverage save -onexit cov_questa/gpio_od_test_1.ucdb; run -all; quit -f" work.tb_top_opt 
+# Start time: 10:45:55 on Dec 24,2026
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.host_spi_if(fast)
+# Loading work.gpio_if(fast)
+# Loading work.rst_if(fast)
+# Loading work.pf_probe_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pf_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.host_spi_if(fast__2)
+# Loading work.gpio_if(fast__2)
+# Loading work.rst_if(fast__2)
+# Loading work.pf_bind(fast)
+# Loading work.tt_um_mohanapriyan_protocolforge(fast)
+# Loading work.host_spi(fast)
+# Loading work.protocol_engine(fast)
+# Loading work.program_ram(fast)
+# Loading work.register_file(fast)
+# Loading work.gpio_bank(fast)
+# Loading work.pf_sva(fast)
+# Loading work.pf_probe_if(fast__2)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+#  coverage save -onexit cov_questa/gpio_od_test_1.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test gpio_od_test...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 556451000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../env/pf_scoreboard.svh(141) @ 556451000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 11129 cycles, mismatches=0
+# UVM_INFO ../tests/pf_tests.svh(24) @ 556451000: uvm_test_top [PF_TEST_DONE] PASS gpio_od_test
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    4
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PF_TEST_DONE]     1
+# [RNTST]     1
+# [SB_SUM]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 556451 ns  Iteration: 65  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 10:45:56 on Dec 24,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[QUESTA] Running TEST=reset_ena_storm_test SEED=1 COV=1 WAVES=0
+vsim -c -coverage -cvgperinstance -sva  -sv_seed 1 \
+  -l logs/reset_ena_storm_test_1_questa.log \
+  +UVM_TESTNAME=reset_ena_storm_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -do " coverage save -onexit cov_questa/reset_ena_storm_test_1.ucdb; run -all; quit -f" \
+  work.tb_top_opt
+Reading pref.tcl
+
+# 2024.1_2
+
+# vsim -c -coverage -cvgperinstance -sva -sv_seed 1 -l logs/reset_ena_storm_test_1_questa.log "+UVM_TESTNAME=reset_ena_storm_test" "+UVM_VERBOSITY=UVM_LOW" "+PROG_DIR=../../programs" "+WATCHDOG_NS=100000000" -do " coverage save -onexit cov_questa/reset_ena_storm_test_1.ucdb; run -all; quit -f" work.tb_top_opt 
+# Start time: 10:45:57 on Dec 24,2026
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.host_spi_if(fast)
+# Loading work.gpio_if(fast)
+# Loading work.rst_if(fast)
+# Loading work.pf_probe_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pf_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.host_spi_if(fast__2)
+# Loading work.gpio_if(fast__2)
+# Loading work.rst_if(fast__2)
+# Loading work.pf_bind(fast)
+# Loading work.tt_um_mohanapriyan_protocolforge(fast)
+# Loading work.host_spi(fast)
+# Loading work.protocol_engine(fast)
+# Loading work.program_ram(fast)
+# Loading work.register_file(fast)
+# Loading work.gpio_bank(fast)
+# Loading work.pf_sva(fast)
+# Loading work.pf_probe_if(fast__2)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+#  coverage save -onexit cov_questa/reset_ena_storm_test_1.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test reset_ena_storm_test...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 448101000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../env/pf_scoreboard.svh(141) @ 448101000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 8962 cycles, mismatches=0
+# UVM_INFO ../tests/pf_tests.svh(24) @ 448101000: uvm_test_top [PF_TEST_DONE] PASS reset_ena_storm_test
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    4
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PF_TEST_DONE]     1
+# [RNTST]     1
+# [SB_SUM]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 448101 ns  Iteration: 65  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 10:45:58 on Dec 24,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[QUESTA] Running TEST=reset_ena_storm_test SEED=2 COV=1 WAVES=0
+vsim -c -coverage -cvgperinstance -sva  -sv_seed 2 \
+  -l logs/reset_ena_storm_test_2_questa.log \
+  +UVM_TESTNAME=reset_ena_storm_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -do " coverage save -onexit cov_questa/reset_ena_storm_test_2.ucdb; run -all; quit -f" \
+  work.tb_top_opt
+Reading pref.tcl
+
+# 2024.1_2
+
+# vsim -c -coverage -cvgperinstance -sva -sv_seed 2 -l logs/reset_ena_storm_test_2_questa.log "+UVM_TESTNAME=reset_ena_storm_test" "+UVM_VERBOSITY=UVM_LOW" "+PROG_DIR=../../programs" "+WATCHDOG_NS=100000000" -do " coverage save -onexit cov_questa/reset_ena_storm_test_2.ucdb; run -all; quit -f" work.tb_top_opt 
+# Start time: 10:45:58 on Dec 24,2026
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.host_spi_if(fast)
+# Loading work.gpio_if(fast)
+# Loading work.rst_if(fast)
+# Loading work.pf_probe_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pf_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.host_spi_if(fast__2)
+# Loading work.gpio_if(fast__2)
+# Loading work.rst_if(fast__2)
+# Loading work.pf_bind(fast)
+# Loading work.tt_um_mohanapriyan_protocolforge(fast)
+# Loading work.host_spi(fast)
+# Loading work.protocol_engine(fast)
+# Loading work.program_ram(fast)
+# Loading work.register_file(fast)
+# Loading work.gpio_bank(fast)
+# Loading work.pf_sva(fast)
+# Loading work.pf_probe_if(fast__2)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+#  coverage save -onexit cov_questa/reset_ena_storm_test_2.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test reset_ena_storm_test...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 448101000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../env/pf_scoreboard.svh(141) @ 448101000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 8962 cycles, mismatches=0
+# UVM_INFO ../tests/pf_tests.svh(24) @ 448101000: uvm_test_top [PF_TEST_DONE] PASS reset_ena_storm_test
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    4
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PF_TEST_DONE]     1
+# [RNTST]     1
+# [SB_SUM]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 448101 ns  Iteration: 65  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 10:45:59 on Dec 24,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[QUESTA] Running TEST=reset_ena_storm_test SEED=3 COV=1 WAVES=0
+vsim -c -coverage -cvgperinstance -sva  -sv_seed 3 \
+  -l logs/reset_ena_storm_test_3_questa.log \
+  +UVM_TESTNAME=reset_ena_storm_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -do " coverage save -onexit cov_questa/reset_ena_storm_test_3.ucdb; run -all; quit -f" \
+  work.tb_top_opt
+Reading pref.tcl
+
+# 2024.1_2
+
+# vsim -c -coverage -cvgperinstance -sva -sv_seed 3 -l logs/reset_ena_storm_test_3_questa.log "+UVM_TESTNAME=reset_ena_storm_test" "+UVM_VERBOSITY=UVM_LOW" "+PROG_DIR=../../programs" "+WATCHDOG_NS=100000000" -do " coverage save -onexit cov_questa/reset_ena_storm_test_3.ucdb; run -all; quit -f" work.tb_top_opt 
+# Start time: 10:45:59 on Dec 24,2026
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.host_spi_if(fast)
+# Loading work.gpio_if(fast)
+# Loading work.rst_if(fast)
+# Loading work.pf_probe_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pf_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.host_spi_if(fast__2)
+# Loading work.gpio_if(fast__2)
+# Loading work.rst_if(fast__2)
+# Loading work.pf_bind(fast)
+# Loading work.tt_um_mohanapriyan_protocolforge(fast)
+# Loading work.host_spi(fast)
+# Loading work.protocol_engine(fast)
+# Loading work.program_ram(fast)
+# Loading work.register_file(fast)
+# Loading work.gpio_bank(fast)
+# Loading work.pf_sva(fast)
+# Loading work.pf_probe_if(fast__2)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+#  coverage save -onexit cov_questa/reset_ena_storm_test_3.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test reset_ena_storm_test...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 448101000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../env/pf_scoreboard.svh(141) @ 448101000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 8962 cycles, mismatches=0
+# UVM_INFO ../tests/pf_tests.svh(24) @ 448101000: uvm_test_top [PF_TEST_DONE] PASS reset_ena_storm_test
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    4
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PF_TEST_DONE]     1
+# [RNTST]     1
+# [SB_SUM]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 448101 ns  Iteration: 65  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 10:46:00 on Dec 24,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[QUESTA] Running TEST=random_program_test SEED=1001 COV=1 WAVES=0
+vsim -c -coverage -cvgperinstance -sva  -sv_seed 1001 \
+  -l logs/random_program_test_1001_questa.log \
+  +UVM_TESTNAME=random_program_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000 +NUM_TRIALS=50 \
+  -do " coverage save -onexit cov_questa/random_program_test_1001.ucdb; run -all; quit -f" \
+  work.tb_top_opt
+Reading pref.tcl
+
+# 2024.1_2
+
+# vsim -c -coverage -cvgperinstance -sva -sv_seed 1001 -l logs/random_program_test_1001_questa.log "+UVM_TESTNAME=random_program_test" "+UVM_VERBOSITY=UVM_LOW" "+PROG_DIR=../../programs" "+WATCHDOG_NS=100000000" "+NUM_TRIALS=50" -do " coverage save -onexit cov_questa/random_program_test_1001.ucdb; run -all; quit -f" work.tb_top_opt 
+# Start time: 10:46:01 on Dec 24,2026
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.host_spi_if(fast)
+# Loading work.gpio_if(fast)
+# Loading work.rst_if(fast)
+# Loading work.pf_probe_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pf_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.host_spi_if(fast__2)
+# Loading work.gpio_if(fast__2)
+# Loading work.rst_if(fast__2)
+# Loading work.pf_bind(fast)
+# Loading work.tt_um_mohanapriyan_protocolforge(fast)
+# Loading work.host_spi(fast)
+# Loading work.protocol_engine(fast)
+# Loading work.program_ram(fast)
+# Loading work.register_file(fast)
+# Loading work.gpio_bank(fast)
+# Loading work.pf_sva(fast)
+# Loading work.pf_probe_if(fast__2)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+#  coverage save -onexit cov_questa/random_program_test_1001.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test random_program_test...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 60591450000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../env/pf_scoreboard.svh(141) @ 60591450000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 1211829 cycles, mismatches=0
+# UVM_INFO ../tests/pf_tests.svh(24) @ 60591450000: uvm_test_top [PF_TEST_DONE] PASS random_program_test
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    4
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PF_TEST_DONE]     1
+# [RNTST]     1
+# [SB_SUM]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 60591450 ns  Iteration: 60  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 10:46:12 on Dec 24,2026, Elapsed time: 0:00:11
+# Errors: 0, Warnings: 0
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[QUESTA] Running TEST=random_program_test SEED=1002 COV=1 WAVES=0
+vsim -c -coverage -cvgperinstance -sva  -sv_seed 1002 \
+  -l logs/random_program_test_1002_questa.log \
+  +UVM_TESTNAME=random_program_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000 +NUM_TRIALS=50 \
+  -do " coverage save -onexit cov_questa/random_program_test_1002.ucdb; run -all; quit -f" \
+  work.tb_top_opt
+Reading pref.tcl
+
+# 2024.1_2
+
+# vsim -c -coverage -cvgperinstance -sva -sv_seed 1002 -l logs/random_program_test_1002_questa.log "+UVM_TESTNAME=random_program_test" "+UVM_VERBOSITY=UVM_LOW" "+PROG_DIR=../../programs" "+WATCHDOG_NS=100000000" "+NUM_TRIALS=50" -do " coverage save -onexit cov_questa/random_program_test_1002.ucdb; run -all; quit -f" work.tb_top_opt 
+# Start time: 10:46:12 on Dec 24,2026
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.host_spi_if(fast)
+# Loading work.gpio_if(fast)
+# Loading work.rst_if(fast)
+# Loading work.pf_probe_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pf_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.host_spi_if(fast__2)
+# Loading work.gpio_if(fast__2)
+# Loading work.rst_if(fast__2)
+# Loading work.pf_bind(fast)
+# Loading work.tt_um_mohanapriyan_protocolforge(fast)
+# Loading work.host_spi(fast)
+# Loading work.protocol_engine(fast)
+# Loading work.program_ram(fast)
+# Loading work.register_file(fast)
+# Loading work.gpio_bank(fast)
+# Loading work.pf_sva(fast)
+# Loading work.pf_probe_if(fast__2)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+#  coverage save -onexit cov_questa/random_program_test_1002.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test random_program_test...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 62085800000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../env/pf_scoreboard.svh(141) @ 62085800000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 1241716 cycles, mismatches=0
+# UVM_INFO ../tests/pf_tests.svh(24) @ 62085800000: uvm_test_top [PF_TEST_DONE] PASS random_program_test
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    4
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PF_TEST_DONE]     1
+# [RNTST]     1
+# [SB_SUM]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 62085800 ns  Iteration: 60  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 10:46:23 on Dec 24,2026, Elapsed time: 0:00:11
+# Errors: 0, Warnings: 0
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[QUESTA] Running TEST=random_program_test SEED=1003 COV=1 WAVES=0
+vsim -c -coverage -cvgperinstance -sva  -sv_seed 1003 \
+  -l logs/random_program_test_1003_questa.log \
+  +UVM_TESTNAME=random_program_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000 +NUM_TRIALS=50 \
+  -do " coverage save -onexit cov_questa/random_program_test_1003.ucdb; run -all; quit -f" \
+  work.tb_top_opt
+Reading pref.tcl
+
+# 2024.1_2
+
+# vsim -c -coverage -cvgperinstance -sva -sv_seed 1003 -l logs/random_program_test_1003_questa.log "+UVM_TESTNAME=random_program_test" "+UVM_VERBOSITY=UVM_LOW" "+PROG_DIR=../../programs" "+WATCHDOG_NS=100000000" "+NUM_TRIALS=50" -do " coverage save -onexit cov_questa/random_program_test_1003.ucdb; run -all; quit -f" work.tb_top_opt 
+# Start time: 10:46:24 on Dec 24,2026
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.host_spi_if(fast)
+# Loading work.gpio_if(fast)
+# Loading work.rst_if(fast)
+# Loading work.pf_probe_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pf_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.host_spi_if(fast__2)
+# Loading work.gpio_if(fast__2)
+# Loading work.rst_if(fast__2)
+# Loading work.pf_bind(fast)
+# Loading work.tt_um_mohanapriyan_protocolforge(fast)
+# Loading work.host_spi(fast)
+# Loading work.protocol_engine(fast)
+# Loading work.program_ram(fast)
+# Loading work.register_file(fast)
+# Loading work.gpio_bank(fast)
+# Loading work.pf_sva(fast)
+# Loading work.pf_probe_if(fast__2)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+#  coverage save -onexit cov_questa/random_program_test_1003.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test random_program_test...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 65167500000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../env/pf_scoreboard.svh(141) @ 65167500000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 1303350 cycles, mismatches=0
+# UVM_INFO ../tests/pf_tests.svh(24) @ 65167500000: uvm_test_top [PF_TEST_DONE] PASS random_program_test
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    4
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PF_TEST_DONE]     1
+# [RNTST]     1
+# [SB_SUM]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 65167500 ns  Iteration: 60  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 10:46:35 on Dec 24,2026, Elapsed time: 0:00:11
+# Errors: 0, Warnings: 0
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[QUESTA] Running TEST=random_program_test SEED=1004 COV=1 WAVES=0
+vsim -c -coverage -cvgperinstance -sva  -sv_seed 1004 \
+  -l logs/random_program_test_1004_questa.log \
+  +UVM_TESTNAME=random_program_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000 +NUM_TRIALS=50 \
+  -do " coverage save -onexit cov_questa/random_program_test_1004.ucdb; run -all; quit -f" \
+  work.tb_top_opt
+Reading pref.tcl
+
+# 2024.1_2
+
+# vsim -c -coverage -cvgperinstance -sva -sv_seed 1004 -l logs/random_program_test_1004_questa.log "+UVM_TESTNAME=random_program_test" "+UVM_VERBOSITY=UVM_LOW" "+PROG_DIR=../../programs" "+WATCHDOG_NS=100000000" "+NUM_TRIALS=50" -do " coverage save -onexit cov_questa/random_program_test_1004.ucdb; run -all; quit -f" work.tb_top_opt 
+# Start time: 10:46:36 on Dec 24,2026
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.host_spi_if(fast)
+# Loading work.gpio_if(fast)
+# Loading work.rst_if(fast)
+# Loading work.pf_probe_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pf_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.host_spi_if(fast__2)
+# Loading work.gpio_if(fast__2)
+# Loading work.rst_if(fast__2)
+# Loading work.pf_bind(fast)
+# Loading work.tt_um_mohanapriyan_protocolforge(fast)
+# Loading work.host_spi(fast)
+# Loading work.protocol_engine(fast)
+# Loading work.program_ram(fast)
+# Loading work.register_file(fast)
+# Loading work.gpio_bank(fast)
+# Loading work.pf_sva(fast)
+# Loading work.pf_probe_if(fast__2)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+#  coverage save -onexit cov_questa/random_program_test_1004.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test random_program_test...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 63866800000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../env/pf_scoreboard.svh(141) @ 63866800000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 1277336 cycles, mismatches=0
+# UVM_INFO ../tests/pf_tests.svh(24) @ 63866800000: uvm_test_top [PF_TEST_DONE] PASS random_program_test
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    4
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PF_TEST_DONE]     1
+# [RNTST]     1
+# [SB_SUM]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 63866800 ns  Iteration: 60  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 10:46:47 on Dec 24,2026, Elapsed time: 0:00:11
+# Errors: 0, Warnings: 0
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[QUESTA] Running TEST=random_host_test SEED=2001 COV=1 WAVES=0
+vsim -c -coverage -cvgperinstance -sva  -sv_seed 2001 \
+  -l logs/random_host_test_2001_questa.log \
+  +UVM_TESTNAME=random_host_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000 +NUM_FRAMES=50 \
+  -do " coverage save -onexit cov_questa/random_host_test_2001.ucdb; run -all; quit -f" \
+  work.tb_top_opt
+Reading pref.tcl
+
+# 2024.1_2
+
+# vsim -c -coverage -cvgperinstance -sva -sv_seed 2001 -l logs/random_host_test_2001_questa.log "+UVM_TESTNAME=random_host_test" "+UVM_VERBOSITY=UVM_LOW" "+PROG_DIR=../../programs" "+WATCHDOG_NS=100000000" "+NUM_FRAMES=50" -do " coverage save -onexit cov_questa/random_host_test_2001.ucdb; run -all; quit -f" work.tb_top_opt 
+# Start time: 10:46:48 on Dec 24,2026
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.host_spi_if(fast)
+# Loading work.gpio_if(fast)
+# Loading work.rst_if(fast)
+# Loading work.pf_probe_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pf_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.host_spi_if(fast__2)
+# Loading work.gpio_if(fast__2)
+# Loading work.rst_if(fast__2)
+# Loading work.pf_bind(fast)
+# Loading work.tt_um_mohanapriyan_protocolforge(fast)
+# Loading work.host_spi(fast)
+# Loading work.protocol_engine(fast)
+# Loading work.program_ram(fast)
+# Loading work.register_file(fast)
+# Loading work.gpio_bank(fast)
+# Loading work.pf_sva(fast)
+# Loading work.pf_probe_if(fast__2)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+#  coverage save -onexit cov_questa/random_host_test_2001.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test random_host_test...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 1032201000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../env/pf_scoreboard.svh(141) @ 1032201000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 20644 cycles, mismatches=0
+# UVM_INFO ../tests/pf_tests.svh(24) @ 1032201000: uvm_test_top [PF_TEST_DONE] PASS random_host_test
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    4
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PF_TEST_DONE]     1
+# [RNTST]     1
+# [SB_SUM]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 1032201 ns  Iteration: 65  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 10:46:49 on Dec 24,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[QUESTA] Running TEST=random_host_test SEED=2002 COV=1 WAVES=0
+vsim -c -coverage -cvgperinstance -sva  -sv_seed 2002 \
+  -l logs/random_host_test_2002_questa.log \
+  +UVM_TESTNAME=random_host_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000 +NUM_FRAMES=50 \
+  -do " coverage save -onexit cov_questa/random_host_test_2002.ucdb; run -all; quit -f" \
+  work.tb_top_opt
+Reading pref.tcl
+
+# 2024.1_2
+
+# vsim -c -coverage -cvgperinstance -sva -sv_seed 2002 -l logs/random_host_test_2002_questa.log "+UVM_TESTNAME=random_host_test" "+UVM_VERBOSITY=UVM_LOW" "+PROG_DIR=../../programs" "+WATCHDOG_NS=100000000" "+NUM_FRAMES=50" -do " coverage save -onexit cov_questa/random_host_test_2002.ucdb; run -all; quit -f" work.tb_top_opt 
+# Start time: 10:46:49 on Dec 24,2026
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.host_spi_if(fast)
+# Loading work.gpio_if(fast)
+# Loading work.rst_if(fast)
+# Loading work.pf_probe_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pf_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.host_spi_if(fast__2)
+# Loading work.gpio_if(fast__2)
+# Loading work.rst_if(fast__2)
+# Loading work.pf_bind(fast)
+# Loading work.tt_um_mohanapriyan_protocolforge(fast)
+# Loading work.host_spi(fast)
+# Loading work.protocol_engine(fast)
+# Loading work.program_ram(fast)
+# Loading work.register_file(fast)
+# Loading work.gpio_bank(fast)
+# Loading work.pf_sva(fast)
+# Loading work.pf_probe_if(fast__2)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+#  coverage save -onexit cov_questa/random_host_test_2002.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test random_host_test...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 1173001000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../env/pf_scoreboard.svh(141) @ 1173001000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 23460 cycles, mismatches=0
+# UVM_INFO ../tests/pf_tests.svh(24) @ 1173001000: uvm_test_top [PF_TEST_DONE] PASS random_host_test
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    4
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PF_TEST_DONE]     1
+# [RNTST]     1
+# [SB_SUM]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 1173001 ns  Iteration: 65  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 10:46:51 on Dec 24,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[QUESTA] Running TEST=random_host_test SEED=2003 COV=1 WAVES=0
+vsim -c -coverage -cvgperinstance -sva  -sv_seed 2003 \
+  -l logs/random_host_test_2003_questa.log \
+  +UVM_TESTNAME=random_host_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000 +NUM_FRAMES=50 \
+  -do " coverage save -onexit cov_questa/random_host_test_2003.ucdb; run -all; quit -f" \
+  work.tb_top_opt
+Reading pref.tcl
+
+# 2024.1_2
+
+# vsim -c -coverage -cvgperinstance -sva -sv_seed 2003 -l logs/random_host_test_2003_questa.log "+UVM_TESTNAME=random_host_test" "+UVM_VERBOSITY=UVM_LOW" "+PROG_DIR=../../programs" "+WATCHDOG_NS=100000000" "+NUM_FRAMES=50" -do " coverage save -onexit cov_questa/random_host_test_2003.ucdb; run -all; quit -f" work.tb_top_opt 
+# Start time: 10:46:51 on Dec 24,2026
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.host_spi_if(fast)
+# Loading work.gpio_if(fast)
+# Loading work.rst_if(fast)
+# Loading work.pf_probe_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pf_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.host_spi_if(fast__2)
+# Loading work.gpio_if(fast__2)
+# Loading work.rst_if(fast__2)
+# Loading work.pf_bind(fast)
+# Loading work.tt_um_mohanapriyan_protocolforge(fast)
+# Loading work.host_spi(fast)
+# Loading work.protocol_engine(fast)
+# Loading work.program_ram(fast)
+# Loading work.register_file(fast)
+# Loading work.gpio_bank(fast)
+# Loading work.pf_sva(fast)
+# Loading work.pf_probe_if(fast__2)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+#  coverage save -onexit cov_questa/random_host_test_2003.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test random_host_test...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 1198201000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../env/pf_scoreboard.svh(141) @ 1198201000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 23964 cycles, mismatches=0
+# UVM_INFO ../tests/pf_tests.svh(24) @ 1198201000: uvm_test_top [PF_TEST_DONE] PASS random_host_test
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    4
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PF_TEST_DONE]     1
+# [RNTST]     1
+# [SB_SUM]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 1198201 ns  Iteration: 65  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 10:46:52 on Dec 24,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[QUESTA] Running TEST=random_host_test SEED=2004 COV=1 WAVES=0
+vsim -c -coverage -cvgperinstance -sva  -sv_seed 2004 \
+  -l logs/random_host_test_2004_questa.log \
+  +UVM_TESTNAME=random_host_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000 +NUM_FRAMES=50 \
+  -do " coverage save -onexit cov_questa/random_host_test_2004.ucdb; run -all; quit -f" \
+  work.tb_top_opt
+Reading pref.tcl
+
+# 2024.1_2
+
+# vsim -c -coverage -cvgperinstance -sva -sv_seed 2004 -l logs/random_host_test_2004_questa.log "+UVM_TESTNAME=random_host_test" "+UVM_VERBOSITY=UVM_LOW" "+PROG_DIR=../../programs" "+WATCHDOG_NS=100000000" "+NUM_FRAMES=50" -do " coverage save -onexit cov_questa/random_host_test_2004.ucdb; run -all; quit -f" work.tb_top_opt 
+# Start time: 10:46:53 on Dec 24,2026
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.host_spi_if(fast)
+# Loading work.gpio_if(fast)
+# Loading work.rst_if(fast)
+# Loading work.pf_probe_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pf_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.host_spi_if(fast__2)
+# Loading work.gpio_if(fast__2)
+# Loading work.rst_if(fast__2)
+# Loading work.pf_bind(fast)
+# Loading work.tt_um_mohanapriyan_protocolforge(fast)
+# Loading work.host_spi(fast)
+# Loading work.protocol_engine(fast)
+# Loading work.program_ram(fast)
+# Loading work.register_file(fast)
+# Loading work.gpio_bank(fast)
+# Loading work.pf_sva(fast)
+# Loading work.pf_probe_if(fast__2)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+#  coverage save -onexit cov_questa/random_host_test_2004.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test random_host_test...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 933951000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../env/pf_scoreboard.svh(141) @ 933951000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 18679 cycles, mismatches=0
+# UVM_INFO ../tests/pf_tests.svh(24) @ 933951000: uvm_test_top [PF_TEST_DONE] PASS random_host_test
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    4
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PF_TEST_DONE]     1
+# [RNTST]     1
+# [SB_SUM]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 933951 ns  Iteration: 65  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 10:46:54 on Dec 24,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[QUESTA] Running TEST=proto_uart_test SEED=1 COV=1 WAVES=0
+vsim -c -coverage -cvgperinstance -sva  -sv_seed 1 \
+  -l logs/proto_uart_test_1_questa.log \
+  +UVM_TESTNAME=proto_uart_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -do " coverage save -onexit cov_questa/proto_uart_test_1.ucdb; run -all; quit -f" \
+  work.tb_top_opt
+Reading pref.tcl
+
+# 2024.1_2
+
+# vsim -c -coverage -cvgperinstance -sva -sv_seed 1 -l logs/proto_uart_test_1_questa.log "+UVM_TESTNAME=proto_uart_test" "+UVM_VERBOSITY=UVM_LOW" "+PROG_DIR=../../programs" "+WATCHDOG_NS=100000000" -do " coverage save -onexit cov_questa/proto_uart_test_1.ucdb; run -all; quit -f" work.tb_top_opt 
+# Start time: 10:46:54 on Dec 24,2026
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.host_spi_if(fast)
+# Loading work.gpio_if(fast)
+# Loading work.rst_if(fast)
+# Loading work.pf_probe_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pf_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.host_spi_if(fast__2)
+# Loading work.gpio_if(fast__2)
+# Loading work.rst_if(fast__2)
+# Loading work.pf_bind(fast)
+# Loading work.tt_um_mohanapriyan_protocolforge(fast)
+# Loading work.host_spi(fast)
+# Loading work.protocol_engine(fast)
+# Loading work.program_ram(fast)
+# Loading work.register_file(fast)
+# Loading work.gpio_bank(fast)
+# Loading work.pf_sva(fast)
+# Loading work.pf_probe_if(fast__2)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+#  coverage save -onexit cov_questa/proto_uart_test_1.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test proto_uart_test...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 27241201000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../env/pf_scoreboard.svh(141) @ 27241201000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 544824 cycles, mismatches=0
+# UVM_INFO ../tests/pf_tests.svh(24) @ 27241201000: uvm_test_top [PF_TEST_DONE] PASS proto_uart_test
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    4
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PF_TEST_DONE]     1
+# [RNTST]     1
+# [SB_SUM]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 27241201 ns  Iteration: 65  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 10:47:00 on Dec 24,2026, Elapsed time: 0:00:06
+# Errors: 0, Warnings: 0
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[QUESTA] Running TEST=proto_spi_test SEED=1 COV=1 WAVES=0
+vsim -c -coverage -cvgperinstance -sva  -sv_seed 1 \
+  -l logs/proto_spi_test_1_questa.log \
+  +UVM_TESTNAME=proto_spi_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -do " coverage save -onexit cov_questa/proto_spi_test_1.ucdb; run -all; quit -f" \
+  work.tb_top_opt
+Reading pref.tcl
+
+# 2024.1_2
+
+# vsim -c -coverage -cvgperinstance -sva -sv_seed 1 -l logs/proto_spi_test_1_questa.log "+UVM_TESTNAME=proto_spi_test" "+UVM_VERBOSITY=UVM_LOW" "+PROG_DIR=../../programs" "+WATCHDOG_NS=100000000" -do " coverage save -onexit cov_questa/proto_spi_test_1.ucdb; run -all; quit -f" work.tb_top_opt 
+# Start time: 10:47:01 on Dec 24,2026
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.host_spi_if(fast)
+# Loading work.gpio_if(fast)
+# Loading work.rst_if(fast)
+# Loading work.pf_probe_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pf_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.host_spi_if(fast__2)
+# Loading work.gpio_if(fast__2)
+# Loading work.rst_if(fast__2)
+# Loading work.pf_bind(fast)
+# Loading work.tt_um_mohanapriyan_protocolforge(fast)
+# Loading work.host_spi(fast)
+# Loading work.protocol_engine(fast)
+# Loading work.program_ram(fast)
+# Loading work.register_file(fast)
+# Loading work.gpio_bank(fast)
+# Loading work.pf_sva(fast)
+# Loading work.pf_probe_if(fast__2)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+#  coverage save -onexit cov_questa/proto_spi_test_1.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test proto_spi_test...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 10709151000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../env/pf_scoreboard.svh(141) @ 10709151000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 214183 cycles, mismatches=0
+# UVM_INFO ../tests/pf_tests.svh(24) @ 10709151000: uvm_test_top [PF_TEST_DONE] PASS proto_spi_test
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    4
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PF_TEST_DONE]     1
+# [RNTST]     1
+# [SB_SUM]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 10709151 ns  Iteration: 65  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 10:47:04 on Dec 24,2026, Elapsed time: 0:00:03
+# Errors: 0, Warnings: 0
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[QUESTA] Running TEST=proto_i2c_test SEED=1 COV=1 WAVES=0
+vsim -c -coverage -cvgperinstance -sva  -sv_seed 1 \
+  -l logs/proto_i2c_test_1_questa.log \
+  +UVM_TESTNAME=proto_i2c_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -do " coverage save -onexit cov_questa/proto_i2c_test_1.ucdb; run -all; quit -f" \
+  work.tb_top_opt
+Reading pref.tcl
+
+# 2024.1_2
+
+# vsim -c -coverage -cvgperinstance -sva -sv_seed 1 -l logs/proto_i2c_test_1_questa.log "+UVM_TESTNAME=proto_i2c_test" "+UVM_VERBOSITY=UVM_LOW" "+PROG_DIR=../../programs" "+WATCHDOG_NS=100000000" -do " coverage save -onexit cov_questa/proto_i2c_test_1.ucdb; run -all; quit -f" work.tb_top_opt 
+# Start time: 10:47:04 on Dec 24,2026
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.host_spi_if(fast)
+# Loading work.gpio_if(fast)
+# Loading work.rst_if(fast)
+# Loading work.pf_probe_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pf_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.host_spi_if(fast__2)
+# Loading work.gpio_if(fast__2)
+# Loading work.rst_if(fast__2)
+# Loading work.pf_bind(fast)
+# Loading work.tt_um_mohanapriyan_protocolforge(fast)
+# Loading work.host_spi(fast)
+# Loading work.protocol_engine(fast)
+# Loading work.program_ram(fast)
+# Loading work.register_file(fast)
+# Loading work.gpio_bank(fast)
+# Loading work.pf_sva(fast)
+# Loading work.pf_probe_if(fast__2)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+#  coverage save -onexit cov_questa/proto_i2c_test_1.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test proto_i2c_test...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 22303201000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../env/pf_scoreboard.svh(141) @ 22303201000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 446064 cycles, mismatches=0
+# UVM_INFO ../tests/pf_tests.svh(24) @ 22303201000: uvm_test_top [PF_TEST_DONE] PASS proto_i2c_test
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    4
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PF_TEST_DONE]     1
+# [RNTST]     1
+# [SB_SUM]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 22303201 ns  Iteration: 65  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 10:47:09 on Dec 24,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 0
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[QUESTA] Running TEST=reload_protocol_test SEED=1 COV=1 WAVES=0
+vsim -c -coverage -cvgperinstance -sva  -sv_seed 1 \
+  -l logs/reload_protocol_test_1_questa.log \
+  +UVM_TESTNAME=reload_protocol_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -do " coverage save -onexit cov_questa/reload_protocol_test_1.ucdb; run -all; quit -f" \
+  work.tb_top_opt
+Reading pref.tcl
+
+# 2024.1_2
+
+# vsim -c -coverage -cvgperinstance -sva -sv_seed 1 -l logs/reload_protocol_test_1_questa.log "+UVM_TESTNAME=reload_protocol_test" "+UVM_VERBOSITY=UVM_LOW" "+PROG_DIR=../../programs" "+WATCHDOG_NS=100000000" -do " coverage save -onexit cov_questa/reload_protocol_test_1.ucdb; run -all; quit -f" work.tb_top_opt 
+# Start time: 10:47:09 on Dec 24,2026
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.host_spi_if(fast)
+# Loading work.gpio_if(fast)
+# Loading work.rst_if(fast)
+# Loading work.pf_probe_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.pf_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.host_spi_if(fast__2)
+# Loading work.gpio_if(fast__2)
+# Loading work.rst_if(fast__2)
+# Loading work.pf_bind(fast)
+# Loading work.tt_um_mohanapriyan_protocolforge(fast)
+# Loading work.host_spi(fast)
+# Loading work.protocol_engine(fast)
+# Loading work.program_ram(fast)
+# Loading work.register_file(fast)
+# Loading work.gpio_bank(fast)
+# Loading work.pf_sva(fast)
+# Loading work.pf_probe_if(fast__2)
+# Loading /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+#  coverage save -onexit cov_questa/reload_protocol_test_1.ucdb
+#  run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test reload_protocol_test...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 60253551000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../env/pf_scoreboard.svh(141) @ 60253551000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 1205071 cycles, mismatches=0
+# UVM_INFO ../tests/pf_tests.svh(24) @ 60253551000: uvm_test_top [PF_TEST_DONE] PASS reload_protocol_test
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    4
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [PF_TEST_DONE]     1
+# [RNTST]     1
+# [SB_SUM]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 60253551 ns  Iteration: 70  Instance: /tb_top
+# Saving coverage database on exit...
+# End time: 10:47:21 on Dec 24,2026, Elapsed time: 0:00:12
+# Errors: 0, Warnings: 0
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+=== Compiling (questa) ===
+[PASS] smoke_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/smoke_test_1_questa.log)
+[PASS] reg_access_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/reg_access_test_1_questa.log)
+[PASS] host_malformed_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/host_malformed_test_1_questa.log)
+[PASS] host_phase_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/host_phase_test_1_questa.log)
+[PASS] load_invalidate_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/load_invalidate_test_1_questa.log)
+[PASS] isa_directed_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/isa_directed_test_1_questa.log)
+[PASS] illegal_encoding_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/illegal_encoding_test_1_questa.log)
+[PASS] pc63_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/pc63_test_1_questa.log)
+[PASS] fault_priority_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/fault_priority_test_1_questa.log)
+[PASS] gpio_od_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/gpio_od_test_1_questa.log)
+[PASS] reset_ena_storm_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/reset_ena_storm_test_1_questa.log)
+[PASS] reset_ena_storm_test seed=2 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/reset_ena_storm_test_2_questa.log)
+[PASS] reset_ena_storm_test seed=3 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/reset_ena_storm_test_3_questa.log)
+[PASS] random_program_test seed=1001 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/random_program_test_1001_questa.log)
+[PASS] random_program_test seed=1002 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/random_program_test_1002_questa.log)
+[PASS] random_program_test seed=1003 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/random_program_test_1003_questa.log)
+[PASS] random_program_test seed=1004 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/random_program_test_1004_questa.log)
+[PASS] random_host_test seed=2001 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/random_host_test_2001_questa.log)
+[PASS] random_host_test seed=2002 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/random_host_test_2002_questa.log)
+[PASS] random_host_test seed=2003 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/random_host_test_2003_questa.log)
+[PASS] random_host_test seed=2004 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/random_host_test_2004_questa.log)
+[PASS] proto_uart_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/proto_uart_test_1_questa.log)
+[PASS] proto_spi_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/proto_spi_test_1_questa.log)
+[PASS] proto_i2c_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/proto_i2c_test_1_questa.log)
+[PASS] reload_protocol_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/reload_protocol_test_1_questa.log)
+
+=== Summary (questa / regress): 25 PASS, 0 FAIL ===

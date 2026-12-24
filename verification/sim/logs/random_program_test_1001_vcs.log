@@ -1,0 +1,72 @@
+Command: /home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name random_program_test_1001 +ntb_random_seed=1001 +UVM_TESTNAME=random_program_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000 +NUM_TRIALS=50 -l logs/random_program_test_1001_vcs.log
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test random_program_test...
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 64251800000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../env/pf_scoreboard.svh(141) @ 64251800000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 1285036 cycles, mismatches=0
+UVM_INFO ../tests/pf_tests.svh(24) @ 64251800000: uvm_test_top [PF_TEST_DONE] PASS random_program_test
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 64251800000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    5
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PF_TEST_DONE]     1
+[RNTST]     1
+[SB_SUM]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time          64251800000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 1285036 attempts, 200 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 1285036 attempts, 8252 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 1285036 attempts, 964 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 1285036 attempts, 0 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 1285036 attempts, 0 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 1285036 attempts, 0 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 1285036 attempts, 721 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 1285036 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 1285036 attempts, 51 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 1285036 attempts, 8 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 1285036 attempts, 146 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 1285036 attempts, 11332 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 1285036 attempts, 0 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 1285036 attempts, 1285035 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 1285036 attempts, 0 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 1285036 attempts, 0 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 1285036 attempts, 0 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 64251800000 ps
+CPU Time:      9.500 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 10:43:26 2026

@@ -1,0 +1,33 @@
+QuestaSim-64 vopt 2024.1_2 Compiler 2024.03 Mar 28 2024
+** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+Start time: 10:45:38 on Dec 24,2026
+vopt "+acc" work.tb_top -o tb_top_opt -l logs/vopt_questa.log 
+
+Top level modules:
+	tb_top
+
+Analyzing design...
+-- Loading module tb_top
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Importing package pf_pkg
+-- Loading package mtiUvm.questa_uvm_pkg
+-- Loading interface host_spi_if
+-- Loading interface gpio_if
+-- Loading interface rst_if
+-- Loading interface pf_probe_if
+-- Loading module pf_bind
+-- Loading module tt_um_mohanapriyan_protocolforge
+-- Loading module host_spi
+-- Loading module protocol_engine
+-- Loading module program_ram
+-- Loading module register_file
+-- Loading module gpio_bank
+-- Loading module pf_sva
+Incremental compilation check found 17 design-units (out of 20) may be reused.
+Optimizing 3 design-units (inlining 0/13 module instances):
+-- Optimizing package pf_pkg(fast)
+-- Optimizing module pf_sva(fast)
+-- Optimizing module tb_top(fast)
+Optimized design name is tb_top_opt
+End time: 10:45:40 on Dec 24,2026, Elapsed time: 0:00:02
+Errors: 0, Warnings: 1
