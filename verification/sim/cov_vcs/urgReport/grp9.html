@@ -60,7 +60,7 @@ $(document).ready(function () {
 <table align=left>
 <tr class="sortablehead">
 <td><b>SCORE</b></td><td>WEIGHT</td><td>GOAL</td><td>AT LEAST</td><td>AUTO BIN MAX</td><td>PRINT MISSING</td></tr><tr>
-<td class="s6 cl rt"> 63.89</td>
+<td class="s7 cl rt"> 75.00</td>
 <td class="wht cl rt">1     </td>
 <td class="wht cl rt">100   </td>
 <td class="wht cl rt">1     </td>
@@ -81,18 +81,18 @@ $(document).ready(function () {
 <br clear=all>
 <table align=left class="sortable">
 <tr class="sortablehead">
-<td class="alfsrt">CATEGORY</td><td>EXPECTED</td><td>UNCOVERED</td><td>COVERED</td><td>PERCENT</td></tr><tr class="s6">
+<td class="alfsrt">CATEGORY</td><td>EXPECTED</td><td>UNCOVERED</td><td>COVERED</td><td>PERCENT</td></tr><tr class="s7">
 <td><a href="#var_tbl_pf_pkg::pf_coverage::cg_reset" >Variables</a></td>
 <td class="rt">8</td>
-<td class="rt">3</td>
-<td class="rt">5</td>
-<td class="rt">75.00 </td>
-</tr><tr class="s4">
+<td class="rt">2</td>
+<td class="rt">6</td>
+<td class="rt">83.33 </td>
+</tr><tr class="s5">
 <td><a href="#crs_tbl_pf_pkg::pf_coverage::cg_reset" >Crosses</a></td>
 <td class="rt">12</td>
-<td class="rt">7</td>
 <td class="rt">5</td>
-<td class="rt">41.67 </td>
+<td class="rt">7</td>
+<td class="rt">58.33 </td>
 </tr></table><br clear=all>
 <br clear=all>
 <span class="repname" id="var_tbl_pf_pkg::pf_coverage::cg_reset">Variables for Group  pf_pkg::pf_coverage::cg_reset
@@ -111,12 +111,12 @@ $(document).ready(function () {
 <td class="rt">1</td>
 <td class="rt">0</td>
 <td></td>
-</tr><tr class="s5">
+</tr><tr class="s6">
 <td><a href="#inst_tag_pf_pkg::pf_coverage::cg_reset.cp_act"  onclick="checkLink(this)" target="detailFrame">cp_act</a></td>
 <td class="rt">6</td>
-<td class="rt">3</td>
-<td class="rt">3</td>
-<td class="rt">50.00 </td>
+<td class="rt">2</td>
+<td class="rt">4</td>
+<td class="rt">66.67 </td>
 <td class="rt">100</td>
 <td class="rt">1</td>
 <td class="rt">1</td>
@@ -129,12 +129,12 @@ $(document).ready(function () {
 <br clear=all>
 <table align=left>
 <tr class="sortablehead">
-<td class="alfsrt">CROSS</td><td>EXPECTED</td><td>UNCOVERED</td><td>COVERED</td><td>PERCENT</td><td>GOAL</td><td>WEIGHT</td><td>AT LEAST</td><td>PRINT MISSING</td><td>COMMENT</td></tr><tr class="s4">
+<td class="alfsrt">CROSS</td><td>EXPECTED</td><td>UNCOVERED</td><td>COVERED</td><td>PERCENT</td><td>GOAL</td><td>WEIGHT</td><td>AT LEAST</td><td>PRINT MISSING</td><td>COMMENT</td></tr><tr class="s5">
 <td><a href="#inst_tag_pf_pkg::pf_coverage::cg_reset.cx_rst"  onclick="checkLink(this)" target="detailFrame">cx_rst</a></td>
 <td class="rt">12</td>
-<td class="rt">7</td>
 <td class="rt">5</td>
-<td class="rt">41.67 </td>
+<td class="rt">7</td>
+<td class="rt">58.33 </td>
 <td class="rt">100</td>
 <td class="rt">1</td>
 <td class="rt">1</td>
@@ -169,11 +169,11 @@ $(document).ready(function () {
 <tr class="sortablehead">
 <td class="alfsrt">NAME</td><td>COUNT</td><td>AT LEAST</td></tr><tr class="s10">
 <td>ena</td>
-<td class="rt">12</td>
+<td class="rt">21</td>
 <td class="rt">1</td>
 </tr><tr class="s10">
 <td>rst_n</td>
-<td class="rt">2274</td>
+<td class="rt">2292</td>
 <td class="rt">1</td>
 </tr></table><br clear=all>
 <hr>
@@ -183,12 +183,12 @@ $(document).ready(function () {
 <br clear=all>
 <table align=left>
 <tr class="sortablehead">
-<td class="alfsrt">CATEGORY</td><td>EXPECTED</td><td>UNCOVERED</td><td>COVERED</td><td>PERCENT</td></tr><tr class="s5">
+<td class="alfsrt">CATEGORY</td><td>EXPECTED</td><td>UNCOVERED</td><td>COVERED</td><td>PERCENT</td></tr><tr class="s6">
 <td>User Defined Bins</td>
 <td class="rt">6</td>
-<td class="rt">3</td>
-<td class="rt">3</td>
-<td class="rt">50.00 </td>
+<td class="rt">2</td>
+<td class="rt">4</td>
+<td class="rt">66.67 </td>
 </tr></table><br clear=all>
 <br clear=all>
 <span class=repname>User Defined Bins for cp_act</span>
@@ -199,11 +199,6 @@ $(document).ready(function () {
 <table align=left class="sortable">
 <tr class="sortablehead">
 <td class="alfsrt">NAME</td><td>COUNT</td><td>AT LEAST</td><td>NUMBER</td></tr><tr class="s3">
-<td>proto</td>
-<td class="rt">0</td>
-<td class="rt">1</td>
-<td class="rt">1</td>
-</tr><tr class="s3">
 <td>miso</td>
 <td class="rt">0</td>
 <td class="rt">1</td>
@@ -220,8 +215,12 @@ $(document).ready(function () {
 <table align=left class="sortable">
 <tr class="sortablehead">
 <td class="alfsrt">NAME</td><td>COUNT</td><td>AT LEAST</td></tr><tr class="s10">
+<td>proto</td>
+<td class="rt">6</td>
+<td class="rt">1</td>
+</tr><tr class="s10">
 <td>wait_s</td>
-<td class="rt">62</td>
+<td class="rt">70</td>
 <td class="rt">1</td>
 </tr><tr class="s10">
 <td>frame</td>
@@ -229,7 +228,7 @@ $(document).ready(function () {
 <td class="rt">1</td>
 </tr><tr class="s10">
 <td>idle</td>
-<td class="rt">2221</td>
+<td class="rt">2234</td>
 <td class="rt">1</td>
 </tr></table><br clear=all>
 <hr>
@@ -240,13 +239,13 @@ $(document).ready(function () {
 Samples crossed: cp_src cp_act<br clear=all>
 <table align=left>
 <tr class="sortablehead">
-<td class="alfsrt">CATEGORY</td><td>EXPECTED</td><td>UNCOVERED</td><td>COVERED</td><td>PERCENT</td><td>MISSING</td></tr><tr class="s4">
+<td class="alfsrt">CATEGORY</td><td>EXPECTED</td><td>UNCOVERED</td><td>COVERED</td><td>PERCENT</td><td>MISSING</td></tr><tr class="s5">
 <td>Automatically Generated Cross Bins</td>
 <td class="rt">12</td>
-<td class="rt">7</td>
 <td class="rt">5</td>
-<td class="rt">41.67 </td>
 <td class="rt">7</td>
+<td class="rt">58.33 </td>
+<td class="rt">5</td>
 </tr></table><br clear=all>
 <br clear=all>
 <span class=repname>Automatically Generated Cross Bins for cx_rst</span>
@@ -258,10 +257,10 @@ Samples crossed: cp_src cp_act<br clear=all>
 <tr class="sortablehead">
 <td class="alfsrt">cp_src</td><td class="alfsrt">cp_act</td><td>COUNT</td><td>AT LEAST</td><td>NUMBER</td></tr><tr class="s3">
 <td>[ena]</td>
-<td>[proto , miso]</td>
-<td align=center nowrap>--</td>
-<td align=center nowrap>--</td>
-<td class="rt">2</td>
+<td>[miso]</td>
+<td class="rt">0</td>
+<td class="rt">1</td>
+<td class="rt">1</td>
 </tr><tr class="s3">
 <td>[ena]</td>
 <td>[run , frame]</td>
@@ -270,10 +269,10 @@ Samples crossed: cp_src cp_act<br clear=all>
 <td class="rt">2</td>
 </tr><tr class="s3">
 <td>[rst_n]</td>
-<td>[proto , miso]</td>
-<td align=center nowrap>--</td>
-<td align=center nowrap>--</td>
-<td class="rt">2</td>
+<td>[miso]</td>
+<td class="rt">0</td>
+<td class="rt">1</td>
+<td class="rt">1</td>
 </tr><tr class="s3">
 <td>[rst_n]</td>
 <td>[run]</td>
@@ -288,18 +287,28 @@ Samples crossed: cp_src cp_act<br clear=all>
 <tr class="sortablehead">
 <td class="alfsrt">cp_src</td><td class="alfsrt">cp_act</td><td>COUNT</td><td>AT LEAST</td></tr><tr class="s10">
 <td>ena</td>
-<td>wait_s</td>
+<td>proto</td>
 <td class="rt">3</td>
 <td class="rt">1</td>
 </tr><tr class="s10">
 <td>ena</td>
+<td>wait_s</td>
+<td class="rt">5</td>
+<td class="rt">1</td>
+</tr><tr class="s10">
+<td>ena</td>
 <td>idle</td>
-<td class="rt">9</td>
+<td class="rt">13</td>
+<td class="rt">1</td>
+</tr><tr class="s10">
+<td>rst_n</td>
+<td>proto</td>
+<td class="rt">3</td>
 <td class="rt">1</td>
 </tr><tr class="s10">
 <td>rst_n</td>
 <td>wait_s</td>
-<td class="rt">59</td>
+<td class="rt">65</td>
 <td class="rt">1</td>
 </tr><tr class="s10">
 <td>rst_n</td>
@@ -309,7 +318,7 @@ Samples crossed: cp_src cp_act<br clear=all>
 </tr><tr class="s10">
 <td>rst_n</td>
 <td>idle</td>
-<td class="rt">2212</td>
+<td class="rt">2221</td>
 <td class="rt">1</td>
 </tr></table><br clear=all>
 </div>

@@ -2,27 +2,27 @@ Testbench Group List
 
 Total Groups Coverage Summary 
 SCORE  WEIGHT 
- 84.54 1      
+ 96.17 1      
 
 
 Total groups in report: 17
 -------------------------------------------------------------------------------
 SCORE  WEIGHT GOAL   AT LEAST PER INSTANCE AUTO BIN MAX PRINT MISSING COMMENT NAME                              
- 54.17 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_waitpin   
- 63.89 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_reset     
- 66.67 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_fault     
- 68.33 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_illegal   
- 68.75 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_pc63      
- 71.43 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_wait      
- 76.46 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_host_len  
- 87.30 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_state     
- 88.75 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_host_cmd  
- 95.24 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_flow      
- 97.92 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_data      
- 98.26 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_instr     
+ 75.00 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_reset     
+ 85.71 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_wait      
+ 91.67 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_fault     
+ 93.33 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_host_cmd  
+ 93.65 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_state     
+ 96.88 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_host_len  
+ 98.61 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_data      
+100.00 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_pc63      
+100.00 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_instr     
+100.00 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_illegal   
 100.00 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_gpio      
 100.00 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_host_addr 
 100.00 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_protocol  
 100.00 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_reload    
 100.00 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_phase     
+100.00 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_waitpin   
+100.00 1      100    1        0            64           64                    pf_pkg::pf_coverage::cg_flow      
 

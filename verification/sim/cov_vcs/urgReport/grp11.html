@@ -60,7 +60,7 @@ $(document).ready(function () {
 <table align=left>
 <tr class="sortablehead">
 <td><b>SCORE</b></td><td>WEIGHT</td><td>GOAL</td><td>AT LEAST</td><td>AUTO BIN MAX</td><td>PRINT MISSING</td></tr><tr>
-<td class="s6 cl rt"> 66.67</td>
+<td class="s9 cl rt"> 91.67</td>
 <td class="wht cl rt">1     </td>
 <td class="wht cl rt">100   </td>
 <td class="wht cl rt">1     </td>
@@ -81,12 +81,12 @@ $(document).ready(function () {
 <br clear=all>
 <table align=left>
 <tr class="sortablehead">
-<td class="alfsrt">CATEGORY</td><td>EXPECTED</td><td>UNCOVERED</td><td>COVERED</td><td>PERCENT</td></tr><tr class="s7">
+<td class="alfsrt">CATEGORY</td><td>EXPECTED</td><td>UNCOVERED</td><td>COVERED</td><td>PERCENT</td></tr><tr class="s9">
 <td><a href="#var_tbl_pf_pkg::pf_coverage::cg_fault" >Variables</a></td>
 <td class="rt">14</td>
-<td class="rt">4</td>
-<td class="rt">10</td>
-<td class="rt">66.67 </td>
+<td class="rt">1</td>
+<td class="rt">13</td>
+<td class="rt">91.67 </td>
 </tr></table><br clear=all>
 <br clear=all>
 <span class="repname" id="var_tbl_pf_pkg::pf_coverage::cg_fault">Variables for Group  pf_pkg::pf_coverage::cg_fault
@@ -116,12 +116,12 @@ $(document).ready(function () {
 <td class="rt">1</td>
 <td class="rt">0</td>
 <td></td>
-</tr><tr class="s0">
+</tr><tr class="s7">
 <td><a href="#inst_tag_pf_pkg::pf_coverage::cg_fault.cp_coll"  onclick="checkLink(this)" target="detailFrame">cp_coll</a></td>
 <td class="rt">4</td>
-<td class="rt">4</td>
-<td class="rt">0</td>
-<td class="rt">0.00  </td>
+<td class="rt">1</td>
+<td class="rt">3</td>
+<td class="rt">75.00 </td>
 <td class="rt">100</td>
 <td class="rt">1</td>
 <td class="rt">1</td>
@@ -156,23 +156,23 @@ $(document).ready(function () {
 <tr class="sortablehead">
 <td class="alfsrt">NAME</td><td>COUNT</td><td>AT LEAST</td></tr><tr class="s10">
 <td>trap</td>
-<td class="rt">16</td>
+<td class="rt">25</td>
 <td class="rt">1</td>
 </tr><tr class="s10">
 <td>overflow</td>
-<td class="rt">11</td>
+<td class="rt">31</td>
 <td class="rt">1</td>
 </tr><tr class="s10">
 <td>abort_f</td>
-<td class="rt">292</td>
+<td class="rt">337</td>
 <td class="rt">1</td>
 </tr><tr class="s10">
 <td>timeout</td>
-<td class="rt">11</td>
+<td class="rt">51</td>
 <td class="rt">1</td>
 </tr><tr class="s10">
 <td>illegal</td>
-<td class="rt">48</td>
+<td class="rt">79</td>
 <td class="rt">1</td>
 </tr><tr class="s10">
 <td>invalid</td>
@@ -203,7 +203,7 @@ $(document).ready(function () {
 <tr class="sortablehead">
 <td class="alfsrt">NAME</td><td>COUNT</td><td>AT LEAST</td></tr><tr class="s10">
 <td>tother</td>
-<td class="rt">192</td>
+<td class="rt">292</td>
 <td class="rt">1</td>
 </tr><tr class="s10">
 <td>t127</td>
@@ -215,7 +215,7 @@ $(document).ready(function () {
 <td class="rt">1</td>
 </tr><tr class="s10">
 <td>t0</td>
-<td class="rt">135</td>
+<td class="rt">180</td>
 <td class="rt">1</td>
 </tr></table><br clear=all>
 <hr>
@@ -225,12 +225,12 @@ $(document).ready(function () {
 <br clear=all>
 <table align=left>
 <tr class="sortablehead">
-<td class="alfsrt">CATEGORY</td><td>EXPECTED</td><td>UNCOVERED</td><td>COVERED</td><td>PERCENT</td></tr><tr class="s0">
+<td class="alfsrt">CATEGORY</td><td>EXPECTED</td><td>UNCOVERED</td><td>COVERED</td><td>PERCENT</td></tr><tr class="s7">
 <td>User Defined Bins</td>
 <td class="rt">4</td>
-<td class="rt">4</td>
-<td class="rt">0</td>
-<td class="rt">0.00  </td>
+<td class="rt">1</td>
+<td class="rt">3</td>
+<td class="rt">75.00 </td>
 </tr></table><br clear=all>
 <br clear=all>
 <span class=repname>User Defined Bins for cp_coll</span>
@@ -238,26 +238,29 @@ $(document).ready(function () {
 <br clear=all>
 <span class=repname>Uncovered bins</span>
 <br clear=all>
-<table align=left class="sortable">
+<table align=left>
 <tr class="sortablehead">
 <td class="alfsrt">NAME</td><td>COUNT</td><td>AT LEAST</td><td>NUMBER</td></tr><tr class="s3">
-<td>overflow</td>
-<td class="rt">0</td>
-<td class="rt">1</td>
-<td class="rt">1</td>
-</tr><tr class="s3">
 <td>timeout</td>
 <td class="rt">0</td>
 <td class="rt">1</td>
 <td class="rt">1</td>
-</tr><tr class="s3">
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Covered bins</span>
+<br clear=all>
+<table align=left class="sortable">
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>COUNT</td><td>AT LEAST</td></tr><tr class="s10">
+<td>overflow</td>
+<td class="rt">1</td>
+<td class="rt">1</td>
+</tr><tr class="s10">
 <td>trap</td>
-<td class="rt">0</td>
 <td class="rt">1</td>
 <td class="rt">1</td>
-</tr><tr class="s3">
+</tr><tr class="s10">
 <td>halt</td>
-<td class="rt">0</td>
 <td class="rt">1</td>
 <td class="rt">1</td>
 </tr></table><br clear=all>

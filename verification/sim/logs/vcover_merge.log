@@ -1,7 +1,8 @@
 QuestaSim-64 vcover 2024.1_2 Coverage Utility 2024.03 Mar 28 2024
-Start time: 10:47:21 on Dec 24,2026
-vcover merge cov_questa/merged.ucdb cov_questa/fault_priority_test_1.ucdb cov_questa/gpio_od_test_1.ucdb cov_questa/host_malformed_test_1.ucdb cov_questa/host_phase_test_1.ucdb cov_questa/illegal_encoding_test_1.ucdb cov_questa/isa_directed_test_1.ucdb cov_questa/load_invalidate_test_1.ucdb cov_questa/pc63_test_1.ucdb cov_questa/proto_i2c_test_1.ucdb cov_questa/proto_spi_test_1.ucdb cov_questa/proto_uart_test_1.ucdb cov_questa/random_host_test_2001.ucdb cov_questa/random_host_test_2002.ucdb cov_questa/random_host_test_2003.ucdb cov_questa/random_host_test_2004.ucdb cov_questa/random_program_test_1001.ucdb cov_questa/random_program_test_1002.ucdb cov_questa/random_program_test_1003.ucdb cov_questa/random_program_test_1004.ucdb cov_questa/reg_access_test_1.ucdb cov_questa/reload_protocol_test_1.ucdb cov_questa/reset_ena_storm_test_1.ucdb cov_questa/reset_ena_storm_test_2.ucdb cov_questa/reset_ena_storm_test_3.ucdb cov_questa/smoke_test_1.ucdb 
+Start time: 11:19:10 on Dec 24,2026
+vcover merge cov_questa/merged.ucdb cov_questa/coverage_closure_test_1.ucdb cov_questa/fault_priority_test_1.ucdb cov_questa/gpio_od_test_1.ucdb cov_questa/host_malformed_test_1.ucdb cov_questa/host_phase_test_1.ucdb cov_questa/illegal_encoding_test_1.ucdb cov_questa/isa_directed_test_1.ucdb cov_questa/load_invalidate_test_1.ucdb cov_questa/pc63_test_1.ucdb cov_questa/proto_i2c_test_1.ucdb cov_questa/proto_spi_test_1.ucdb cov_questa/proto_uart_test_1.ucdb cov_questa/random_host_test_2001.ucdb cov_questa/random_host_test_2002.ucdb cov_questa/random_host_test_2003.ucdb cov_questa/random_host_test_2004.ucdb cov_questa/random_program_test_1001.ucdb cov_questa/random_program_test_1002.ucdb cov_questa/random_program_test_1003.ucdb cov_questa/random_program_test_1004.ucdb cov_questa/reg_access_test_1.ucdb cov_questa/reload_protocol_test_1.ucdb cov_questa/reset_ena_storm_test_1.ucdb cov_questa/reset_ena_storm_test_2.ucdb cov_questa/reset_ena_storm_test_3.ucdb cov_questa/smoke_test_1.ucdb 
 QuestaSim-64 vcover 2024.1_2 Coverage Utility 2024.03 Mar 28 2024
+Merging file cov_questa/coverage_closure_test_1.ucdb
 Merging file cov_questa/fault_priority_test_1.ucdb
 Merging file cov_questa/gpio_od_test_1.ucdb
 Merging file cov_questa/host_malformed_test_1.ucdb
@@ -29,5 +30,5 @@ Merging file cov_questa/reset_ena_storm_test_3.ucdb
 Merging file cov_questa/smoke_test_1.ucdb
 Writing merged result to cov_questa/merged.ucdb
 
-End time: 10:47:21 on Dec 24,2026, Elapsed time: 0:00:00
+End time: 11:19:10 on Dec 24,2026, Elapsed time: 0:00:00
 Errors: 0, Warnings: 0

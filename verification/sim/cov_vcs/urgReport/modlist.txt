@@ -2,7 +2,7 @@ Design Module List
 
 Total Module Definition Coverage Summary 
 SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
- 94.38  95.53  94.39  93.37 --      94.17  94.44 
+ 95.37  95.53  98.13  94.58 --      94.17  94.44 
 
 
 Total modules in report: 13
@@ -11,14 +11,14 @@ SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME
  33.33 --     --     --     --     --      33.33 uvm_pkg                          
  47.01  68.00 --      44.44 --      28.57 --     tb_top                           
  69.57 --     --      69.57 --     --     --     host_spi_if                      
- 84.85 --     --      84.85 --     --     --     gpio_if                          
- 88.80 --      83.33  94.26 --     --     --     tt_um_mohanapriyan_protocolforge 
- 95.12 100.00  90.48  95.56 --      94.44 --     host_spi                         
- 95.95 100.00  91.18  88.57 --     100.00 100.00 pf_sva                           
- 97.39 --     100.00  94.78 --     --     --     pf_probe_if                      
- 98.24 100.00  98.45  94.51 --     100.00 --     protocol_engine                  
- 99.66 100.00 100.00  98.63 --     100.00 --     program_ram                      
+ 96.21 100.00  91.18  89.86 --     100.00 100.00 pf_sva                           
+ 96.90 100.00  97.62  95.56 --      94.44 --     host_spi                         
+ 97.61 --     100.00  95.22 --     --     --     tt_um_mohanapriyan_protocolforge 
+ 97.68 --     100.00  95.36 --     --     --     pf_probe_if                      
+ 99.18 100.00 100.00  96.70 --     100.00 --     protocol_engine                  
+100.00 --     --     100.00 --     --     --     gpio_if                          
 100.00 --     --     100.00 --     --     --     rst_if                           
 100.00 100.00 --     100.00 --     100.00 --     register_file                    
 100.00 100.00 100.00 100.00 --     100.00 --     gpio_bank                        
+100.00 100.00 100.00 100.00 --     100.00 --     program_ram                      
 

@@ -1,0 +1,98 @@
+Command: /home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/mutants/_work_M5_busy_host_write/simv +UVM_TESTNAME=host_malformed_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=20000000 -l /home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/mutants/_work_M5_busy_host_write_host_malformed_test.log
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:24 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test host_malformed_test...
+"../sva/pf_sva.sv", 116: tb_top.dut.u_sva.a5_no_host_mut_busy: started at 978475000ps failed at 978475000ps
+	Offending '((((!ram_we) && (!host_we)) && (!invalidate)) && (!clear))'
+Error: "../sva/pf_sva.sv", 116: tb_top.dut.u_sva.a5_no_host_mut_busy: at time 978475000 ps
+A5 FAIL: host mutated state while busy (ram_we=0 host_we=0 inv=0 clr=0)
+UVM_INFO ../env/pf_scoreboard.svh(44) @ 978476000: uvm_test_top.env.sb [SB_HIST] ---- Last 20 instruction events ----
+UVM_INFO ../env/pf_scoreboard.svh(46) @ 978476000: uvm_test_top.env.sb [SB_HIST]   [00] t=977525000 pc=00 ins=4000c350 code=00 left=49535 dout=00 oe=00 od=00
+UVM_INFO ../env/pf_scoreboard.svh(46) @ 978476000: uvm_test_top.env.sb [SB_HIST]   [01] t=977575000 pc=00 ins=4000c350 code=00 left=49534 dout=00 oe=00 od=00
+UVM_INFO ../env/pf_scoreboard.svh(46) @ 978476000: uvm_test_top.env.sb [SB_HIST]   [02] t=977625000 pc=00 ins=4000c350 code=00 left=49533 dout=00 oe=00 od=00
+UVM_INFO ../env/pf_scoreboard.svh(46) @ 978476000: uvm_test_top.env.sb [SB_HIST]   [03] t=977675000 pc=00 ins=4000c350 code=00 left=49532 dout=00 oe=00 od=00
+UVM_INFO ../env/pf_scoreboard.svh(46) @ 978476000: uvm_test_top.env.sb [SB_HIST]   [04] t=977725000 pc=00 ins=4000c350 code=00 left=49531 dout=00 oe=00 od=00
+UVM_INFO ../env/pf_scoreboard.svh(46) @ 978476000: uvm_test_top.env.sb [SB_HIST]   [05] t=977775000 pc=00 ins=4000c350 code=00 left=49530 dout=00 oe=00 od=00
+UVM_INFO ../env/pf_scoreboard.svh(46) @ 978476000: uvm_test_top.env.sb [SB_HIST]   [06] t=977825000 pc=00 ins=4000c350 code=00 left=49529 dout=00 oe=00 od=00
+UVM_INFO ../env/pf_scoreboard.svh(46) @ 978476000: uvm_test_top.env.sb [SB_HIST]   [07] t=977875000 pc=00 ins=4000c350 code=00 left=49528 dout=00 oe=00 od=00
+UVM_INFO ../env/pf_scoreboard.svh(46) @ 978476000: uvm_test_top.env.sb [SB_HIST]   [08] t=977925000 pc=00 ins=4000c350 code=00 left=49527 dout=00 oe=00 od=00
+UVM_INFO ../env/pf_scoreboard.svh(46) @ 978476000: uvm_test_top.env.sb [SB_HIST]   [09] t=977975000 pc=00 ins=4000c350 code=00 left=49526 dout=00 oe=00 od=00
+UVM_INFO ../env/pf_scoreboard.svh(46) @ 978476000: uvm_test_top.env.sb [SB_HIST]   [10] t=978025000 pc=00 ins=4000c350 code=00 left=49525 dout=00 oe=00 od=00
+UVM_INFO ../env/pf_scoreboard.svh(46) @ 978476000: uvm_test_top.env.sb [SB_HIST]   [11] t=978075000 pc=00 ins=4000c350 code=00 left=49524 dout=00 oe=00 od=00
+UVM_INFO ../env/pf_scoreboard.svh(46) @ 978476000: uvm_test_top.env.sb [SB_HIST]   [12] t=978125000 pc=00 ins=4000c350 code=00 left=49523 dout=00 oe=00 od=00
+UVM_INFO ../env/pf_scoreboard.svh(46) @ 978476000: uvm_test_top.env.sb [SB_HIST]   [13] t=978175000 pc=00 ins=4000c350 code=00 left=49522 dout=00 oe=00 od=00
+UVM_INFO ../env/pf_scoreboard.svh(46) @ 978476000: uvm_test_top.env.sb [SB_HIST]   [14] t=978225000 pc=00 ins=4000c350 code=00 left=49521 dout=00 oe=00 od=00
+UVM_INFO ../env/pf_scoreboard.svh(46) @ 978476000: uvm_test_top.env.sb [SB_HIST]   [15] t=978275000 pc=00 ins=4000c350 code=00 left=49520 dout=00 oe=00 od=00
+UVM_INFO ../env/pf_scoreboard.svh(46) @ 978476000: uvm_test_top.env.sb [SB_HIST]   [16] t=978325000 pc=00 ins=4000c350 code=00 left=49519 dout=00 oe=00 od=00
+UVM_INFO ../env/pf_scoreboard.svh(46) @ 978476000: uvm_test_top.env.sb [SB_HIST]   [17] t=978375000 pc=00 ins=4000c350 code=00 left=49518 dout=00 oe=00 od=00
+UVM_INFO ../env/pf_scoreboard.svh(46) @ 978476000: uvm_test_top.env.sb [SB_HIST]   [18] t=978425000 pc=00 ins=4000c350 code=00 left=49517 dout=00 oe=00 od=00
+UVM_INFO ../env/pf_scoreboard.svh(46) @ 978476000: uvm_test_top.env.sb [SB_HIST]   [19] t=978475000 pc=00 ins=4000c350 code=00 left=49516 dout=00 oe=00 od=00
+UVM_ERROR ../env/pf_scoreboard.svh(114) @ 978476000: uvm_test_top.env.sb [SB_MISMATCH] Mismatch at cycle=19570 t=978476000:
+  uo_out : dut=04 exp=24 | uio_out: dut=00 exp=00 | uio_oe: dut=00 exp=00
+  pc     : dut=0 exp=0 | busy=1/1 done=0/0 code=00/00 left=49515/49515
+  rf_flat: dut=1700000000000000 exp=1700000000000000
+  gpio   : dout=00/00 oe=00/00 od=00/00 pads=ff/ff
+  valid  : dut=0000000000000003 exp=0000000000000003
+  host   : err=0/1 occ=1/1 cnt=24/24 cmd=11/11 addr=07/07
+UVM_FATAL ../env/pf_scoreboard.svh(133) @ 978476000: uvm_test_top.env.sb [SB_STOP] Stopping on first scoreboard mismatch
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 978476000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   23
+UVM_WARNING :    0
+UVM_ERROR :    1
+UVM_FATAL :    1
+** Report counts by id
+[RNTST]     1
+[SB_HIST]    21
+[SB_MISMATCH]     1
+[SB_STOP]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 135.
+$finish at simulation time            978476000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 19570 attempts, 5 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 19570 attempts, 0 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 19570 attempts, 485 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 19570 attempts, 0 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 19570 attempts, 0 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 19570 attempts, 1 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 19570 attempts, 0 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 19570 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 19570 attempts, 0 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 19570 attempts, 0 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 19570 attempts, 483 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 19570 attempts, 279 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 19570 attempts, 520 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 19570 attempts, 19569 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 19570 attempts, 11 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 19570 attempts, 0 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 19570 attempts, 0 match
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 978476000 ps
+CPU Time:      0.330 seconds;       Data structure size:   0.4Mb
+Thu Dec 24 11:24:51 2026

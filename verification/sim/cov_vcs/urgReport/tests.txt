@@ -2,10 +2,10 @@ Tests
 
 Total Coverage Summary 
 SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT GROUP  
- 92.74  95.53  94.39  93.37 --      94.17  94.44  84.54 
+ 95.50  95.53  98.13  94.58 --      94.17  94.44  96.17 
 
 
-Total tests in report: 25
+Total tests in report: 26
 -------------------------------------------------------------------------------
 Data from the following tests was used to generate this report
 cov_vcs/cov/smoke_test_1             
@@ -33,4 +33,5 @@ cov_vcs/cov/proto_uart_test_1
 cov_vcs/cov/proto_spi_test_1         
 cov_vcs/cov/proto_i2c_test_1         
 cov_vcs/cov/reload_protocol_test_1   
+cov_vcs/cov/coverage_closure_test_1  
 

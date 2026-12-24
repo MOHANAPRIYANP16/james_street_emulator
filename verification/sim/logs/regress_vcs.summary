@@ -11,7 +11,7 @@ Error-[VERDI_VCS_MM] Possible VERDI_HOME and VCS_HOME mismatch
   that are either both 32-bits or both 64-bits.
 
                          Chronologic VCS (TM)
-         Version X-2025.06_Full64 -- Thu Dec 24 10:43:02 2026
+         Version X-2025.06_Full64 -- Thu Dec 24 11:14:38 2026
 
                     Copyright (c) 1991 - 2025 Synopsys, Inc.
    This software and the associated documentation are proprietary to Synopsys,
@@ -412,25 +412,19 @@ Starting vcs inline pass...
 15 modules and 0 UDP read.
 recompiling package vcs_paramclassrepository
 recompiling package uvm_pkg
-recompiling module tt_um_mohanapriyan_protocolforge
-recompiling module host_spi_if
-recompiling module gpio_if
-recompiling module rst_if
-recompiling module pf_probe_if
 recompiling package pf_pkg
-recompiling module pf_sva
 recompiling module tb_top
-10 of 15 modules done
-	However, due to incremental compilation, only 10 modules need to be compiled. 
+4 of 15 modules done
+	However, due to incremental compilation, only 4 modules need to be compiled. 
 make[2]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/csrc'
 make[2]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/csrc'
 make[2]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/csrc'
 rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
 if [ -x ../simv ]; then chmod a-x ../simv; fi
-g++  -o ../simv      -rdynamic  -Wl,-rpath='$ORIGIN'/simv.daidir -Wl,-rpath=./simv.daidir -Wl,-rpath=/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/linux64/lib -L/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1 uvm_dpi.o   objs/amcQw_d.o  _3530478_archive_1.so _prev_archive_1.so  SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs      -lvcsnew -lsimprofile -lreader_common /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/linux64/lib/libBA.a -luclinative /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive      ./../simv.daidir/vc_hdrs.o    /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/linux64/lib/vcs_save_restore_new.o -ldl  -lc -lm -lpthread -ldl 
+g++  -o ../simv      -rdynamic  -Wl,-rpath='$ORIGIN'/simv.daidir -Wl,-rpath=./simv.daidir -Wl,-rpath=/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/linux64/lib -L/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1 uvm_dpi.o    _3638073_archive_1.so _prev_archive_1.so _cuarc0.so  SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs      -lvcsnew -lsimprofile -lreader_common /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/linux64/lib/libBA.a -luclinative /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive      ./../simv.daidir/vc_hdrs.o    /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/linux64/lib/vcs_save_restore_new.o -ldl  -lc -lm -lpthread -ldl 
 ../simv up to date
 make[2]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/csrc'
-CPU time: 7.451 seconds to compile + .238 seconds to elab + .335 seconds to link
+CPU time: 7.371 seconds to compile + .232 seconds to elab + .329 seconds to link
 make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 [VCS] Running TEST=smoke_test SEED=1 COV=1 WAVES=0
@@ -442,7 +436,7 @@ Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detec
 Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:14 2026
 UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
 ----------------------------------------------------------------
 UVM-1.2.Synopsys
@@ -514,8 +508,8 @@ VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitor
 
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 250351000 ps
-CPU Time:      0.290 seconds;       Data structure size:   0.6Mb
-Thu Dec 24 10:43:11 2026
+CPU Time:      0.280 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 11:14:46 2026
 make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 [VCS] Running TEST=reg_access_test SEED=1 COV=1 WAVES=0
@@ -527,7 +521,7 @@ Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detec
 Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:14 2026
 UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
 ----------------------------------------------------------------
 UVM-1.2.Synopsys
@@ -599,8 +593,8 @@ VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitor
 
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 2328351000 ps
-CPU Time:      0.580 seconds;       Data structure size:   0.6Mb
-Thu Dec 24 10:43:12 2026
+CPU Time:      0.590 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 11:14:47 2026
 make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 [VCS] Running TEST=host_malformed_test SEED=1 COV=1 WAVES=0
@@ -612,7 +606,7 @@ Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detec
 Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:14 2026
 UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
 ----------------------------------------------------------------
 UVM-1.2.Synopsys
@@ -684,8 +678,8 @@ VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitor
 
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 1156151000 ps
-CPU Time:      0.430 seconds;       Data structure size:   0.6Mb
-Thu Dec 24 10:43:12 2026
+CPU Time:      0.420 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 11:14:47 2026
 make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 [VCS] Running TEST=host_phase_test SEED=1 COV=1 WAVES=0
@@ -697,7 +691,7 @@ Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detec
 Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:14 2026
 UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
 ----------------------------------------------------------------
 UVM-1.2.Synopsys
@@ -770,7 +764,7 @@ VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitor
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 2284451000 ps
 CPU Time:      0.580 seconds;       Data structure size:   0.6Mb
-Thu Dec 24 10:43:13 2026
+Thu Dec 24 11:14:48 2026
 make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 [VCS] Running TEST=load_invalidate_test SEED=1 COV=1 WAVES=0
@@ -782,7 +776,7 @@ Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detec
 Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:14 2026
 UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
 ----------------------------------------------------------------
 UVM-1.2.Synopsys
@@ -854,8 +848,8 @@ VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitor
 
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 404101000 ps
-CPU Time:      0.320 seconds;       Data structure size:   0.6Mb
-Thu Dec 24 10:43:13 2026
+CPU Time:      0.300 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 11:14:48 2026
 make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 [VCS] Running TEST=isa_directed_test SEED=1 COV=1 WAVES=0
@@ -867,7 +861,7 @@ Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detec
 Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:14 2026
 UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
 ----------------------------------------------------------------
 UVM-1.2.Synopsys
@@ -939,8 +933,8 @@ VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitor
 
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 1576151000 ps
-CPU Time:      0.470 seconds;       Data structure size:   0.6Mb
-Thu Dec 24 10:43:14 2026
+CPU Time:      0.480 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 11:14:49 2026
 make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 [VCS] Running TEST=illegal_encoding_test SEED=1 COV=1 WAVES=0
@@ -952,7 +946,7 @@ Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detec
 Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:14 2026
 UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
 ----------------------------------------------------------------
 UVM-1.2.Synopsys
@@ -1024,8 +1018,8 @@ VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitor
 
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 3255351000 ps
-CPU Time:      0.720 seconds;       Data structure size:   0.6Mb
-Thu Dec 24 10:43:14 2026
+CPU Time:      0.750 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 11:14:49 2026
 make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 [VCS] Running TEST=pc63_test SEED=1 COV=1 WAVES=0
@@ -1037,7 +1031,7 @@ Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detec
 Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:14 2026
 UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
 ----------------------------------------------------------------
 UVM-1.2.Synopsys
@@ -1109,8 +1103,8 @@ VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitor
 
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 694601000 ps
-CPU Time:      0.390 seconds;       Data structure size:   0.6Mb
-Thu Dec 24 10:43:15 2026
+CPU Time:      0.350 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 11:14:50 2026
 make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 [VCS] Running TEST=fault_priority_test SEED=1 COV=1 WAVES=0
@@ -1122,7 +1116,7 @@ Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detec
 Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:14 2026
 UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
 ----------------------------------------------------------------
 UVM-1.2.Synopsys
@@ -1194,8 +1188,8 @@ VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitor
 
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 622351000 ps
-CPU Time:      0.390 seconds;       Data structure size:   0.6Mb
-Thu Dec 24 10:43:15 2026
+CPU Time:      0.340 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 11:14:50 2026
 make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 [VCS] Running TEST=gpio_od_test SEED=1 COV=1 WAVES=0
@@ -1207,7 +1201,7 @@ Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detec
 Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:14 2026
 UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
 ----------------------------------------------------------------
 UVM-1.2.Synopsys
@@ -1279,8 +1273,8 @@ VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitor
 
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 556451000 ps
-CPU Time:      0.320 seconds;       Data structure size:   0.6Mb
-Thu Dec 24 10:43:16 2026
+CPU Time:      0.330 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 11:14:51 2026
 make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 [VCS] Running TEST=reset_ena_storm_test SEED=1 COV=1 WAVES=0
@@ -1292,7 +1286,7 @@ Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detec
 Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:14 2026
 UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
 ----------------------------------------------------------------
 UVM-1.2.Synopsys
@@ -1365,7 +1359,7 @@ VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitor
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 448101000 ps
 CPU Time:      0.310 seconds;       Data structure size:   0.6Mb
-Thu Dec 24 10:43:16 2026
+Thu Dec 24 11:14:51 2026
 make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 [VCS] Running TEST=reset_ena_storm_test SEED=2 COV=1 WAVES=0
@@ -1377,7 +1371,7 @@ Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detec
 Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:14 2026
 UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
 ----------------------------------------------------------------
 UVM-1.2.Synopsys
@@ -1450,7 +1444,7 @@ VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitor
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 448101000 ps
 CPU Time:      0.310 seconds;       Data structure size:   0.6Mb
-Thu Dec 24 10:43:17 2026
+Thu Dec 24 11:14:51 2026
 make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 [VCS] Running TEST=reset_ena_storm_test SEED=3 COV=1 WAVES=0
@@ -1462,7 +1456,7 @@ Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detec
 Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:14 2026
 UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
 ----------------------------------------------------------------
 UVM-1.2.Synopsys
@@ -1535,7 +1529,7 @@ VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitor
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 448101000 ps
 CPU Time:      0.310 seconds;       Data structure size:   0.6Mb
-Thu Dec 24 10:43:17 2026
+Thu Dec 24 11:14:52 2026
 make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 [VCS] Running TEST=random_program_test SEED=1001 COV=1 WAVES=0
@@ -1547,7 +1541,7 @@ Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detec
 Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:14 2026
 UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
 ----------------------------------------------------------------
 UVM-1.2.Synopsys
@@ -1619,8 +1613,8 @@ VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitor
 
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 64251800000 ps
-CPU Time:      9.500 seconds;       Data structure size:   0.6Mb
-Thu Dec 24 10:43:26 2026
+CPU Time:      9.930 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 11:15:02 2026
 make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 [VCS] Running TEST=random_program_test SEED=1002 COV=1 WAVES=0
@@ -1632,7 +1626,7 @@ Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detec
 Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:15 2026
 UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
 ----------------------------------------------------------------
 UVM-1.2.Synopsys
@@ -1704,8 +1698,8 @@ VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitor
 
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 65747450000 ps
-CPU Time:      9.750 seconds;       Data structure size:   0.6Mb
-Thu Dec 24 10:43:37 2026
+CPU Time:     10.140 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 11:15:12 2026
 make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 [VCS] Running TEST=random_program_test SEED=1003 COV=1 WAVES=0
@@ -1717,7 +1711,7 @@ Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detec
 Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:15 2026
 UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
 ----------------------------------------------------------------
 UVM-1.2.Synopsys
@@ -1789,8 +1783,8 @@ VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitor
 
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 56144100000 ps
-CPU Time:      8.390 seconds;       Data structure size:   0.6Mb
-Thu Dec 24 10:43:45 2026
+CPU Time:      8.750 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 11:15:21 2026
 make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 [VCS] Running TEST=random_program_test SEED=1004 COV=1 WAVES=0
@@ -1802,7 +1796,7 @@ Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detec
 Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:15 2026
 UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
 ----------------------------------------------------------------
 UVM-1.2.Synopsys
@@ -1874,8 +1868,8 @@ VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitor
 
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 65125000000 ps
-CPU Time:      9.650 seconds;       Data structure size:   0.6Mb
-Thu Dec 24 10:43:55 2026
+CPU Time:     10.050 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 11:15:32 2026
 make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 [VCS] Running TEST=random_host_test SEED=2001 COV=1 WAVES=0
@@ -1887,7 +1881,7 @@ Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detec
 Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:15 2026
 UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
 ----------------------------------------------------------------
 UVM-1.2.Synopsys
@@ -1959,8 +1953,8 @@ VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitor
 
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 1037451000 ps
-CPU Time:      0.520 seconds;       Data structure size:   0.6Mb
-Thu Dec 24 10:43:55 2026
+CPU Time:      0.470 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 11:15:32 2026
 make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 [VCS] Running TEST=random_host_test SEED=2002 COV=1 WAVES=0
@@ -1972,7 +1966,7 @@ Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detec
 Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:15 2026
 UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
 ----------------------------------------------------------------
 UVM-1.2.Synopsys
@@ -2044,8 +2038,8 @@ VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitor
 
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 1255101000 ps
-CPU Time:      0.510 seconds;       Data structure size:   0.6Mb
-Thu Dec 24 10:43:56 2026
+CPU Time:      0.530 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 11:15:33 2026
 make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 [VCS] Running TEST=random_host_test SEED=2003 COV=1 WAVES=0
@@ -2057,7 +2051,7 @@ Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detec
 Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:15 2026
 UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
 ----------------------------------------------------------------
 UVM-1.2.Synopsys
@@ -2129,8 +2123,8 @@ VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitor
 
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 1251401000 ps
-CPU Time:      0.510 seconds;       Data structure size:   0.6Mb
-Thu Dec 24 10:43:57 2026
+CPU Time:      0.530 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 11:15:33 2026
 make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 [VCS] Running TEST=random_host_test SEED=2004 COV=1 WAVES=0
@@ -2142,7 +2136,7 @@ Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detec
 Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:15 2026
 UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
 ----------------------------------------------------------------
 UVM-1.2.Synopsys
@@ -2215,7 +2209,7 @@ VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitor
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 1147201000 ps
 CPU Time:      0.490 seconds;       Data structure size:   0.6Mb
-Thu Dec 24 10:43:57 2026
+Thu Dec 24 11:15:34 2026
 make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 [VCS] Running TEST=proto_uart_test SEED=1 COV=1 WAVES=0
@@ -2227,7 +2221,7 @@ Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detec
 Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:15 2026
 UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
 ----------------------------------------------------------------
 UVM-1.2.Synopsys
@@ -2299,8 +2293,8 @@ VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitor
 
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 27241201000 ps
-CPU Time:      5.190 seconds;       Data structure size:   0.7Mb
-Thu Dec 24 10:44:02 2026
+CPU Time:      5.390 seconds;       Data structure size:   0.7Mb
+Thu Dec 24 11:15:39 2026
 make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 [VCS] Running TEST=proto_spi_test SEED=1 COV=1 WAVES=0
@@ -2312,7 +2306,7 @@ Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detec
 Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:44 2026
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:15 2026
 UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
 ----------------------------------------------------------------
 UVM-1.2.Synopsys
@@ -2384,8 +2378,8 @@ VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitor
 
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 10709151000 ps
-CPU Time:      1.840 seconds;       Data structure size:   0.7Mb
-Thu Dec 24 10:44:04 2026
+CPU Time:      1.920 seconds;       Data structure size:   0.7Mb
+Thu Dec 24 11:15:41 2026
 make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 [VCS] Running TEST=proto_i2c_test SEED=1 COV=1 WAVES=0
@@ -2397,7 +2391,7 @@ Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detec
 Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:44 2026
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:15 2026
 UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
 ----------------------------------------------------------------
 UVM-1.2.Synopsys
@@ -2469,8 +2463,8 @@ VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitor
 
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 22303201000 ps
-CPU Time:      3.610 seconds;       Data structure size:   0.7Mb
-Thu Dec 24 10:44:08 2026
+CPU Time:      3.730 seconds;       Data structure size:   0.7Mb
+Thu Dec 24 11:15:45 2026
 make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 [VCS] Running TEST=reload_protocol_test SEED=1 COV=1 WAVES=0
@@ -2482,7 +2476,7 @@ Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detec
 Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:44 2026
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:15 2026
 UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
 ----------------------------------------------------------------
 UVM-1.2.Synopsys
@@ -2554,8 +2548,93 @@ VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitor
 
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 60253551000 ps
-CPU Time:     10.080 seconds;       Data structure size:   0.7Mb
-Thu Dec 24 10:44:18 2026
+CPU Time:     10.440 seconds;       Data structure size:   0.7Mb
+Thu Dec 24 11:15:56 2026
+make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+make[1]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
+[VCS] Running TEST=coverage_closure_test SEED=1 COV=1 WAVES=0
+./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name coverage_closure_test_1  \
+  +ntb_random_seed=1 \
+  +UVM_TESTNAME=coverage_closure_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000  \
+  -l logs/coverage_closure_test_1_vcs.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:15 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+
+ VCS Coverage Metrics Release X-2025.06_Full64 Copyright (c) 1991-2025 by Synopsys Inc.
+UVM_INFO @ 0: reporter [RNTST] Running test coverage_closure_test...
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 23417201000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO ../env/pf_scoreboard.svh(141) @ 23417201000: uvm_test_top.env.sb [SB_SUM] Scoreboard checked 468344 cycles, mismatches=0
+UVM_INFO ../tests/pf_tests.svh(24) @ 23417201000: uvm_test_top [PF_TEST_DONE] PASS coverage_closure_test
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 23417201000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    5
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[PF_TEST_DONE]     1
+[RNTST]     1
+[SB_SUM]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time          23417201000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 468344 attempts, 27 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 468344 attempts, 38823 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 468344 attempts, 75037 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 468344 attempts, 11894 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 468344 attempts, 0 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 468344 attempts, 15 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 468344 attempts, 408 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 468344 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 468344 attempts, 33 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 468344 attempts, 0 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 468344 attempts, 74361 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 468344 attempts, 72401 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 468344 attempts, 1881 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 468344 attempts, 468343 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 468344 attempts, 22 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 468344 attempts, 2 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 468344 attempts, 11817 match
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+
+ Coverage status: End of All Coverages ...
+
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 23417201000 ps
+CPU Time:      4.060 seconds;       Data structure size:   0.7Mb
+Thu Dec 24 11:16:00 2026
 make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim'
 === Compiling (vcs) ===
 [PASS] smoke_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/smoke_test_1_vcs.log)
@@ -2583,5 +2662,6 @@ make[1]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_st
 [PASS] proto_spi_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/proto_spi_test_1_vcs.log)
 [PASS] proto_i2c_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/proto_i2c_test_1_vcs.log)
 [PASS] reload_protocol_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/reload_protocol_test_1_vcs.log)
+[PASS] coverage_closure_test seed=1 -> PASS (/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/coverage_closure_test_1_vcs.log)
 
-=== Summary (vcs / regress): 25 PASS, 0 FAIL ===
+=== Summary (vcs / regress): 26 PASS, 0 FAIL ===

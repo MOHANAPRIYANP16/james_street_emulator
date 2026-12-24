@@ -30,7 +30,7 @@ Total            3     1         33.33   1                 33.33
 Assertion Details
 
 Name                                                  Attempts Real Successes Failures Incomplete 
-\uvm_component_name_check_visitor::visit .unnamed$$_0 2000     2000           0        0          
+\uvm_component_name_check_visitor::visit .unnamed$$_0 2080     2080           0        0          
 \uvm_reg_map::do_read .unnamed$$_0.unnamed$$_1        0        0              0        0          
 \uvm_reg_map::do_write .unnamed$$_0.unnamed$$_1       0        0              0        0          
 
@@ -273,7 +273,7 @@ SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT
 Instance's subtree :
 
 SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
- 95.49  95.53  94.39  93.37 --      94.17 100.00 
+ 96.48  95.53  98.13  94.58 --      94.17 100.00 
 
 
 Module : 
@@ -291,8 +291,8 @@ none
 Subtrees :
 
 SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME    
- 97.51 100.00  94.39  94.17 --      98.96 100.00 dut     
- 84.85 --     --      84.85 --     --     --     gpio_i  
+ 98.44 100.00  98.13  95.11 --      98.96 100.00 dut     
+100.00 --     --     100.00 --     --     --     gpio_i  
  69.57 --     --      69.57 --     --     --     host_if 
 100.00 --     --     100.00 --     --     --     rst_i   
 
@@ -396,930 +396,10 @@ no children
 -------------------------------------------------------------------------------
 Since this is the module's only instance, the coverage report is the same as for the module.
 ===============================================================================
-Module : gpio_if
-===============================================================================
-SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
- 84.85 --     --      84.85 --     --     --     
-
-Source File(s) : 
-
-/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/../tb/gpio_if.sv
-
-Module self-instances :
-
-SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME          
- 84.85 --     --      84.85 --     --     --     tb_top.gpio_i 
-
-
-
--------------------------------------------------------------------------------
-Toggle Coverage for Module : gpio_if
-                Total Covered Percent 
-Totals          5     4       80.00   
-Total Bits      66    56      84.85   
-Total Bits 0->1 33    28      84.85   
-Total Bits 1->0 33    28      84.85   
-
-                          
-Ports          1 1 100.00 
-Port Bits      2 2 100.00 
-Port Bits 0->1 1 1 100.00 
-Port Bits 1->0 1 1 100.00 
-
-                              
-Signals          4  3  75.00  
-Signal Bits      64 54 84.38  
-Signal Bits 0->1 32 27 84.38  
-Signal Bits 1->0 32 27 84.38  
-
-Port Details
-    Toggle Toggle 1->0 Toggle 0->1 Direction 
-clk Yes    Yes         Yes         INPUT     
-
-Signal Details
-             Toggle Toggle 1->0 Toggle 0->1 
-uio_out[7:0] Yes    Yes         Yes         
-uio_oe[7:0]  Yes    Yes         Yes         
-ext_drv[2:0] Yes    Yes         Yes         
-ext_drv[7:3] No     No          No          
-bus[7:0]     Yes    Yes         Yes         
-
-
--------------------------------------------------------------------------------
-===============================================================================
-Module Instance : tb_top.gpio_i
-===============================================================================
-
-Instance :
-
-SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
- 84.85 --     --      84.85 --     --     --     
-
-
-Instance's subtree :
-
-SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
- 84.85 --     --      84.85 --     --     --     
-
-
-Module : 
-
-SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME    
- 84.85 --     --      84.85 --     --     --     gpio_if 
-
-
-Parent : 
-
-SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME   
- 47.01  68.00 --      44.44 --      28.57 --     tb_top 
-
-
-Subtrees :
-
-
-no children
-----------------
-
-
--------------------------------------------------------------------------------
-Since this is the module's only instance, the coverage report is the same as for the module.
-===============================================================================
-Module : tt_um_mohanapriyan_protocolforge
-===============================================================================
-SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
- 88.80 --      83.33  94.26 --     --     --     
-
-Source File(s) : 
-
-/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/../../src/tt_um_mohanapriyan_protocolforge.v
-
-Module self-instances :
-
-SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME       
- 88.80 --      83.33  94.26 --     --     --     tb_top.dut 
-
-
-
--------------------------------------------------------------------------------
-Cond Coverage for Module : tt_um_mohanapriyan_protocolforge
-
-               Total   Covered  Percent
-Conditions          6        5    83.33
-Logical             6        5    83.33
-Non-Logical         0        0
-Event               0        0
-
- LINE       20
- EXPRESSION (((!rst_n)) || ((!ena)))
-             -----1----    ----2---
-
--1- -2- Status
- 0   0  Covered
- 0   1  Covered
- 1   0  Covered
-
- LINE       28
- SUB-EXPRESSION (miso & ((~ui_in[2])))
-                 --1-   ------2------
-
--1- -2- Status
- 0   1  Covered
- 1   0  Not Covered
- 1   1  Covered
-
--------------------------------------------------------------------------------
-Toggle Coverage for Module : tt_um_mohanapriyan_protocolforge
-                Total Covered Percent 
-Totals          39    35      89.74   
-Total Bits      418   394     94.26   
-Total Bits 0->1 209   197     94.26   
-Total Bits 1->0 209   197     94.26   
-
-                            
-Ports          8  6  75.00  
-Port Bits      86 72 83.72  
-Port Bits 0->1 43 36 83.72  
-Port Bits 1->0 43 36 83.72  
-
-                                
-Signals          31  29  93.55  
-Signal Bits      332 322 96.99  
-Signal Bits 0->1 166 161 96.99  
-Signal Bits 1->0 166 161 96.99  
-
-Port Details
-             Toggle Toggle 1->0 Toggle 0->1 Direction 
-ui_in[2:0]   Yes    Yes         Yes         INPUT     
-ui_in[7:3]   No     No          No          INPUT     
-uo_out[5:0]  Yes    Yes         Yes         OUTPUT    
-uo_out[7:6]  No     No          No          OUTPUT    
-uio_in[7:0]  Yes    Yes         Yes         INPUT     
-uio_out[7:0] Yes    Yes         Yes         OUTPUT    
-uio_oe[7:0]  Yes    Yes         Yes         OUTPUT    
-ena          Yes    Yes         Yes         INPUT     
-clk          Yes    Yes         Yes         INPUT     
-rst_n        Yes    Yes         Yes         INPUT     
-
-Signal Details
-              Toggle Toggle 1->0 Toggle 0->1 
-reset         Yes    Yes         Yes         
-busy          Yes    Yes         Yes         
-done          Yes    Yes         Yes         
-start         Yes    Yes         Yes         
-aborting      Yes    Yes         Yes         
-clear         Yes    Yes         Yes         
-invalidate    Yes    Yes         Yes         
-ram_we        Yes    Yes         Yes         
-host_we       Yes    Yes         Yes         
-loaded        Yes    Yes         Yes         
-entry_valid   Yes    Yes         Yes         
-core_we       Yes    Yes         Yes         
-issue         Yes    Yes         Yes         
-release_pins  Yes    Yes         Yes         
-unsafe_mode   Yes    Yes         Yes         
-miso          Yes    Yes         Yes         
-r[2:0]        Yes    Yes         Yes         
-host_idx[2:0] Yes    Yes         Yes         
-op[3:0]       Yes    Yes         Yes         
-entry[5:0]    Yes    Yes         Yes         
-pc[5:0]       Yes    Yes         Yes         
-flags[4:0]    Yes    Yes         Yes         
-flags[7:5]    No     No          No          
-code[7:0]     Yes    Yes         Yes         
-rd[7:0]       Yes    Yes         Yes         
-x[7:0]        Yes    Yes         Yes         
-result[7:0]   Yes    Yes         Yes         
-pads[7:0]     Yes    Yes         Yes         
-io_mask[7:0]  Yes    Yes         Yes         
-io_value[7:0] Yes    Yes         Yes         
-data[31:0]    Yes    Yes         Yes         
-ins[17:0]     Yes    Yes         Yes         
-ins[19:18]    No     No          No          
-ins[31:20]    Yes    Yes         Yes         
-
-
--------------------------------------------------------------------------------
-===============================================================================
-Module Instance : tb_top.dut
-===============================================================================
-
-Instance :
-
-SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
- 88.80 --      83.33  94.26 --     --     --     
-
-
-Instance's subtree :
-
-SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
- 97.51 100.00  94.39  94.17 --      98.96 100.00 
-
-
-Module : 
-
-SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME                             
- 88.80 --      83.33  94.26 --     --     --     tt_um_mohanapriyan_protocolforge 
-
-
-Parent : 
-
-SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME   
- 47.01  68.00 --      44.44 --      28.57 --     tb_top 
-
-
-Subtrees :
-
-SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME      
- 98.24 100.00  98.45  94.51 --     100.00 --     engine    
-100.00 100.00 100.00 100.00 --     100.00 --     gpio      
- 95.12 100.00  90.48  95.56 --      94.44 --     host      
- 99.66 100.00 100.00  98.63 --     100.00 --     memory    
-100.00 100.00 --     100.00 --     100.00 --     registers 
- 97.39 --     100.00  94.78 --     --     --     u_probe   
- 95.95 100.00  91.18  88.57 --     100.00 100.00 u_sva     
-
-
-
--------------------------------------------------------------------------------
-Since this is the module's only instance, the coverage report is the same as for the module.
-===============================================================================
-Module : host_spi
-===============================================================================
-SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
- 95.12 100.00  90.48  95.56 --      94.44 --     
-
-Source File(s) : 
-
-/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/../../src/host_spi.v
-
-Module self-instances :
-
-SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME            
- 95.12 100.00  90.48  95.56 --      94.44 --     tb_top.dut.host 
-
-
-
--------------------------------------------------------------------------------
-Line Coverage for Module : host_spi
-
-             Line No.   Total   Covered  Percent
-TOTAL                       45       45   100.00
-ALWAYS             39        4        4   100.00
-ALWAYS             51       41       41   100.00
-
-38                       always @(posedge clk) begin
-39         2/2             if(reset || clear || start) err <= 0;
-40         1/1             else if(finish && !(ram_we || host_we || read_ok || status_ok || aborting || invalidate))
-41         1/1               err <= 1;
-                        MISSING_ELSE
-42                       end
-43                      
-44                       reg [2:0] meta, sync;
-45                       reg cs, sck, active;
-46                       reg [23:0] tx;
-47                       wire [7:0] byte_in = {data[6:0],sync[1]};
-48                       assign finish = active && sync[2];
-49                       assign miso = active && !sync[2] && tx[23];
-50                       always @(posedge clk) begin
-51         1/1             meta <= serial;
-52         1/1             sync <= meta;
-53         1/1             cs <= sync[2];
-54         1/1             sck <= sync[0];
-55         1/1             if(reset) begin
-56         4/4               meta<=4; sync<=4; cs<=1; sck<=0;
-57         4/4               active<=0; count<=0; tx<=0; occupied<=0;
-58         3/3               cmd<=0; addr<=0; data<=0;
-59         2/2             end else if(sync[2]) active<=0;
-60         1/1             else if(cs) begin
-61         3/3               active<=1; occupied<=busy; count<=0;
-62         4/4               cmd<=0; addr<=0; data<=0; tx<=0;
-63         1/1             end else if(active) begin
-64         1/1               if(!sck && sync[0]) begin
-65                             // Saturate one bit beyond the maximum legal frame to prevent wrap.
-66         2/2                 if(count<49) count<=count+1'b1;
-                        MISSING_ELSE
-67         1/1                 data<={data[30:0],sync[1]};
-68         2/2                 if(count==7) cmd<=byte_in;
-                        MISSING_ELSE
-69         2/2                 if(count==15) addr<=byte_in;
-                        MISSING_ELSE
-70                           end
-                        MISSING_ELSE
-71         1/1               if(sck && !sync[0]) begin
-72         2/2                 if(count==8 && cmd==8'h13) tx<=status;
-73         2/2                 else if(count==16 && cmd==8'h12 && addr<8 && idle_frame) tx<={rd,16'b0};
-74         1/1                 else tx<={tx[22:0],1'b0};
-75                           end
-                        MISSING_ELSE
-76                         end
-                   ==>  MISSING_ELSE
-
--------------------------------------------------------------------------------
-Cond Coverage for Module : host_spi
-
-               Total   Covered  Percent
-Conditions        126      114    90.48
-Logical           126      114    90.48
-Non-Logical         0        0
-Event               0        0
-
- LINE       39
- EXPRESSION (reset || clear || start)
-             --1--    --2--    --3--
-
--1- -2- -3- Status
- 0   0   0  Covered
- 0   0   1  Covered
- 0   1   0  Covered
- 1   0   0  Covered
-
- LINE       40
- EXPRESSION (finish && ( ! (ram_we || host_we || read_ok || status_ok || aborting || invalidate) ))
-             ---1--    -------------------------------------2-------------------------------------
-
--1- -2- Status
- 0   1  Covered
- 1   0  Covered
- 1   1  Covered
-
- LINE       40
- SUB-EXPRESSION ( ! (ram_we || host_we || read_ok || status_ok || aborting || invalidate) )
-                    ----------------------------------1----------------------------------
-
--1- Status
- 0  Covered
- 1  Covered
-
- LINE       40
- SUB-EXPRESSION (ram_we || host_we || read_ok || status_ok || aborting || invalidate)
-                 ---1--    ---2---    ---3---    ----4----    ----5---    -----6----
-
--1- -2- -3- -4- -5- -6- Status
- 0   0   0   0   0   0  Covered
- 0   0   0   0   0   1  Covered
- 0   0   0   0   1   0  Covered
- 0   0   0   1   0   0  Covered
- 0   0   1   0   0   0  Covered
- 0   1   0   0   0   0  Covered
- 1   0   0   0   0   0  Covered
-
- LINE       64
- EXPRESSION (((!sck)) && sync[0])
-             ----1---    ---2---
-
--1- -2- Status
- 0   1  Covered
- 1   0  Covered
- 1   1  Covered
-
- LINE       68
- EXPRESSION (count == 6'h07)
-            --------1-------
-
--1- Status
- 0  Covered
- 1  Covered
-
- LINE       69
- EXPRESSION (count == 6'h0f)
-            --------1-------
-
--1- Status
- 0  Covered
- 1  Covered
-
- LINE       71
- EXPRESSION (sck && ((!sync[0])))
-             -1-    ------2-----
-
--1- -2- Status
- 0   1  Covered
- 1   0  Covered
- 1   1  Covered
-
- LINE       72
- EXPRESSION ((count == 6'h08) && (cmd == 8'h13))
-             --------1-------    -------2------
-
--1- -2- Status
- 0   1  Covered
- 1   0  Covered
- 1   1  Covered
-
- LINE       72
- SUB-EXPRESSION (count == 6'h08)
-                --------1-------
-
--1- Status
- 0  Covered
- 1  Covered
-
- LINE       72
- SUB-EXPRESSION (cmd == 8'h13)
-                -------1------
-
--1- Status
- 0  Covered
- 1  Covered
-
- LINE       73
- EXPRESSION ((count == 6'h10) && (cmd == 8'h12) && (addr < 8'h08) && idle_frame)
-             --------1-------    -------2------    -------3------    -----4----
-
--1- -2- -3- -4- Status
- 0   1   1   1  Covered
- 1   0   1   1  Covered
- 1   1   0   1  Covered
- 1   1   1   0  Not Covered
- 1   1   1   1  Covered
-
- LINE       73
- SUB-EXPRESSION (count == 6'h10)
-                --------1-------
-
--1- Status
- 0  Covered
- 1  Covered
-
- LINE       73
- SUB-EXPRESSION (cmd == 8'h12)
-                -------1------
-
--1- Status
- 0  Covered
- 1  Covered
-
- LINE       21
- EXPRESSION (code != 8'b0)
-            -------1------
-
--1- Status
- 0  Covered
- 1  Covered
-
- LINE       28
- EXPRESSION (((!occupied)) && ((!busy)))
-             ------1------    ----2----
-
--1- -2- Status
- 0   1  Covered
- 1   0  Covered
- 1   1  Covered
-
- LINE       29
- EXPRESSION (finish && idle_frame)
-             ---1--    -----2----
-
--1- -2- Status
- 0   1  Covered
- 1   0  Covered
- 1   1  Covered
-
- LINE       30
- EXPRESSION (idle_commit && (cmd == 8'h10) && (count == 6'h30) && (addr < 8'h40))
-             -----1-----    -------2------    --------3-------    -------4------
-
--1- -2- -3- -4- Status
- 0   1   1   1  Covered
- 1   0   1   1  Not Covered
- 1   1   0   1  Covered
- 1   1   1   0  Covered
- 1   1   1   1  Covered
-
- LINE       30
- SUB-EXPRESSION (cmd == 8'h10)
-                -------1------
-
--1- Status
- 0  Covered
- 1  Covered
-
- LINE       30
- SUB-EXPRESSION (count == 6'h30)
-                --------1-------
-
--1- Status
- 0  Covered
- 1  Covered
-
- LINE       31
- EXPRESSION (idle_commit && (cmd == 8'h11) && (count == 6'h18) && (addr < 8'h08))
-             -----1-----    -------2------    --------3-------    -------4------
-
--1- -2- -3- -4- Status
- 0   1   1   1  Covered
- 1   0   1   1  Covered
- 1   1   0   1  Covered
- 1   1   1   0  Covered
- 1   1   1   1  Covered
-
- LINE       31
- SUB-EXPRESSION (cmd == 8'h11)
-                -------1------
-
--1- Status
- 0  Covered
- 1  Covered
-
- LINE       31
- SUB-EXPRESSION (count == 6'h18)
-                --------1-------
-
--1- Status
- 0  Covered
- 1  Covered
-
- LINE       32
- EXPRESSION (idle_commit && (cmd == 8'h12) && (count == 6'h18) && (addr < 8'h08))
-             -----1-----    -------2------    --------3-------    -------4------
-
--1- -2- -3- -4- Status
- 0   1   1   1  Covered
- 1   0   1   1  Covered
- 1   1   0   1  Not Covered
- 1   1   1   0  Covered
- 1   1   1   1  Covered
-
- LINE       32
- SUB-EXPRESSION (cmd == 8'h12)
-                -------1------
-
--1- Status
- 0  Covered
- 1  Covered
-
- LINE       32
- SUB-EXPRESSION (count == 6'h18)
-                --------1-------
-
--1- Status
- 0  Covered
- 1  Covered
-
- LINE       33
- EXPRESSION (finish && (cmd == 8'h13) && (count == 6'h20))
-             ---1--    -------2------    --------3-------
-
--1- -2- -3- Status
- 0   1   1  Covered
- 1   0   1  Covered
- 1   1   0  Not Covered
- 1   1   1  Covered
-
- LINE       33
- SUB-EXPRESSION (cmd == 8'h13)
-                -------1------
-
--1- Status
- 0  Covered
- 1  Covered
-
- LINE       33
- SUB-EXPRESSION (count == 6'h20)
-                --------1-------
-
--1- Status
- 0  Covered
- 1  Covered
-
- LINE       34
- EXPRESSION (idle_commit && (cmd == 8'h20) && (count == 6'h10) && (addr < 8'h40) && entry_valid)
-             -----1-----    -------2------    --------3-------    -------4------    -----5-----
-
--1- -2- -3- -4- -5- Status
- 0   1   1   1   1  Covered
- 1   0   1   1   1  Not Covered
- 1   1   0   1   1  Not Covered
- 1   1   1   0   1  Not Covered
- 1   1   1   1   0  Covered
- 1   1   1   1   1  Covered
-
- LINE       34
- SUB-EXPRESSION (cmd == 8'h20)
-                -------1------
-
--1- Status
- 0  Covered
- 1  Covered
-
- LINE       34
- SUB-EXPRESSION (count == 6'h10)
-                --------1-------
-
--1- Status
- 0  Covered
- 1  Covered
-
- LINE       35
- EXPRESSION (finish && (cmd == 8'h21) && (count == 6'h08))
-             ---1--    -------2------    --------3-------
-
--1- -2- -3- Status
- 0   1   1  Covered
- 1   0   1  Covered
- 1   1   0  Not Covered
- 1   1   1  Covered
-
- LINE       35
- SUB-EXPRESSION (cmd == 8'h21)
-                -------1------
-
--1- Status
- 0  Covered
- 1  Covered
-
- LINE       35
- SUB-EXPRESSION (count == 6'h08)
-                --------1-------
-
--1- Status
- 0  Covered
- 1  Covered
-
- LINE       36
- EXPRESSION (idle_commit && (cmd == 8'h22) && (count == 6'h08))
-             -----1-----    -------2------    --------3-------
-
--1- -2- -3- Status
- 0   1   1  Covered
- 1   0   1  Covered
- 1   1   0  Not Covered
- 1   1   1  Covered
-
- LINE       36
- SUB-EXPRESSION (cmd == 8'h22)
-                -------1------
-
--1- Status
- 0  Covered
- 1  Covered
-
- LINE       36
- SUB-EXPRESSION (count == 6'h08)
-                --------1-------
-
--1- Status
- 0  Covered
- 1  Covered
-
- LINE       37
- EXPRESSION (idle_commit && (cmd == 8'h23) && (count == 6'h08))
-             -----1-----    -------2------    --------3-------
-
--1- -2- -3- Status
- 0   1   1  Covered
- 1   0   1  Covered
- 1   1   0  Not Covered
- 1   1   1  Covered
-
- LINE       37
- SUB-EXPRESSION (cmd == 8'h23)
-                -------1------
-
--1- Status
- 0  Covered
- 1  Covered
-
- LINE       37
- SUB-EXPRESSION (count == 6'h08)
-                --------1-------
-
--1- Status
- 0  Covered
- 1  Covered
-
- LINE       48
- EXPRESSION (active && sync[2])
-             ---1--    ---2---
-
--1- -2- Status
- 0   1  Covered
- 1   0  Covered
- 1   1  Covered
-
- LINE       49
- EXPRESSION (active && ((!sync[2])) && tx[23])
-             ---1--    ------2-----    ---3--
-
--1- -2- -3- Status
- 0   1   1  Not Covered
- 1   0   1  Not Covered
- 1   1   0  Covered
- 1   1   1  Covered
-
--------------------------------------------------------------------------------
-Toggle Coverage for Module : host_spi
-                Total Covered Percent 
-Totals          38    36      94.74   
-Total Bits      360   344     95.56   
-Total Bits 0->1 180   172     95.56   
-Total Bits 1->0 180   172     95.56   
-
-                              
-Ports          20  19  95.00  
-Port Bits      172 166 96.51  
-Port Bits 0->1 86  83  96.51  
-Port Bits 1->0 86  83  96.51  
-
-                                
-Signals          18  17  94.44  
-Signal Bits      188 178 94.68  
-Signal Bits 0->1 94  89  94.68  
-Signal Bits 1->0 94  89  94.68  
-
-Port Details
-              Toggle Toggle 1->0 Toggle 0->1 Direction 
-clk           Yes    Yes         Yes         INPUT     
-reset         Yes    Yes         Yes         INPUT     
-busy          Yes    Yes         Yes         INPUT     
-done          Yes    Yes         Yes         INPUT     
-entry_valid   Yes    Yes         Yes         INPUT     
-serial[2:0]   Yes    Yes         Yes         INPUT     
-code[7:0]     Yes    Yes         Yes         INPUT     
-rd[7:0]       Yes    Yes         Yes         INPUT     
-pc[5:0]       Yes    Yes         Yes         INPUT     
-miso          Yes    Yes         Yes         OUTPUT    
-start         Yes    Yes         Yes         OUTPUT    
-aborting      Yes    Yes         Yes         OUTPUT    
-clear         Yes    Yes         Yes         OUTPUT    
-invalidate    Yes    Yes         Yes         OUTPUT    
-ram_we        Yes    Yes         Yes         OUTPUT    
-host_we       Yes    Yes         Yes         OUTPUT    
-entry[5:0]    Yes    Yes         Yes         OUTPUT    
-host_idx[2:0] Yes    Yes         Yes         OUTPUT    
-data[31:0]    Yes    Yes         Yes         OUTPUT    
-flags[4:0]    Yes    Yes         Yes         OUTPUT    
-flags[7:5]    No     No          No          OUTPUT    
-
-Signal Details
-              Toggle Toggle 1->0 Toggle 0->1 
-cmd[7:0]      Yes    Yes         Yes         
-addr[7:0]     Yes    Yes         Yes         
-count[5:0]    Yes    Yes         Yes         
-occupied      Yes    Yes         Yes         
-err           Yes    Yes         Yes         
-finish        Yes    Yes         Yes         
-status[5:0]   Yes    Yes         Yes         
-status[7:6]   No     No          No          
-status[20:8]  Yes    Yes         Yes         
-status[23:21] No     No          No          
-idle_frame    Yes    Yes         Yes         
-idle_commit   Yes    Yes         Yes         
-read_ok       Yes    Yes         Yes         
-status_ok     Yes    Yes         Yes         
-meta[2:0]     Yes    Yes         Yes         
-sync[2:0]     Yes    Yes         Yes         
-cs            Yes    Yes         Yes         
-sck           Yes    Yes         Yes         
-active        Yes    Yes         Yes         
-tx[23:0]      Yes    Yes         Yes         
-byte_in[7:0]  Yes    Yes         Yes         
-
-
--------------------------------------------------------------------------------
-Branch Coverage for Module : host_spi
-         Line No. Total Covered Percent 
-Branches          18    17      94.44   
-IF       39       3     3       100.00  
-IF       55       15    14      93.33   
-
-
-39            if(reset || clear || start) err <= 0;
-              -1-  
-              ==>
-40            else if(finish && !(ram_we || host_we || read_ok || status_ok || aborting || invalidate))
-                   -2-  
-41              err <= 1;
-                ==>
-                MISSING_ELSE
-                ==>
-
-Branches:
-
--1- -2- Status  
-1   -   Covered 
-0   1   Covered 
-0   0   Covered 
-
-
-55            if(reset) begin
-              -1-  
-56              meta<=4; sync<=4; cs<=1; sck<=0;
-                ==>
-57              active<=0; count<=0; tx<=0; occupied<=0;
-58              cmd<=0; addr<=0; data<=0;
-59            end else if(sync[2]) active<=0;
-                       -2-  
-              ==>
-60            else if(cs) begin
-                   -3-  
-61              active<=1; occupied<=busy; count<=0;
-                ==>
-62              cmd<=0; addr<=0; data<=0; tx<=0;
-63            end else if(active) begin
-                       -4-  
-64              if(!sck && sync[0]) begin
-                -5-  
-65                // Saturate one bit beyond the maximum legal frame to prevent wrap.
-66                if(count<49) count<=count+1'b1;
-                  -6-  
-                  ==>
-                  MISSING_ELSE
-                  ==>
-67                data<={data[30:0],sync[1]};
-68                if(count==7) cmd<=byte_in;
-                  -7-  
-                  ==>
-                  MISSING_ELSE
-                  ==>
-69                if(count==15) addr<=byte_in;
-                  -8-  
-                  ==>
-                  MISSING_ELSE
-                  ==>
-70              end
-                MISSING_ELSE
-                ==>
-71              if(sck && !sync[0]) begin
-                -9-  
-72                if(count==8 && cmd==8'h13) tx<=status;
-                  -10-  
-                  ==>
-73                else if(count==16 && cmd==8'h12 && addr<8 && idle_frame) tx<={rd,16'b0};
-                       -11-  
-                  ==>
-74                else tx<={tx[22:0],1'b0};
-                  ==>
-75              end
-                MISSING_ELSE
-                ==>
-76            end
-              MISSING_ELSE
-              ==>
-
-Branches:
-
--1- -2- -3- -4- -5- -6- -7- -8- -9- -10- -11- Status      
-1   -   -   -   -   -   -   -   -   -    -    Covered     
-0   1   -   -   -   -   -   -   -   -    -    Covered     
-0   0   1   -   -   -   -   -   -   -    -    Covered     
-0   0   0   1   1   1   -   -   -   -    -    Covered     
-0   0   0   1   1   0   -   -   -   -    -    Covered     
-0   0   0   1   1   -   1   -   -   -    -    Covered     
-0   0   0   1   1   -   0   -   -   -    -    Covered     
-0   0   0   1   1   -   -   1   -   -    -    Covered     
-0   0   0   1   1   -   -   0   -   -    -    Covered     
-0   0   0   1   0   -   -   -   -   -    -    Covered     
-0   0   0   1   -   -   -   -   1   1    -    Covered     
-0   0   0   1   -   -   -   -   1   0    1    Covered     
-0   0   0   1   -   -   -   -   1   0    0    Covered     
-0   0   0   1   -   -   -   -   0   -    -    Covered     
-0   0   0   0   -   -   -   -   -   -    -    Not Covered 
-
-
--------------------------------------------------------------------------------
-===============================================================================
-Module Instance : tb_top.dut.host
-===============================================================================
-
-Instance :
-
-SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
- 95.12 100.00  90.48  95.56 --      94.44 --     
-
-
-Instance's subtree :
-
-SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
- 95.12 100.00  90.48  95.56 --      94.44 --     
-
-
-Module : 
-
-SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME     
- 95.12 100.00  90.48  95.56 --      94.44 --     host_spi 
-
-
-Parent : 
-
-SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME 
- 88.80 --      83.33  94.26 --     --     --     dut  
-
-
-Subtrees :
-
-
-no children
-----------------
-
-
--------------------------------------------------------------------------------
-Since this is the module's only instance, the coverage report is the same as for the module.
-===============================================================================
 Module : pf_sva
 ===============================================================================
 SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
- 95.95 100.00  91.18  88.57 --     100.00 100.00 
+ 96.21 100.00  91.18  89.86 --     100.00 100.00 
 
 Source File(s) : 
 
@@ -1328,7 +408,7 @@ Source File(s) :
 Module self-instances :
 
 SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME             
- 95.95 100.00  91.18  88.57 --     100.00 100.00 tb_top.dut.u_sva 
+ 96.21 100.00  91.18  89.86 --     100.00 100.00 tb_top.dut.u_sva 
 
 
 
@@ -1607,22 +687,22 @@ Event               0        0
 -------------------------------------------------------------------------------
 Toggle Coverage for Module : pf_sva
                 Total Covered Percent 
-Totals          48    40      83.33   
-Total Bits      700   620     88.57   
-Total Bits 0->1 350   309     88.29   
-Total Bits 1->0 350   311     88.86   
+Totals          48    41      85.42   
+Total Bits      700   629     89.86   
+Total Bits 0->1 350   313     89.43   
+Total Bits 1->0 350   316     90.29   
 
                               
-Ports          38  33  86.84  
-Port Bits      578 542 93.77  
-Port Bits 0->1 289 271 93.77  
-Port Bits 1->0 289 271 93.77  
+Ports          38  34  89.47  
+Port Bits      578 546 94.46  
+Port Bits 0->1 289 273 94.46  
+Port Bits 1->0 289 273 94.46  
 
                                
 Signals          10  7  70.00  
-Signal Bits      122 78 63.93  
-Signal Bits 0->1 61  38 62.30  
-Signal Bits 1->0 61  40 65.57  
+Signal Bits      122 83 68.03  
+Signal Bits 0->1 61  40 65.57  
+Signal Bits 1->0 61  43 70.49  
 
 Port Details
                 Toggle Toggle 1->0 Toggle 0->1 Direction 
@@ -1649,9 +729,7 @@ release_pins    Yes    Yes         Yes         INPUT
 illegal         Yes    Yes         Yes         INPUT     
 unsafe_mode     Yes    Yes         Yes         INPUT     
 waiting         Yes    Yes         Yes         INPUT     
-ins[17:0]       Yes    Yes         Yes         INPUT     
-ins[19:18]      No     No          No          INPUT     
-ins[31:20]      Yes    Yes         Yes         INPUT     
+ins[31:0]       Yes    Yes         Yes         INPUT     
 dout[7:0]       Yes    Yes         Yes         INPUT     
 oe[7:0]         Yes    Yes         Yes         INPUT     
 od[7:0]         Yes    Yes         Yes         INPUT     
@@ -1680,10 +758,12 @@ w_pc[5:0]         Yes    Yes         Yes
 w_target[7:0]     Yes    Yes         Yes         
 w_target[9:8]     No     Yes         No          
 w_target[11:10]   Yes    Yes         Yes         
-w_target[12]      No     Yes         No          
-w_target[23:13]   No     No          No          
-w_elapsed[14:0]   Yes    Yes         Yes         
-w_elapsed[23:15]  No     No          No          
+w_target[13:12]   No     Yes         No          
+w_target[15:14]   No     No          No          
+w_target[16]      Yes    Yes         Yes         
+w_target[23:17]   No     No          No          
+w_elapsed[15:0]   Yes    Yes         Yes         
+w_elapsed[23:16]  No     No          No          
 w_retire_ok_pulse Yes    Yes         Yes         
 w_retire_1_pulse  Yes    Yes         Yes         
 host_any_ok       Yes    Yes         Yes         
@@ -1811,22 +891,22 @@ Total            33    33        100.00  33                100.00
 Assertion Details
 
 Name                Attempts Real Successes Failures Incomplete 
-a10_halt_hold       7818784  111736         0        0          
-a11_miso_cs_and_rsv 7818784  7816498        0        0          
-a12_no_xz           7818784  7818759        0        0          
-a13_reject_busy     7818784  202            0        0          
-a13_reject_pure     7818784  12             0        0          
-a1_comb_oe_zero     207      207            0        0          
-a1_rst_sync_clear   7818784  2286           0        0          
-a2_fault_safe       7818784  91804          0        0          
-a3_busy_done_ready  7818784  7816498        0        0          
-a4_od_never_high    7818784  7816498        0        0          
-a5_no_host_mut_busy 7818784  675174         0        0          
-a6_no_core_idle     7818784  7141324        0        0          
-a7_no_issue_invalid 7818784  1              0        0          
-a8_wait_pc_left     7818784  664891         0        0          
-a9_wait_hold        661773   661773         0        0          
-a9_wait_retire_step 1777     1777           0        0          
+a10_halt_hold       8287128  123622         0        0          
+a11_miso_cs_and_rsv 8287128  8284815        0        0          
+a12_no_xz           8287128  8287102        0        0          
+a13_reject_busy     8287128  204            0        0          
+a13_reject_pure     8287128  34             0        0          
+a1_comb_oe_zero     214      214            0        0          
+a1_rst_sync_clear   8287128  2313           0        0          
+a2_fault_safe       8287128  130627         0        0          
+a3_busy_done_ready  8287128  8284815        0        0          
+a4_od_never_high    8287128  8284815        0        0          
+a5_no_host_mut_busy 8287128  750211         0        0          
+a6_no_core_idle     8287128  7534604        0        0          
+a7_no_issue_invalid 8287128  1              0        0          
+a8_wait_pc_left     8287128  739252         0        0          
+a9_wait_hold        735900   735900         0        0          
+a9_wait_retire_step 1810     1810           0        0          
 
 
 -------------------------------------------------------------------------------
@@ -1834,23 +914,23 @@ a9_wait_retire_step 1777     1777           0        0
 Cover Directives for Properties: Details
 
 Name                Attempts Matches Incomplete 
-c10_halt_hold       7818784  111733  4          
-c11_miso_high       7818784  23700   0          
-c11_miso_masked     7818784  665787  0          
-c12_no_xz           7818784  7818759 0          
-c13_reject_busy     7818784  202     0          
-c13_reject_idle     7818784  12      0          
-c1_rst_sync_clear   7818784  2286    0          
-c2_fault_safe       7818784  91804   0          
-c3_busy_seen        7818784  675174  0          
-c3_done_seen        7818784  111819  0          
-c4_od_active        7818784  77837   0          
-c5_host_fin_busy    7818784  209     0          
-c6_core_active      7818784  7921    0          
-c7_invalid_fetch    7818784  1       0          
-c8_wait_pc_left     7818784  664891  0          
-c9_wait_exact_multi 7818784  1758    0          
-c9_wait_exact_one   7818784  23      0          
+c10_halt_hold       8287128  123550  4          
+c11_miso_high       8287128  25581   0          
+c11_miso_masked     8287128  738188  0          
+c12_no_xz           8287128  8287102 0          
+c13_reject_busy     8287128  204     0          
+c13_reject_idle     8287128  34      0          
+c1_rst_sync_clear   8287128  2313    0          
+c2_fault_safe       8287128  130627  0          
+c3_busy_seen        8287128  750211  0          
+c3_done_seen        8287128  123713  0          
+c4_od_active        8287128  77837   0          
+c5_host_fin_busy    8287128  224     0          
+c6_core_active      8287128  8329    0          
+c7_invalid_fetch    8287128  1       0          
+c8_wait_pc_left     8287128  739252  0          
+c9_wait_exact_multi 8287128  1791    0          
+c9_wait_exact_one   8287128  23      0          
 
 
 -------------------------------------------------------------------------------
@@ -1861,25 +941,25 @@ Module Instance : tb_top.dut.u_sva
 Instance :
 
 SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
- 95.95 100.00  91.18  88.57 --     100.00 100.00 
+ 96.21 100.00  91.18  89.86 --     100.00 100.00 
 
 
 Instance's subtree :
 
 SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
- 95.95 100.00  91.18  88.57 --     100.00 100.00 
+ 96.21 100.00  91.18  89.86 --     100.00 100.00 
 
 
 Module : 
 
 SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME   
- 95.95 100.00  91.18  88.57 --     100.00 100.00 pf_sva 
+ 96.21 100.00  91.18  89.86 --     100.00 100.00 pf_sva 
 
 
 Parent : 
 
 SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME 
- 88.80 --      83.33  94.26 --     --     --     dut  
+ 97.61 --     100.00  95.22 --     --     --     dut  
 
 
 Subtrees :
@@ -1892,10 +972,840 @@ no children
 -------------------------------------------------------------------------------
 Since this is the module's only instance, the coverage report is the same as for the module.
 ===============================================================================
+Module : host_spi
+===============================================================================
+SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
+ 96.90 100.00  97.62  95.56 --      94.44 --     
+
+Source File(s) : 
+
+/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/../../src/host_spi.v
+
+Module self-instances :
+
+SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME            
+ 96.90 100.00  97.62  95.56 --      94.44 --     tb_top.dut.host 
+
+
+
+-------------------------------------------------------------------------------
+Line Coverage for Module : host_spi
+
+             Line No.   Total   Covered  Percent
+TOTAL                       45       45   100.00
+ALWAYS             39        4        4   100.00
+ALWAYS             51       41       41   100.00
+
+38                       always @(posedge clk) begin
+39         2/2             if(reset || clear || start) err <= 0;
+40         1/1             else if(finish && !(ram_we || host_we || read_ok || status_ok || aborting || invalidate))
+41         1/1               err <= 1;
+                        MISSING_ELSE
+42                       end
+43                      
+44                       reg [2:0] meta, sync;
+45                       reg cs, sck, active;
+46                       reg [23:0] tx;
+47                       wire [7:0] byte_in = {data[6:0],sync[1]};
+48                       assign finish = active && sync[2];
+49                       assign miso = active && !sync[2] && tx[23];
+50                       always @(posedge clk) begin
+51         1/1             meta <= serial;
+52         1/1             sync <= meta;
+53         1/1             cs <= sync[2];
+54         1/1             sck <= sync[0];
+55         1/1             if(reset) begin
+56         4/4               meta<=4; sync<=4; cs<=1; sck<=0;
+57         4/4               active<=0; count<=0; tx<=0; occupied<=0;
+58         3/3               cmd<=0; addr<=0; data<=0;
+59         2/2             end else if(sync[2]) active<=0;
+60         1/1             else if(cs) begin
+61         3/3               active<=1; occupied<=busy; count<=0;
+62         4/4               cmd<=0; addr<=0; data<=0; tx<=0;
+63         1/1             end else if(active) begin
+64         1/1               if(!sck && sync[0]) begin
+65                             // Saturate one bit beyond the maximum legal frame to prevent wrap.
+66         2/2                 if(count<49) count<=count+1'b1;
+                        MISSING_ELSE
+67         1/1                 data<={data[30:0],sync[1]};
+68         2/2                 if(count==7) cmd<=byte_in;
+                        MISSING_ELSE
+69         2/2                 if(count==15) addr<=byte_in;
+                        MISSING_ELSE
+70                           end
+                        MISSING_ELSE
+71         1/1               if(sck && !sync[0]) begin
+72         2/2                 if(count==8 && cmd==8'h13) tx<=status;
+73         2/2                 else if(count==16 && cmd==8'h12 && addr<8 && idle_frame) tx<={rd,16'b0};
+74         1/1                 else tx<={tx[22:0],1'b0};
+75                           end
+                        MISSING_ELSE
+76                         end
+                   ==>  MISSING_ELSE
+
+-------------------------------------------------------------------------------
+Cond Coverage for Module : host_spi
+
+               Total   Covered  Percent
+Conditions        126      123    97.62
+Logical           126      123    97.62
+Non-Logical         0        0
+Event               0        0
+
+ LINE       39
+ EXPRESSION (reset || clear || start)
+             --1--    --2--    --3--
+
+-1- -2- -3- Status
+ 0   0   0  Covered
+ 0   0   1  Covered
+ 0   1   0  Covered
+ 1   0   0  Covered
+
+ LINE       40
+ EXPRESSION (finish && ( ! (ram_we || host_we || read_ok || status_ok || aborting || invalidate) ))
+             ---1--    -------------------------------------2-------------------------------------
+
+-1- -2- Status
+ 0   1  Covered
+ 1   0  Covered
+ 1   1  Covered
+
+ LINE       40
+ SUB-EXPRESSION ( ! (ram_we || host_we || read_ok || status_ok || aborting || invalidate) )
+                    ----------------------------------1----------------------------------
+
+-1- Status
+ 0  Covered
+ 1  Covered
+
+ LINE       40
+ SUB-EXPRESSION (ram_we || host_we || read_ok || status_ok || aborting || invalidate)
+                 ---1--    ---2---    ---3---    ----4----    ----5---    -----6----
+
+-1- -2- -3- -4- -5- -6- Status
+ 0   0   0   0   0   0  Covered
+ 0   0   0   0   0   1  Covered
+ 0   0   0   0   1   0  Covered
+ 0   0   0   1   0   0  Covered
+ 0   0   1   0   0   0  Covered
+ 0   1   0   0   0   0  Covered
+ 1   0   0   0   0   0  Covered
+
+ LINE       64
+ EXPRESSION (((!sck)) && sync[0])
+             ----1---    ---2---
+
+-1- -2- Status
+ 0   1  Covered
+ 1   0  Covered
+ 1   1  Covered
+
+ LINE       68
+ EXPRESSION (count == 6'h07)
+            --------1-------
+
+-1- Status
+ 0  Covered
+ 1  Covered
+
+ LINE       69
+ EXPRESSION (count == 6'h0f)
+            --------1-------
+
+-1- Status
+ 0  Covered
+ 1  Covered
+
+ LINE       71
+ EXPRESSION (sck && ((!sync[0])))
+             -1-    ------2-----
+
+-1- -2- Status
+ 0   1  Covered
+ 1   0  Covered
+ 1   1  Covered
+
+ LINE       72
+ EXPRESSION ((count == 6'h08) && (cmd == 8'h13))
+             --------1-------    -------2------
+
+-1- -2- Status
+ 0   1  Covered
+ 1   0  Covered
+ 1   1  Covered
+
+ LINE       72
+ SUB-EXPRESSION (count == 6'h08)
+                --------1-------
+
+-1- Status
+ 0  Covered
+ 1  Covered
+
+ LINE       72
+ SUB-EXPRESSION (cmd == 8'h13)
+                -------1------
+
+-1- Status
+ 0  Covered
+ 1  Covered
+
+ LINE       73
+ EXPRESSION ((count == 6'h10) && (cmd == 8'h12) && (addr < 8'h08) && idle_frame)
+             --------1-------    -------2------    -------3------    -----4----
+
+-1- -2- -3- -4- Status
+ 0   1   1   1  Covered
+ 1   0   1   1  Covered
+ 1   1   0   1  Covered
+ 1   1   1   0  Covered
+ 1   1   1   1  Covered
+
+ LINE       73
+ SUB-EXPRESSION (count == 6'h10)
+                --------1-------
+
+-1- Status
+ 0  Covered
+ 1  Covered
+
+ LINE       73
+ SUB-EXPRESSION (cmd == 8'h12)
+                -------1------
+
+-1- Status
+ 0  Covered
+ 1  Covered
+
+ LINE       21
+ EXPRESSION (code != 8'b0)
+            -------1------
+
+-1- Status
+ 0  Covered
+ 1  Covered
+
+ LINE       28
+ EXPRESSION (((!occupied)) && ((!busy)))
+             ------1------    ----2----
+
+-1- -2- Status
+ 0   1  Covered
+ 1   0  Covered
+ 1   1  Covered
+
+ LINE       29
+ EXPRESSION (finish && idle_frame)
+             ---1--    -----2----
+
+-1- -2- Status
+ 0   1  Covered
+ 1   0  Covered
+ 1   1  Covered
+
+ LINE       30
+ EXPRESSION (idle_commit && (cmd == 8'h10) && (count == 6'h30) && (addr < 8'h40))
+             -----1-----    -------2------    --------3-------    -------4------
+
+-1- -2- -3- -4- Status
+ 0   1   1   1  Covered
+ 1   0   1   1  Not Covered
+ 1   1   0   1  Covered
+ 1   1   1   0  Covered
+ 1   1   1   1  Covered
+
+ LINE       30
+ SUB-EXPRESSION (cmd == 8'h10)
+                -------1------
+
+-1- Status
+ 0  Covered
+ 1  Covered
+
+ LINE       30
+ SUB-EXPRESSION (count == 6'h30)
+                --------1-------
+
+-1- Status
+ 0  Covered
+ 1  Covered
+
+ LINE       31
+ EXPRESSION (idle_commit && (cmd == 8'h11) && (count == 6'h18) && (addr < 8'h08))
+             -----1-----    -------2------    --------3-------    -------4------
+
+-1- -2- -3- -4- Status
+ 0   1   1   1  Covered
+ 1   0   1   1  Covered
+ 1   1   0   1  Covered
+ 1   1   1   0  Covered
+ 1   1   1   1  Covered
+
+ LINE       31
+ SUB-EXPRESSION (cmd == 8'h11)
+                -------1------
+
+-1- Status
+ 0  Covered
+ 1  Covered
+
+ LINE       31
+ SUB-EXPRESSION (count == 6'h18)
+                --------1-------
+
+-1- Status
+ 0  Covered
+ 1  Covered
+
+ LINE       32
+ EXPRESSION (idle_commit && (cmd == 8'h12) && (count == 6'h18) && (addr < 8'h08))
+             -----1-----    -------2------    --------3-------    -------4------
+
+-1- -2- -3- -4- Status
+ 0   1   1   1  Covered
+ 1   0   1   1  Covered
+ 1   1   0   1  Covered
+ 1   1   1   0  Covered
+ 1   1   1   1  Covered
+
+ LINE       32
+ SUB-EXPRESSION (cmd == 8'h12)
+                -------1------
+
+-1- Status
+ 0  Covered
+ 1  Covered
+
+ LINE       32
+ SUB-EXPRESSION (count == 6'h18)
+                --------1-------
+
+-1- Status
+ 0  Covered
+ 1  Covered
+
+ LINE       33
+ EXPRESSION (finish && (cmd == 8'h13) && (count == 6'h20))
+             ---1--    -------2------    --------3-------
+
+-1- -2- -3- Status
+ 0   1   1  Covered
+ 1   0   1  Covered
+ 1   1   0  Covered
+ 1   1   1  Covered
+
+ LINE       33
+ SUB-EXPRESSION (cmd == 8'h13)
+                -------1------
+
+-1- Status
+ 0  Covered
+ 1  Covered
+
+ LINE       33
+ SUB-EXPRESSION (count == 6'h20)
+                --------1-------
+
+-1- Status
+ 0  Covered
+ 1  Covered
+
+ LINE       34
+ EXPRESSION (idle_commit && (cmd == 8'h20) && (count == 6'h10) && (addr < 8'h40) && entry_valid)
+             -----1-----    -------2------    --------3-------    -------4------    -----5-----
+
+-1- -2- -3- -4- -5- Status
+ 0   1   1   1   1  Covered
+ 1   0   1   1   1  Not Covered
+ 1   1   0   1   1  Covered
+ 1   1   1   0   1  Covered
+ 1   1   1   1   0  Covered
+ 1   1   1   1   1  Covered
+
+ LINE       34
+ SUB-EXPRESSION (cmd == 8'h20)
+                -------1------
+
+-1- Status
+ 0  Covered
+ 1  Covered
+
+ LINE       34
+ SUB-EXPRESSION (count == 6'h10)
+                --------1-------
+
+-1- Status
+ 0  Covered
+ 1  Covered
+
+ LINE       35
+ EXPRESSION (finish && (cmd == 8'h21) && (count == 6'h08))
+             ---1--    -------2------    --------3-------
+
+-1- -2- -3- Status
+ 0   1   1  Covered
+ 1   0   1  Covered
+ 1   1   0  Covered
+ 1   1   1  Covered
+
+ LINE       35
+ SUB-EXPRESSION (cmd == 8'h21)
+                -------1------
+
+-1- Status
+ 0  Covered
+ 1  Covered
+
+ LINE       35
+ SUB-EXPRESSION (count == 6'h08)
+                --------1-------
+
+-1- Status
+ 0  Covered
+ 1  Covered
+
+ LINE       36
+ EXPRESSION (idle_commit && (cmd == 8'h22) && (count == 6'h08))
+             -----1-----    -------2------    --------3-------
+
+-1- -2- -3- Status
+ 0   1   1  Covered
+ 1   0   1  Covered
+ 1   1   0  Covered
+ 1   1   1  Covered
+
+ LINE       36
+ SUB-EXPRESSION (cmd == 8'h22)
+                -------1------
+
+-1- Status
+ 0  Covered
+ 1  Covered
+
+ LINE       36
+ SUB-EXPRESSION (count == 6'h08)
+                --------1-------
+
+-1- Status
+ 0  Covered
+ 1  Covered
+
+ LINE       37
+ EXPRESSION (idle_commit && (cmd == 8'h23) && (count == 6'h08))
+             -----1-----    -------2------    --------3-------
+
+-1- -2- -3- Status
+ 0   1   1  Covered
+ 1   0   1  Covered
+ 1   1   0  Covered
+ 1   1   1  Covered
+
+ LINE       37
+ SUB-EXPRESSION (cmd == 8'h23)
+                -------1------
+
+-1- Status
+ 0  Covered
+ 1  Covered
+
+ LINE       37
+ SUB-EXPRESSION (count == 6'h08)
+                --------1-------
+
+-1- Status
+ 0  Covered
+ 1  Covered
+
+ LINE       48
+ EXPRESSION (active && sync[2])
+             ---1--    ---2---
+
+-1- -2- Status
+ 0   1  Covered
+ 1   0  Covered
+ 1   1  Covered
+
+ LINE       49
+ EXPRESSION (active && ((!sync[2])) && tx[23])
+             ---1--    ------2-----    ---3--
+
+-1- -2- -3- Status
+ 0   1   1  Not Covered
+ 1   0   1  Covered
+ 1   1   0  Covered
+ 1   1   1  Covered
+
+-------------------------------------------------------------------------------
+Toggle Coverage for Module : host_spi
+                Total Covered Percent 
+Totals          38    36      94.74   
+Total Bits      360   344     95.56   
+Total Bits 0->1 180   172     95.56   
+Total Bits 1->0 180   172     95.56   
+
+                              
+Ports          20  19  95.00  
+Port Bits      172 166 96.51  
+Port Bits 0->1 86  83  96.51  
+Port Bits 1->0 86  83  96.51  
+
+                                
+Signals          18  17  94.44  
+Signal Bits      188 178 94.68  
+Signal Bits 0->1 94  89  94.68  
+Signal Bits 1->0 94  89  94.68  
+
+Port Details
+              Toggle Toggle 1->0 Toggle 0->1 Direction 
+clk           Yes    Yes         Yes         INPUT     
+reset         Yes    Yes         Yes         INPUT     
+busy          Yes    Yes         Yes         INPUT     
+done          Yes    Yes         Yes         INPUT     
+entry_valid   Yes    Yes         Yes         INPUT     
+serial[2:0]   Yes    Yes         Yes         INPUT     
+code[7:0]     Yes    Yes         Yes         INPUT     
+rd[7:0]       Yes    Yes         Yes         INPUT     
+pc[5:0]       Yes    Yes         Yes         INPUT     
+miso          Yes    Yes         Yes         OUTPUT    
+start         Yes    Yes         Yes         OUTPUT    
+aborting      Yes    Yes         Yes         OUTPUT    
+clear         Yes    Yes         Yes         OUTPUT    
+invalidate    Yes    Yes         Yes         OUTPUT    
+ram_we        Yes    Yes         Yes         OUTPUT    
+host_we       Yes    Yes         Yes         OUTPUT    
+entry[5:0]    Yes    Yes         Yes         OUTPUT    
+host_idx[2:0] Yes    Yes         Yes         OUTPUT    
+data[31:0]    Yes    Yes         Yes         OUTPUT    
+flags[4:0]    Yes    Yes         Yes         OUTPUT    
+flags[7:5]    No     No          No          OUTPUT    
+
+Signal Details
+              Toggle Toggle 1->0 Toggle 0->1 
+cmd[7:0]      Yes    Yes         Yes         
+addr[7:0]     Yes    Yes         Yes         
+count[5:0]    Yes    Yes         Yes         
+occupied      Yes    Yes         Yes         
+err           Yes    Yes         Yes         
+finish        Yes    Yes         Yes         
+status[5:0]   Yes    Yes         Yes         
+status[7:6]   No     No          No          
+status[20:8]  Yes    Yes         Yes         
+status[23:21] No     No          No          
+idle_frame    Yes    Yes         Yes         
+idle_commit   Yes    Yes         Yes         
+read_ok       Yes    Yes         Yes         
+status_ok     Yes    Yes         Yes         
+meta[2:0]     Yes    Yes         Yes         
+sync[2:0]     Yes    Yes         Yes         
+cs            Yes    Yes         Yes         
+sck           Yes    Yes         Yes         
+active        Yes    Yes         Yes         
+tx[23:0]      Yes    Yes         Yes         
+byte_in[7:0]  Yes    Yes         Yes         
+
+
+-------------------------------------------------------------------------------
+Branch Coverage for Module : host_spi
+         Line No. Total Covered Percent 
+Branches          18    17      94.44   
+IF       39       3     3       100.00  
+IF       55       15    14      93.33   
+
+
+39            if(reset || clear || start) err <= 0;
+              -1-  
+              ==>
+40            else if(finish && !(ram_we || host_we || read_ok || status_ok || aborting || invalidate))
+                   -2-  
+41              err <= 1;
+                ==>
+                MISSING_ELSE
+                ==>
+
+Branches:
+
+-1- -2- Status  
+1   -   Covered 
+0   1   Covered 
+0   0   Covered 
+
+
+55            if(reset) begin
+              -1-  
+56              meta<=4; sync<=4; cs<=1; sck<=0;
+                ==>
+57              active<=0; count<=0; tx<=0; occupied<=0;
+58              cmd<=0; addr<=0; data<=0;
+59            end else if(sync[2]) active<=0;
+                       -2-  
+              ==>
+60            else if(cs) begin
+                   -3-  
+61              active<=1; occupied<=busy; count<=0;
+                ==>
+62              cmd<=0; addr<=0; data<=0; tx<=0;
+63            end else if(active) begin
+                       -4-  
+64              if(!sck && sync[0]) begin
+                -5-  
+65                // Saturate one bit beyond the maximum legal frame to prevent wrap.
+66                if(count<49) count<=count+1'b1;
+                  -6-  
+                  ==>
+                  MISSING_ELSE
+                  ==>
+67                data<={data[30:0],sync[1]};
+68                if(count==7) cmd<=byte_in;
+                  -7-  
+                  ==>
+                  MISSING_ELSE
+                  ==>
+69                if(count==15) addr<=byte_in;
+                  -8-  
+                  ==>
+                  MISSING_ELSE
+                  ==>
+70              end
+                MISSING_ELSE
+                ==>
+71              if(sck && !sync[0]) begin
+                -9-  
+72                if(count==8 && cmd==8'h13) tx<=status;
+                  -10-  
+                  ==>
+73                else if(count==16 && cmd==8'h12 && addr<8 && idle_frame) tx<={rd,16'b0};
+                       -11-  
+                  ==>
+74                else tx<={tx[22:0],1'b0};
+                  ==>
+75              end
+                MISSING_ELSE
+                ==>
+76            end
+              MISSING_ELSE
+              ==>
+
+Branches:
+
+-1- -2- -3- -4- -5- -6- -7- -8- -9- -10- -11- Status      
+1   -   -   -   -   -   -   -   -   -    -    Covered     
+0   1   -   -   -   -   -   -   -   -    -    Covered     
+0   0   1   -   -   -   -   -   -   -    -    Covered     
+0   0   0   1   1   1   -   -   -   -    -    Covered     
+0   0   0   1   1   0   -   -   -   -    -    Covered     
+0   0   0   1   1   -   1   -   -   -    -    Covered     
+0   0   0   1   1   -   0   -   -   -    -    Covered     
+0   0   0   1   1   -   -   1   -   -    -    Covered     
+0   0   0   1   1   -   -   0   -   -    -    Covered     
+0   0   0   1   0   -   -   -   -   -    -    Covered     
+0   0   0   1   -   -   -   -   1   1    -    Covered     
+0   0   0   1   -   -   -   -   1   0    1    Covered     
+0   0   0   1   -   -   -   -   1   0    0    Covered     
+0   0   0   1   -   -   -   -   0   -    -    Covered     
+0   0   0   0   -   -   -   -   -   -    -    Not Covered 
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Module Instance : tb_top.dut.host
+===============================================================================
+
+Instance :
+
+SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
+ 96.90 100.00  97.62  95.56 --      94.44 --     
+
+
+Instance's subtree :
+
+SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
+ 96.90 100.00  97.62  95.56 --      94.44 --     
+
+
+Module : 
+
+SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME     
+ 96.90 100.00  97.62  95.56 --      94.44 --     host_spi 
+
+
+Parent : 
+
+SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME 
+ 97.61 --     100.00  95.22 --     --     --     dut  
+
+
+Subtrees :
+
+
+no children
+----------------
+
+
+-------------------------------------------------------------------------------
+Since this is the module's only instance, the coverage report is the same as for the module.
+===============================================================================
+Module : tt_um_mohanapriyan_protocolforge
+===============================================================================
+SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
+ 97.61 --     100.00  95.22 --     --     --     
+
+Source File(s) : 
+
+/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/../../src/tt_um_mohanapriyan_protocolforge.v
+
+Module self-instances :
+
+SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME       
+ 97.61 --     100.00  95.22 --     --     --     tb_top.dut 
+
+
+
+-------------------------------------------------------------------------------
+Cond Coverage for Module : tt_um_mohanapriyan_protocolforge
+
+               Total   Covered  Percent
+Conditions          6        6   100.00
+Logical             6        6   100.00
+Non-Logical         0        0
+Event               0        0
+
+ LINE       20
+ EXPRESSION (((!rst_n)) || ((!ena)))
+             -----1----    ----2---
+
+-1- -2- Status
+ 0   0  Covered
+ 0   1  Covered
+ 1   0  Covered
+
+ LINE       28
+ SUB-EXPRESSION (miso & ((~ui_in[2])))
+                 --1-   ------2------
+
+-1- -2- Status
+ 0   1  Covered
+ 1   0  Covered
+ 1   1  Covered
+
+-------------------------------------------------------------------------------
+Toggle Coverage for Module : tt_um_mohanapriyan_protocolforge
+                Total Covered Percent 
+Totals          39    36      92.31   
+Total Bits      418   398     95.22   
+Total Bits 0->1 209   199     95.22   
+Total Bits 1->0 209   199     95.22   
+
+                            
+Ports          8  6  75.00  
+Port Bits      86 72 83.72  
+Port Bits 0->1 43 36 83.72  
+Port Bits 1->0 43 36 83.72  
+
+                                
+Signals          31  30  96.77  
+Signal Bits      332 326 98.19  
+Signal Bits 0->1 166 163 98.19  
+Signal Bits 1->0 166 163 98.19  
+
+Port Details
+             Toggle Toggle 1->0 Toggle 0->1 Direction 
+ui_in[2:0]   Yes    Yes         Yes         INPUT     
+ui_in[7:3]   No     No          No          INPUT     
+uo_out[5:0]  Yes    Yes         Yes         OUTPUT    
+uo_out[7:6]  No     No          No          OUTPUT    
+uio_in[7:0]  Yes    Yes         Yes         INPUT     
+uio_out[7:0] Yes    Yes         Yes         OUTPUT    
+uio_oe[7:0]  Yes    Yes         Yes         OUTPUT    
+ena          Yes    Yes         Yes         INPUT     
+clk          Yes    Yes         Yes         INPUT     
+rst_n        Yes    Yes         Yes         INPUT     
+
+Signal Details
+              Toggle Toggle 1->0 Toggle 0->1 
+reset         Yes    Yes         Yes         
+busy          Yes    Yes         Yes         
+done          Yes    Yes         Yes         
+start         Yes    Yes         Yes         
+aborting      Yes    Yes         Yes         
+clear         Yes    Yes         Yes         
+invalidate    Yes    Yes         Yes         
+ram_we        Yes    Yes         Yes         
+host_we       Yes    Yes         Yes         
+loaded        Yes    Yes         Yes         
+entry_valid   Yes    Yes         Yes         
+core_we       Yes    Yes         Yes         
+issue         Yes    Yes         Yes         
+release_pins  Yes    Yes         Yes         
+unsafe_mode   Yes    Yes         Yes         
+miso          Yes    Yes         Yes         
+r[2:0]        Yes    Yes         Yes         
+host_idx[2:0] Yes    Yes         Yes         
+op[3:0]       Yes    Yes         Yes         
+entry[5:0]    Yes    Yes         Yes         
+pc[5:0]       Yes    Yes         Yes         
+flags[4:0]    Yes    Yes         Yes         
+flags[7:5]    No     No          No          
+code[7:0]     Yes    Yes         Yes         
+rd[7:0]       Yes    Yes         Yes         
+x[7:0]        Yes    Yes         Yes         
+result[7:0]   Yes    Yes         Yes         
+pads[7:0]     Yes    Yes         Yes         
+io_mask[7:0]  Yes    Yes         Yes         
+io_value[7:0] Yes    Yes         Yes         
+data[31:0]    Yes    Yes         Yes         
+ins[31:0]     Yes    Yes         Yes         
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Module Instance : tb_top.dut
+===============================================================================
+
+Instance :
+
+SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
+ 97.61 --     100.00  95.22 --     --     --     
+
+
+Instance's subtree :
+
+SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
+ 98.44 100.00  98.13  95.11 --      98.96 100.00 
+
+
+Module : 
+
+SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME                             
+ 97.61 --     100.00  95.22 --     --     --     tt_um_mohanapriyan_protocolforge 
+
+
+Parent : 
+
+SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME   
+ 47.01  68.00 --      44.44 --      28.57 --     tb_top 
+
+
+Subtrees :
+
+SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME      
+ 99.18 100.00 100.00  96.70 --     100.00 --     engine    
+100.00 100.00 100.00 100.00 --     100.00 --     gpio      
+ 96.90 100.00  97.62  95.56 --      94.44 --     host      
+100.00 100.00 100.00 100.00 --     100.00 --     memory    
+100.00 100.00 --     100.00 --     100.00 --     registers 
+ 97.68 --     100.00  95.36 --     --     --     u_probe   
+ 96.21 100.00  91.18  89.86 --     100.00 100.00 u_sva     
+
+
+
+-------------------------------------------------------------------------------
+Since this is the module's only instance, the coverage report is the same as for the module.
+===============================================================================
 Module : pf_probe_if
 ===============================================================================
 SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
- 97.39 --     100.00  94.78 --     --     --     
+ 97.68 --     100.00  95.36 --     --     --     
 
 Source File(s) : 
 
@@ -1904,7 +1814,7 @@ Source File(s) :
 Module self-instances :
 
 SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME               
- 97.39 --     100.00  94.78 --     --     --     tb_top.dut.u_probe 
+ 97.68 --     100.00  95.36 --     --     --     tb_top.dut.u_probe 
 
 
 
@@ -1935,16 +1845,16 @@ Event               0        0
 -------------------------------------------------------------------------------
 Toggle Coverage for Module : pf_probe_if
                 Total Covered Percent 
-Totals          52    47      90.38   
-Total Bits      690   654     94.78   
-Total Bits 0->1 345   327     94.78   
-Total Bits 1->0 345   327     94.78   
+Totals          52    48      92.31   
+Total Bits      690   658     95.36   
+Total Bits 0->1 345   329     95.36   
+Total Bits 1->0 345   329     95.36   
 
                               
-Ports          51  46  90.20  
-Port Bits      688 652 94.77  
-Port Bits 0->1 344 326 94.77  
-Port Bits 1->0 344 326 94.77  
+Ports          51  47  92.16  
+Port Bits      688 656 95.35  
+Port Bits 0->1 344 328 95.35  
+Port Bits 1->0 344 328 95.35  
 
                             
 Signals          1 1 100.00 
@@ -1980,9 +1890,7 @@ illegal         Yes    Yes         Yes         INPUT
 unsafe_mode     Yes    Yes         Yes         INPUT     
 waiting         Yes    Yes         Yes         INPUT     
 taken           Yes    Yes         Yes         INPUT     
-ins[17:0]       Yes    Yes         Yes         INPUT     
-ins[19:18]      No     No          No          INPUT     
-ins[31:20]      Yes    Yes         Yes         INPUT     
+ins[31:0]       Yes    Yes         Yes         INPUT     
 reason[7:0]     Yes    Yes         Yes         INPUT     
 rf_flat[63:0]   Yes    Yes         Yes         INPUT     
 dout[7:0]       Yes    Yes         Yes         INPUT     
@@ -2025,25 +1933,25 @@ Module Instance : tb_top.dut.u_probe
 Instance :
 
 SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
- 97.39 --     100.00  94.78 --     --     --     
+ 97.68 --     100.00  95.36 --     --     --     
 
 
 Instance's subtree :
 
 SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
- 97.39 --     100.00  94.78 --     --     --     
+ 97.68 --     100.00  95.36 --     --     --     
 
 
 Module : 
 
 SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME        
- 97.39 --     100.00  94.78 --     --     --     pf_probe_if 
+ 97.68 --     100.00  95.36 --     --     --     pf_probe_if 
 
 
 Parent : 
 
 SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME 
- 88.80 --      83.33  94.26 --     --     --     dut  
+ 97.61 --     100.00  95.22 --     --     --     dut  
 
 
 Subtrees :
@@ -2059,7 +1967,7 @@ Since this is the module's only instance, the coverage report is the same as for
 Module : protocol_engine
 ===============================================================================
 SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
- 98.24 100.00  98.45  94.51 --     100.00 --     
+ 99.18 100.00 100.00  96.70 --     100.00 --     
 
 Source File(s) : 
 
@@ -2068,7 +1976,7 @@ Source File(s) :
 Module self-instances :
 
 SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME              
- 98.24 100.00  98.45  94.51 --     100.00 --     tb_top.dut.engine 
+ 99.18 100.00 100.00  96.70 --     100.00 --     tb_top.dut.engine 
 
 
 
@@ -2163,8 +2071,8 @@ ALWAYS             74       22       22   100.00
 Cond Coverage for Module : protocol_engine
 
                Total   Covered  Percent
-Conditions        129      127    98.45
-Logical           129      127    98.45
+Conditions        129      129   100.00
+Logical           129      129   100.00
 Non-Logical         0        0
 Event               0        0
 
@@ -2175,7 +2083,7 @@ Event               0        0
 -1- -2- Status
  0   0  Covered
  0   1  Covered
- 1   0  Not Covered
+ 1   0  Covered
 
  LINE       50
  EXPRESSION (illegal || unsafe_mode)
@@ -2227,7 +2135,7 @@ Event               0        0
 -1- -2- -3- -4- Status
  0   1   1   1  Covered
  1   0   1   1  Covered
- 1   1   0   1  Not Covered
+ 1   1   0   1  Covered
  1   1   1   0  Covered
  1   1   1   1  Covered
 
@@ -2612,22 +2520,22 @@ Event               0        0
 -------------------------------------------------------------------------------
 Toggle Coverage for Module : protocol_engine
                 Total Covered Percent 
-Totals          32    29      90.62   
-Total Bits      364   344     94.51   
-Total Bits 0->1 182   172     94.51   
-Total Bits 1->0 182   172     94.51   
+Totals          32    31      96.88   
+Total Bits      364   352     96.70   
+Total Bits 0->1 182   176     96.70   
+Total Bits 1->0 182   176     96.70   
 
                               
-Ports          23  22  95.65  
-Port Bits      222 218 98.20  
-Port Bits 0->1 111 109 98.20  
-Port Bits 1->0 111 109 98.20  
+Ports          23  23  100.00 
+Port Bits      222 222 100.00 
+Port Bits 0->1 111 111 100.00 
+Port Bits 1->0 111 111 100.00 
 
                                 
-Signals          9   7   77.78  
-Signal Bits      142 126 88.73  
-Signal Bits 0->1 71  63  88.73  
-Signal Bits 1->0 71  63  88.73  
+Signals          9   8   88.89  
+Signal Bits      142 130 91.55  
+Signal Bits 0->1 71  65  91.55  
+Signal Bits 1->0 71  65  91.55  
 
 Port Details
               Toggle Toggle 1->0 Toggle 0->1 Direction 
@@ -2639,9 +2547,7 @@ clear         Yes    Yes         Yes         INPUT
 loaded        Yes    Yes         Yes         INPUT     
 unsafe_mode   Yes    Yes         Yes         INPUT     
 entry[5:0]    Yes    Yes         Yes         INPUT     
-ins[17:0]     Yes    Yes         Yes         INPUT     
-ins[19:18]    No     No          No          INPUT     
-ins[31:20]    Yes    Yes         Yes         INPUT     
+ins[31:0]     Yes    Yes         Yes         INPUT     
 x[7:0]        Yes    Yes         Yes         INPUT     
 pads[7:0]     Yes    Yes         Yes         INPUT     
 pc[5:0]       Yes    Yes         Yes         OUTPUT    
@@ -2658,19 +2564,17 @@ io_mask[7:0]  Yes    Yes         Yes         OUTPUT
 io_value[7:0] Yes    Yes         Yes         OUTPUT    
 
 Signal Details
-             Toggle Toggle 1->0 Toggle 0->1 
-left[17:0]   Yes    Yes         Yes         
-left[23:18]  No     No          No          
-pin[2:0]     Yes    Yes         Yes         
-imm[7:0]     Yes    Yes         Yes         
-match        Yes    Yes         Yes         
-ticks[17:0]  Yes    Yes         Yes         
-ticks[19:18] No     No          No          
-ticks[23:20] Yes    Yes         Yes         
-illegal      Yes    Yes         Yes         
-taken        Yes    Yes         Yes         
-waiting      Yes    Yes         Yes         
-reason[7:0]  Yes    Yes         Yes         
+            Toggle Toggle 1->0 Toggle 0->1 
+left[17:0]  Yes    Yes         Yes         
+left[23:18] No     No          No          
+pin[2:0]    Yes    Yes         Yes         
+imm[7:0]    Yes    Yes         Yes         
+match       Yes    Yes         Yes         
+ticks[23:0] Yes    Yes         Yes         
+illegal     Yes    Yes         Yes         
+taken       Yes    Yes         Yes         
+waiting     Yes    Yes         Yes         
+reason[7:0] Yes    Yes         Yes         
 
 
 -------------------------------------------------------------------------------
@@ -2902,25 +2806,25 @@ Module Instance : tb_top.dut.engine
 Instance :
 
 SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
- 98.24 100.00  98.45  94.51 --     100.00 --     
+ 99.18 100.00 100.00  96.70 --     100.00 --     
 
 
 Instance's subtree :
 
 SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
- 98.24 100.00  98.45  94.51 --     100.00 --     
+ 99.18 100.00 100.00  96.70 --     100.00 --     
 
 
 Module : 
 
 SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME            
- 98.24 100.00  98.45  94.51 --     100.00 --     protocol_engine 
+ 99.18 100.00 100.00  96.70 --     100.00 --     protocol_engine 
 
 
 Parent : 
 
 SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME 
- 88.80 --      83.33  94.26 --     --     --     dut  
+ 97.61 --     100.00  95.22 --     --     --     dut  
 
 
 Subtrees :
@@ -2933,149 +2837,81 @@ no children
 -------------------------------------------------------------------------------
 Since this is the module's only instance, the coverage report is the same as for the module.
 ===============================================================================
-Module : program_ram
+Module : gpio_if
 ===============================================================================
 SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
- 99.66 100.00 100.00  98.63 --     100.00 --     
+100.00 --     --     100.00 --     --     --     
 
 Source File(s) : 
 
-/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/../../src/program_ram.v
+/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/../tb/gpio_if.sv
 
 Module self-instances :
 
-SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME              
- 99.66 100.00 100.00  98.63 --     100.00 --     tb_top.dut.memory 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME          
+100.00 --     --     100.00 --     --     --     tb_top.gpio_i 
 
 
 
 -------------------------------------------------------------------------------
-Line Coverage for Module : program_ram
-
-             Line No.   Total   Covered  Percent
-TOTAL                        5        5   100.00
-ALWAYS             16        5        5   100.00
-
-15                       always @(posedge clk) begin
-16         2/2             if(reset || invalidate) valid <= 0;
-17         1/1             else if(ram_we) begin
-18         1/1               ram[entry] <= data;
-19         1/1               valid[entry] <= 1;
-20                         end
-                        MISSING_ELSE
-
--------------------------------------------------------------------------------
-Cond Coverage for Module : program_ram
-
-               Total   Covered  Percent
-Conditions          3        3   100.00
-Logical             3        3   100.00
-Non-Logical         0        0
-Event               0        0
-
- LINE       16
- EXPRESSION (reset || invalidate)
-             --1--    -----2----
-
--1- -2- Status
- 0   0  Covered
- 0   1  Covered
- 1   0  Covered
-
--------------------------------------------------------------------------------
-Toggle Coverage for Module : program_ram
+Toggle Coverage for Module : gpio_if
                 Total Covered Percent 
-Totals          11    10      90.91   
-Total Bits      292   288     98.63   
-Total Bits 0->1 146   144     98.63   
-Total Bits 1->0 146   144     98.63   
+Totals          5     5       100.00  
+Total Bits      66    66      100.00  
+Total Bits 0->1 33    33      100.00  
+Total Bits 1->0 33    33      100.00  
+
+                          
+Ports          1 1 100.00 
+Port Bits      2 2 100.00 
+Port Bits 0->1 1 1 100.00 
+Port Bits 1->0 1 1 100.00 
 
                               
-Ports          10  9   90.00  
-Port Bits      164 160 97.56  
-Port Bits 0->1 82  80  97.56  
-Port Bits 1->0 82  80  97.56  
-
-                                
-Signals          1   1   100.00 
-Signal Bits      128 128 100.00 
-Signal Bits 0->1 64  64  100.00 
-Signal Bits 1->0 64  64  100.00 
+Signals          4  4  100.00 
+Signal Bits      64 64 100.00 
+Signal Bits 0->1 32 32 100.00 
+Signal Bits 1->0 32 32 100.00 
 
 Port Details
-            Toggle Toggle 1->0 Toggle 0->1 Direction 
-clk         Yes    Yes         Yes         INPUT     
-reset       Yes    Yes         Yes         INPUT     
-invalidate  Yes    Yes         Yes         INPUT     
-ram_we      Yes    Yes         Yes         INPUT     
-pc[5:0]     Yes    Yes         Yes         INPUT     
-entry[5:0]  Yes    Yes         Yes         INPUT     
-data[31:0]  Yes    Yes         Yes         INPUT     
-ins[17:0]   Yes    Yes         Yes         OUTPUT    
-ins[19:18]  No     No          No          OUTPUT    
-ins[31:20]  Yes    Yes         Yes         OUTPUT    
-loaded      Yes    Yes         Yes         OUTPUT    
-entry_valid Yes    Yes         Yes         OUTPUT    
+    Toggle Toggle 1->0 Toggle 0->1 Direction 
+clk Yes    Yes         Yes         INPUT     
 
 Signal Details
-            Toggle Toggle 1->0 Toggle 0->1 
-valid[63:0] Yes    Yes         Yes         
-
-
--------------------------------------------------------------------------------
-Branch Coverage for Module : program_ram
-         Line No. Total Covered Percent 
-Branches          3     3       100.00  
-IF       16       3     3       100.00  
-
-
-16            if(reset || invalidate) valid <= 0;
-              -1-  
-              ==>
-17            else if(ram_we) begin
-                   -2-  
-18              ram[entry] <= data;
-                ==>
-19              valid[entry] <= 1;
-20            end
-              MISSING_ELSE
-              ==>
-
-Branches:
-
--1- -2- Status  
-1   -   Covered 
-0   1   Covered 
-0   0   Covered 
+             Toggle Toggle 1->0 Toggle 0->1 
+uio_out[7:0] Yes    Yes         Yes         
+uio_oe[7:0]  Yes    Yes         Yes         
+ext_drv[7:0] Yes    Yes         Yes         
+bus[7:0]     Yes    Yes         Yes         
 
 
 -------------------------------------------------------------------------------
 ===============================================================================
-Module Instance : tb_top.dut.memory
+Module Instance : tb_top.gpio_i
 ===============================================================================
 
 Instance :
 
 SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
- 99.66 100.00 100.00  98.63 --     100.00 --     
+100.00 --     --     100.00 --     --     --     
 
 
 Instance's subtree :
 
 SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
- 99.66 100.00 100.00  98.63 --     100.00 --     
+100.00 --     --     100.00 --     --     --     
 
 
 Module : 
 
-SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME        
- 99.66 100.00 100.00  98.63 --     100.00 --     program_ram 
+SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME    
+100.00 --     --     100.00 --     --     --     gpio_if 
 
 
 Parent : 
 
-SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME 
- 88.80 --      83.33  94.26 --     --     --     dut  
+SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME   
+ 47.01  68.00 --      44.44 --      28.57 --     tb_top 
 
 
 Subtrees :
@@ -3294,7 +3130,7 @@ SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME
 Parent : 
 
 SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME 
- 88.80 --      83.33  94.26 --     --     --     dut  
+ 97.61 --     100.00  95.22 --     --     --     dut  
 
 
 Subtrees :
@@ -3564,7 +3400,160 @@ SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME
 Parent : 
 
 SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME 
- 88.80 --      83.33  94.26 --     --     --     dut  
+ 97.61 --     100.00  95.22 --     --     --     dut  
+
+
+Subtrees :
+
+
+no children
+----------------
+
+
+-------------------------------------------------------------------------------
+Since this is the module's only instance, the coverage report is the same as for the module.
+===============================================================================
+Module : program_ram
+===============================================================================
+SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
+100.00 100.00 100.00 100.00 --     100.00 --     
+
+Source File(s) : 
+
+/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/../../src/program_ram.v
+
+Module self-instances :
+
+SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME              
+100.00 100.00 100.00 100.00 --     100.00 --     tb_top.dut.memory 
+
+
+
+-------------------------------------------------------------------------------
+Line Coverage for Module : program_ram
+
+             Line No.   Total   Covered  Percent
+TOTAL                        5        5   100.00
+ALWAYS             16        5        5   100.00
+
+15                       always @(posedge clk) begin
+16         2/2             if(reset || invalidate) valid <= 0;
+17         1/1             else if(ram_we) begin
+18         1/1               ram[entry] <= data;
+19         1/1               valid[entry] <= 1;
+20                         end
+                        MISSING_ELSE
+
+-------------------------------------------------------------------------------
+Cond Coverage for Module : program_ram
+
+               Total   Covered  Percent
+Conditions          3        3   100.00
+Logical             3        3   100.00
+Non-Logical         0        0
+Event               0        0
+
+ LINE       16
+ EXPRESSION (reset || invalidate)
+             --1--    -----2----
+
+-1- -2- Status
+ 0   0  Covered
+ 0   1  Covered
+ 1   0  Covered
+
+-------------------------------------------------------------------------------
+Toggle Coverage for Module : program_ram
+                Total Covered Percent 
+Totals          11    11      100.00  
+Total Bits      292   292     100.00  
+Total Bits 0->1 146   146     100.00  
+Total Bits 1->0 146   146     100.00  
+
+                              
+Ports          10  10  100.00 
+Port Bits      164 164 100.00 
+Port Bits 0->1 82  82  100.00 
+Port Bits 1->0 82  82  100.00 
+
+                                
+Signals          1   1   100.00 
+Signal Bits      128 128 100.00 
+Signal Bits 0->1 64  64  100.00 
+Signal Bits 1->0 64  64  100.00 
+
+Port Details
+            Toggle Toggle 1->0 Toggle 0->1 Direction 
+clk         Yes    Yes         Yes         INPUT     
+reset       Yes    Yes         Yes         INPUT     
+invalidate  Yes    Yes         Yes         INPUT     
+ram_we      Yes    Yes         Yes         INPUT     
+pc[5:0]     Yes    Yes         Yes         INPUT     
+entry[5:0]  Yes    Yes         Yes         INPUT     
+data[31:0]  Yes    Yes         Yes         INPUT     
+ins[31:0]   Yes    Yes         Yes         OUTPUT    
+loaded      Yes    Yes         Yes         OUTPUT    
+entry_valid Yes    Yes         Yes         OUTPUT    
+
+Signal Details
+            Toggle Toggle 1->0 Toggle 0->1 
+valid[63:0] Yes    Yes         Yes         
+
+
+-------------------------------------------------------------------------------
+Branch Coverage for Module : program_ram
+         Line No. Total Covered Percent 
+Branches          3     3       100.00  
+IF       16       3     3       100.00  
+
+
+16            if(reset || invalidate) valid <= 0;
+              -1-  
+              ==>
+17            else if(ram_we) begin
+                   -2-  
+18              ram[entry] <= data;
+                ==>
+19              valid[entry] <= 1;
+20            end
+              MISSING_ELSE
+              ==>
+
+Branches:
+
+-1- -2- Status  
+1   -   Covered 
+0   1   Covered 
+0   0   Covered 
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Module Instance : tb_top.dut.memory
+===============================================================================
+
+Instance :
+
+SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
+100.00 100.00 100.00 100.00 --     100.00 --     
+
+
+Instance's subtree :
+
+SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT 
+100.00 100.00 100.00 100.00 --     100.00 --     
+
+
+Module : 
+
+SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME        
+100.00 100.00 100.00 100.00 --     100.00 --     program_ram 
+
+
+Parent : 
+
+SCORE  LINE   COND   TOGGLE FSM    BRANCH ASSERT NAME 
+ 97.61 --     100.00  95.22 --     --     --     dut  
 
 
 Subtrees :

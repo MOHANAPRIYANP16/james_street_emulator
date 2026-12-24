@@ -9,7 +9,7 @@ Command: vcs -full64 -sverilog -ntb_opts uvm-1.2 -timescale=1ns/1ps -cm line+con
 -cm_dir cov_vcs/cov.vdb -debug_access+line -f filelist.f -top tb_top -o simv -l logs/comp_vcs.log \
 
                          Chronologic VCS (TM)
-         Version X-2025.06_Full64 -- Thu Dec 24 10:43:02 2026
+         Version X-2025.06_Full64 -- Thu Dec 24 11:14:38 2026
 
                     Copyright (c) 1991 - 2025 Synopsys, Inc.
    This software and the associated documentation are proprietary to Synopsys,
@@ -410,24 +410,18 @@ Starting vcs inline pass...
 15 modules and 0 UDP read.
 recompiling package vcs_paramclassrepository
 recompiling package uvm_pkg
-recompiling module tt_um_mohanapriyan_protocolforge
-recompiling module host_spi_if
-recompiling module gpio_if
-recompiling module rst_if
-recompiling module pf_probe_if
 recompiling package pf_pkg
-recompiling module pf_sva
 recompiling module tb_top
-10 of 15 modules done
-	However, due to incremental compilation, only 10 modules need to be compiled. 
+4 of 15 modules done
+	However, due to incremental compilation, only 4 modules need to be compiled. 
 make[2]: Entering directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/csrc' \
 
 rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
 if [ -x ../simv ]; then chmod a-x ../simv; fi
 g++  -o ../simv      -rdynamic  -Wl,-rpath='$ORIGIN'/simv.daidir -Wl,-rpath=./simv.daidir \
 -Wl,-rpath=/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/linux64/lib -L/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/linux64/lib \
--Wl,-rpath-link=./  /usr/lib64/libnuma.so.1 uvm_dpi.o   objs/amcQw_d.o  _3530478_archive_1.so \
-_prev_archive_1.so  SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o \
+-Wl,-rpath-link=./  /usr/lib64/libnuma.so.1 uvm_dpi.o    _3638073_archive_1.so _prev_archive_1.so \
+_cuarc0.so  SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o \
 rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs      -lvcsnew -lsimprofile \
 -lreader_common /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/linux64/lib/libBA.a \
 -luclinative /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/linux64/lib/vcs_tls.o \
@@ -437,4 +431,4 @@ rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs      -lvcsnew 
 ../simv up to date
 make[2]: Leaving directory '/home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/csrc' \
 
-CPU time: 7.451 seconds to compile + .238 seconds to elab + .335 seconds to link
+CPU time: 7.371 seconds to compile + .232 seconds to elab + .329 seconds to link

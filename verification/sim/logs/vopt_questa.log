@@ -1,6 +1,6 @@
 QuestaSim-64 vopt 2024.1_2 Compiler 2024.03 Mar 28 2024
 ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
-Start time: 10:45:38 on Dec 24,2026
+Start time: 11:17:21 on Dec 24,2026
 vopt "+acc" work.tb_top -o tb_top_opt -l logs/vopt_questa.log 
 
 Top level modules:
@@ -23,11 +23,10 @@ Analyzing design...
 -- Loading module register_file
 -- Loading module gpio_bank
 -- Loading module pf_sva
-Incremental compilation check found 17 design-units (out of 20) may be reused.
-Optimizing 3 design-units (inlining 0/13 module instances):
+Incremental compilation check found 18 design-units (out of 20) may be reused.
+Optimizing 2 design-units (inlining 0/13 module instances):
 -- Optimizing package pf_pkg(fast)
--- Optimizing module pf_sva(fast)
 -- Optimizing module tb_top(fast)
 Optimized design name is tb_top_opt
-End time: 10:45:40 on Dec 24,2026, Elapsed time: 0:00:02
+End time: 11:17:23 on Dec 24,2026, Elapsed time: 0:00:02
 Errors: 0, Warnings: 1

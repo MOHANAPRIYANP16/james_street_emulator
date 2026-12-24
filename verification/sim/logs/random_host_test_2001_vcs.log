@@ -1,7 +1,7 @@
 Command: /home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/./simv -cm line+cond+fsm+tgl+branch+assert -cm_dir cov_vcs/cov.vdb -cm_name random_host_test_2001 +ntb_random_seed=2001 +UVM_TESTNAME=random_host_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=100000000 +NUM_FRAMES=50 -l logs/random_host_test_2001_vcs.log
 Chronologic VCS simulator copyright 1991-2025
 Contains Synopsys proprietary information.
-Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 10:43 2026
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:15 2026
 UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
 ----------------------------------------------------------------
 UVM-1.2.Synopsys
@@ -68,5 +68,5 @@ VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitor
 ---------------------------------------------------------------------------
            V C S   S i m u l a t i o n   R e p o r t 
 Time: 1037451000 ps
-CPU Time:      0.520 seconds;       Data structure size:   0.6Mb
-Thu Dec 24 10:43:55 2026
+CPU Time:      0.470 seconds;       Data structure size:   0.6Mb
+Thu Dec 24 11:15:32 2026

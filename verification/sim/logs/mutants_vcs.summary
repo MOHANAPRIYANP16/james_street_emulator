@@ -1,0 +1,11 @@
+Mutation Summary (vcs): 10 KILLED, 0 SURVIVED, 0 ERROR
+killed_by_fault_priority_test M1_timeout_off_by_one
+killed_by_pc63_test          M2_pc63_wrap
+killed_by_fault_priority_test M3_missing_oe_release
+killed_by_load_invalidate_test M4_wrong_fault_priority
+killed_by_host_malformed_test M5_busy_host_write
+killed_by_gpio_od_test       M6_od_drive_high
+killed_by_isa_directed_test  M7_djnz_zero_wrap
+killed_by_pc63_test          M8_overflow_no_side_effect
+killed_by_fault_priority_test M9_unsafe_od_allowed
+killed_by_isa_directed_test  M10_wait_len_off_by_one

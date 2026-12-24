@@ -1,0 +1,75 @@
+Command: /home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/mutants/_work_M2_pc63_wrap/simv +UVM_TESTNAME=pc63_test +UVM_VERBOSITY=UVM_LOW +PROG_DIR=../../programs +WATCHDOG_NS=20000000 -l /home2/BIT_RN02/MohanPriyanP/mohan_projects/james_street_emulator/verification/sim/logs/mutants/_work_M2_pc63_wrap_pc63_test.log
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06_Full64; Runtime version X-2025.06_Full64;  Dec 24 11:24 2026
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test pc63_test...
+UVM_INFO ../env/pf_scoreboard.svh(44) @ 64726000: uvm_test_top.env.sb [SB_HIST] ---- Last 1 instruction events ----
+UVM_INFO ../env/pf_scoreboard.svh(46) @ 64726000: uvm_test_top.env.sb [SB_HIST]   [00] t=64725000 pc=63 ins=58000077 code=00 left=0 dout=00 oe=00 od=00
+UVM_ERROR ../env/pf_scoreboard.svh(114) @ 64726000: uvm_test_top.env.sb [SB_MISMATCH] Mismatch at cycle=1295 t=64726000:
+  uo_out : dut=04 exp=12 | uio_out: dut=00 exp=00 | uio_oe: dut=00 exp=00
+  pc     : dut=0 exp=63 | busy=1/0 done=0/0 code=00/05 left=0/0
+  rf_flat: dut=0000007700000000 exp=0000007700000000
+  gpio   : dout=00/00 oe=00/00 od=00/00 pads=ff/ff
+  valid  : dut=8000000000000000 exp=8000000000000000
+  host   : err=0/0 occ=0/0 cnt=16/16 cmd=20/20 addr=3f/3f
+UVM_FATAL ../env/pf_scoreboard.svh(133) @ 64726000: uvm_test_top.env.sb [SB_STOP] Stopping on first scoreboard mismatch
+UVM_INFO /home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 64726000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :    4
+UVM_WARNING :    0
+UVM_ERROR :    1
+UVM_FATAL :    1
+** Report counts by id
+[RNTST]     1
+[SB_HIST]     2
+[SB_MISMATCH]     1
+[SB_STOP]     1
+[UVM/RELNOTES]     1
+
+$finish called from file "/home/cad/eda/SYNOPSYS/vcs_all_vX-2025.06/vcs/X-2025.06/etc/uvm-1.2/base/uvm_root.svh", line 135.
+$finish at simulation time             64726000
+"../sva/pf_sva.sv", 73: tb_top.dut.u_sva.c1_rst_sync_clear, 1295 attempts, 5 match
+"../sva/pf_sva.sv", 84: tb_top.dut.u_sva.c2_fault_safe, 1295 attempts, 0 match
+"../sva/pf_sva.sv", 95: tb_top.dut.u_sva.c3_busy_seen, 1295 attempts, 1 match
+"../sva/pf_sva.sv", 96: tb_top.dut.u_sva.c3_done_seen, 1295 attempts, 0 match
+"../sva/pf_sva.sv", 107: tb_top.dut.u_sva.c4_od_active, 1295 attempts, 0 match
+"../sva/pf_sva.sv", 119: tb_top.dut.u_sva.c5_host_fin_busy, 1295 attempts, 0 match
+"../sva/pf_sva.sv", 130: tb_top.dut.u_sva.c6_core_active, 1295 attempts, 1 match
+"../sva/pf_sva.sv", 141: tb_top.dut.u_sva.c7_invalid_fetch, 1295 attempts, 0 match
+"../sva/pf_sva.sv", 212: tb_top.dut.u_sva.c9_wait_exact_multi, 1295 attempts, 0 match
+"../sva/pf_sva.sv", 213: tb_top.dut.u_sva.c9_wait_exact_one, 1295 attempts, 0 match
+"../sva/pf_sva.sv", 154: tb_top.dut.u_sva.c8_wait_pc_left, 1295 attempts, 0 match
+"../sva/pf_sva.sv", 236: tb_top.dut.u_sva.c11_miso_masked, 1295 attempts, 14 match
+"../sva/pf_sva.sv", 237: tb_top.dut.u_sva.c11_miso_high, 1295 attempts, 0 match
+"../sva/pf_sva.sv", 247: tb_top.dut.u_sva.c12_no_xz, 1295 attempts, 1294 match
+"../sva/pf_sva.sv", 273: tb_top.dut.u_sva.c13_reject_idle, 1295 attempts, 0 match
+"../sva/pf_sva.sv", 284: tb_top.dut.u_sva.c13_reject_busy, 1295 attempts, 0 match
+"../sva/pf_sva.sv", 225: tb_top.dut.u_sva.c10_halt_hold, 1295 attempts, 0 match
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 64726000 ps
+CPU Time:      0.220 seconds;       Data structure size:   0.4Mb
+Thu Dec 24 11:24:27 2026
